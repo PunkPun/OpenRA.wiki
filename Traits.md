@@ -28,11 +28,11 @@ Requires trait(s): [`Mobile`](#mobile).
 | PauseOnCondition |  | BooleanExpression | ConsumedConditionReference | Boolean expression defining the condition to pause this trait. |
 | RequiresCondition |  | BooleanExpression | ConsumedConditionReference | Boolean expression defining the condition to enable this trait. |
 ### AttackPopupTurreted
-**Actor's turret rises from the ground before attacking.**
+Actor's turret rises from the ground before attacking.
 
-###### Inherits from: [`AttackTurreted`](#attackturreted), [`AttackFollow`](#attackfollow), [`AttackBase`](#attackbase), [`PausableConditionalTrait`](#pausableconditionaltrait), [`ConditionalTrait`](#conditionaltrait), [`Trait`](#trait).
+Inherits from: [`AttackTurreted`](#attackturreted), [`AttackFollow`](#attackfollow), `AttackBase`, `PausableConditionalTrait`, `ConditionalTrait`, `Trait`.
 
-###### Requires trait(s): [`Building`](#building), [`Turreted`](#turreted), [`WithEmbeddedTurretSpriteBody`](#withembeddedturretspritebody).
+Requires trait(s): [`Building`](#building), [`WithEmbeddedTurretSpriteBody`](#withembeddedturretspritebody), `Turreted`.
 
 | Property | Default Value | Type | Attributes | Description |
 | -------- | ------------- | ---- | ---------- | ----------- |
