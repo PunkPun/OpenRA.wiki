@@ -30,9 +30,9 @@ Requires trait(s): [`Mobile`](#mobile).
 ### AttackPopupTurreted
 **Actor's turret rises from the ground before attacking.**
 
-Inherits from: [`AttackTurreted`](#attackturreted), [`AttackFollow`](#attackfollow), [`AttackBase`](#attackbase), [`PausableConditionalTrait`](#pausableconditionaltrait), [`ConditionalTrait`](#conditionaltrait), [`Trait`](#trait).
+###### Inherits from: [`AttackTurreted`](#attackturreted), [`AttackFollow`](#attackfollow), [`AttackBase`](#attackbase), [`PausableConditionalTrait`](#pausableconditionaltrait), [`ConditionalTrait`](#conditionaltrait), [`Trait`](#trait).
 
-Requires trait(s): [`Building`](#building), [`Turreted`](#turreted), [`WithEmbeddedTurretSpriteBody`](#withembeddedturretspritebody).
+###### Requires trait(s): [`Building`](#building), [`Turreted`](#turreted), [`WithEmbeddedTurretSpriteBody`](#withembeddedturretspritebody).
 
 | Property | Default Value | Type | Attributes | Description |
 | -------- | ------------- | ---- | ---------- | ----------- |
