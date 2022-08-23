@@ -6,18 +6,16 @@ Listed below are all traits with their properties and their default values plus 
 
 ### AttackLeap
 **Move onto the target then execute the attack.**
-
-Inherits from: [`AttackFrontal`](#attackfrontal), [`AttackBase`](#attackbase), [`PausableConditionalTrait`](#pausableconditionaltrait), [`ConditionalTrait`](#conditionaltrait), [`Trait`](#trait).
-
-Requires trait(s): [`Mobile`](#mobile).
+###### Inherits from: [`AttackFrontal`](#attackfrontal), `AttackBase`, `PausableConditionalTrait`, `ConditionalTrait`.
+###### Requires trait(s): [`Mobile`](#mobile).
 
 | Property | Default Value | Type | Attributes | Description |
 | -------- | ------------- | ---- | ---------- | ----------- |
 | Speed | 0c426 | 1D World Distance |  | Leap speed (in WDist units/tick). |
 | LeapCondition | attacking | String | GrantedConditionReference | Conditions that last from start of the leap until the attack. |
 | Armaments | primary, secondary | Collection of String |  | Armament names |
-| Cursor |  | String | CursorReference(0) | Cursor to display when hovering over a valid target. |
-| OutsideRangeCursor |  | String | CursorReference(0) | Cursor to display when hovering over a valid target that is outside of range. |
+| Cursor |  | String | CursorReference (0) | Cursor to display when hovering over a valid target. |
+| OutsideRangeCursor |  | String | CursorReference (0) | Cursor to display when hovering over a valid target that is outside of range. |
 | TargetLineColor | DC143C | Color (RRGGBB[AA] notation) |  | Color to use for the target line. |
 | AttackRequiresEnteringCell | False | Boolean |  | Does the attack type require the attacker to enter the target's cell? |
 | TargetFrozenActors | False | Boolean |  | Allow firing into the fog to target frozen actors without requiring force-fire. |
@@ -27,29 +25,28 @@ Requires trait(s): [`Mobile`](#mobile).
 | FacingTolerance | 512 | 1D World Angle |  | Tolerance for attack angle. Range [0, 512], 512 covers 360 degrees. |
 | PauseOnCondition |  | BooleanExpression | ConsumedConditionReference | Boolean expression defining the condition to pause this trait. |
 | RequiresCondition |  | BooleanExpression | ConsumedConditionReference | Boolean expression defining the condition to enable this trait. |
+
 ### AttackPopupTurreted
-Actor's turret rises from the ground before attacking.
-
-Inherits from: [`AttackTurreted`](#attackturreted), [`AttackFollow`](#attackfollow), `AttackBase`, `PausableConditionalTrait`, `ConditionalTrait`, `Trait`.
-
-Requires trait(s): [`Building`](#building), [`WithEmbeddedTurretSpriteBody`](#withembeddedturretspritebody), `Turreted`.
+**Actor's turret rises from the ground before attacking.**
+###### Inherits from: [`AttackTurreted`](#attackturreted), [`AttackFollow`](#attackfollow), `AttackBase`, `PausableConditionalTrait`, `ConditionalTrait`.
+###### Requires trait(s): [`Building`](#building), [`Turreted`](#turreted), [`WithEmbeddedTurretSpriteBody`](#withembeddedturretspritebody).
 
 | Property | Default Value | Type | Attributes | Description |
 | -------- | ------------- | ---- | ---------- | ----------- |
 | CloseDelay | 125 | Integer |  | How many game ticks should pass before closing the actor's turret. |
 | DefaultFacing | 0 | 1D World Angle |  |  |
 | ClosedDamageMultiplier | 50 | Integer |  | The percentage of damage that is received while this actor is closed. |
-| OpeningSequence | opening | String | SequenceReference(None) | Sequence to play when opening. |
-| ClosingSequence | closing | String | SequenceReference(None) | Sequence to play when closing. |
-| ClosedIdleSequence | closed-idle | String | SequenceReference(None) | Idle sequence to play when closed. |
+| OpeningSequence | opening | String | SequenceReference (None) | Sequence to play when opening. |
+| ClosingSequence | closing | String | SequenceReference (None) | Sequence to play when closing. |
+| ClosedIdleSequence | closed-idle | String | SequenceReference (None) | Idle sequence to play when closed. |
 | Body | body | String |  | Which sprite body to play the animation on. |
 | Turrets | primary | Collection of String |  | Turret names |
 | OpportunityFire | True | Boolean |  | Automatically acquire and fire on targets of opportunity when not actively attacking. |
 | PersistentTargeting | True | Boolean |  | Keep firing on targets even after attack order is cancelled |
 | RangeMargin | 1c0 | 1D World Distance |  | Range to stay away from min and max ranges to give some leeway if the target starts moving. |
 | Armaments | primary, secondary | Collection of String |  | Armament names |
-| Cursor |  | String | CursorReference(0) | Cursor to display when hovering over a valid target. |
-| OutsideRangeCursor |  | String | CursorReference(0) | Cursor to display when hovering over a valid target that is outside of range. |
+| Cursor |  | String | CursorReference (0) | Cursor to display when hovering over a valid target. |
+| OutsideRangeCursor |  | String | CursorReference (0) | Cursor to display when hovering over a valid target that is outside of range. |
 | TargetLineColor | DC143C | Color (RRGGBB[AA] notation) |  | Color to use for the target line. |
 | AttackRequiresEnteringCell | False | Boolean |  | Does the attack type require the attacker to enter the target's cell? |
 | TargetFrozenActors | False | Boolean |  | Allow firing into the fog to target frozen actors without requiring force-fire. |
@@ -59,12 +56,11 @@ Requires trait(s): [`Building`](#building), [`WithEmbeddedTurretSpriteBody`](#wi
 | FacingTolerance | 512 | 1D World Angle |  | Tolerance for attack angle. Range [0, 512], 512 covers 360 degrees. |
 | PauseOnCondition |  | BooleanExpression | ConsumedConditionReference | Boolean expression defining the condition to pause this trait. |
 | RequiresCondition |  | BooleanExpression | ConsumedConditionReference | Boolean expression defining the condition to enable this trait. |
+
 ### AttackTDGunboatTurreted
 **Actor has a visual turret used to attack.**
-
-Inherits from: [`AttackTurreted`](#attackturreted), [`AttackFollow`](#attackfollow), [`AttackBase`](#attackbase), [`PausableConditionalTrait`](#pausableconditionaltrait), [`ConditionalTrait`](#conditionaltrait), [`Trait`](#trait).
-
-Requires trait(s): [`TDGunboat`](#tdgunboat), [`Turreted`](#turreted).
+###### Inherits from: [`AttackTurreted`](#attackturreted), [`AttackFollow`](#attackfollow), `AttackBase`, `PausableConditionalTrait`, `ConditionalTrait`.
+###### Requires trait(s): [`TDGunboat`](#tdgunboat), [`Turreted`](#turreted).
 
 | Property | Default Value | Type | Attributes | Description |
 | -------- | ------------- | ---- | ---------- | ----------- |
@@ -73,8 +69,8 @@ Requires trait(s): [`TDGunboat`](#tdgunboat), [`Turreted`](#turreted).
 | PersistentTargeting | True | Boolean |  | Keep firing on targets even after attack order is cancelled |
 | RangeMargin | 1c0 | 1D World Distance |  | Range to stay away from min and max ranges to give some leeway if the target starts moving. |
 | Armaments | primary, secondary | Collection of String |  | Armament names |
-| Cursor |  | String | CursorReference(0) | Cursor to display when hovering over a valid target. |
-| OutsideRangeCursor |  | String | CursorReference(0) | Cursor to display when hovering over a valid target that is outside of range. |
+| Cursor |  | String | CursorReference (0) | Cursor to display when hovering over a valid target. |
+| OutsideRangeCursor |  | String | CursorReference (0) | Cursor to display when hovering over a valid target that is outside of range. |
 | TargetLineColor | DC143C | Color (RRGGBB[AA] notation) |  | Color to use for the target line. |
 | AttackRequiresEnteringCell | False | Boolean |  | Does the attack type require the attacker to enter the target's cell? |
 | TargetFrozenActors | False | Boolean |  | Allow firing into the fog to target frozen actors without requiring force-fire. |
@@ -84,10 +80,10 @@ Requires trait(s): [`TDGunboat`](#tdgunboat), [`Turreted`](#turreted).
 | FacingTolerance | 512 | 1D World Angle |  | Tolerance for attack angle. Range [0, 512], 512 covers 360 degrees. |
 | PauseOnCondition |  | BooleanExpression | ConsumedConditionReference | Boolean expression defining the condition to pause this trait. |
 | RequiresCondition |  | BooleanExpression | ConsumedConditionReference | Boolean expression defining the condition to enable this trait. |
+
 ### AttackTesla
 **Implements the charge-then-burst attack logic specific to the RA tesla coil.**
-
-Inherits from: [`AttackBase`](#attackbase), [`PausableConditionalTrait`](#pausableconditionaltrait), [`ConditionalTrait`](#conditionaltrait), [`Trait`](#trait).
+###### Inherits from: `AttackBase`, `PausableConditionalTrait`, `ConditionalTrait`.
 
 | Property | Default Value | Type | Attributes | Description |
 | -------- | ------------- | ---- | ---------- | ----------- |
@@ -97,8 +93,8 @@ Inherits from: [`AttackBase`](#attackbase), [`PausableConditionalTrait`](#pausab
 | ChargeDelay | 3 | Integer |  | Delay between charge attacks (in ticks). |
 | ChargeAudio |  | String |  | Sound to play when actor charges. |
 | Armaments | primary, secondary | Collection of String |  | Armament names |
-| Cursor |  | String | CursorReference(0) | Cursor to display when hovering over a valid target. |
-| OutsideRangeCursor |  | String | CursorReference(0) | Cursor to display when hovering over a valid target that is outside of range. |
+| Cursor |  | String | CursorReference (0) | Cursor to display when hovering over a valid target. |
+| OutsideRangeCursor |  | String | CursorReference (0) | Cursor to display when hovering over a valid target that is outside of range. |
 | TargetLineColor | DC143C | Color (RRGGBB[AA] notation) |  | Color to use for the target line. |
 | AttackRequiresEnteringCell | False | Boolean |  | Does the attack type require the attacker to enter the target's cell? |
 | TargetFrozenActors | False | Boolean |  | Allow firing into the fog to target frozen actors without requiring force-fire. |
@@ -108,22 +104,21 @@ Inherits from: [`AttackBase`](#attackbase), [`PausableConditionalTrait`](#pausab
 | FacingTolerance | 512 | 1D World Angle |  | Tolerance for attack angle. Range [0, 512], 512 covers 360 degrees. |
 | PauseOnCondition |  | BooleanExpression | ConsumedConditionReference | Boolean expression defining the condition to pause this trait. |
 | RequiresCondition |  | BooleanExpression | ConsumedConditionReference | Boolean expression defining the condition to enable this trait. |
+
 ### ClonesProducedUnits
 **Creates a free duplicate of produced units.**
-
-Inherits from: [`ConditionalTrait`](#conditionaltrait), [`Trait`](#trait).
-
-Requires trait(s): [`Exit`](#exit), [`Production`](#production).
+###### Inherits from: `ConditionalTrait`.
+###### Requires trait(s): [`Exit`](#exit), [`Production`](#production).
 
 | Property | Default Value | Type | Attributes | Description |
 | -------- | ------------- | ---- | ---------- | ----------- |
 | CloneableTypes |  | Collection of CloneableType | Require | Uses the "Cloneable" trait to determine whether or not we should clone a produced unit. |
 | ProductionType |  | String | Require | e.g. Infantry, Vehicles, Aircraft, Buildings |
 | RequiresCondition |  | BooleanExpression | ConsumedConditionReference | Boolean expression defining the condition to enable this trait. |
-### TiberianSunRefinery
-Inherits from: [`Refinery`](#refinery), [`Trait`](#trait).
 
-Requires trait(s): [`WithSpriteBody`](#withspritebody).
+### TiberianSunRefinery
+###### Inherits from: [`Refinery`](#refinery).
+###### Requires trait(s): [`WithSpriteBody`](#withspritebody).
 
 | Property | Default Value | Type | Attributes | Description |
 | -------- | ------------- | ---- | ---------- | ----------- |
@@ -138,10 +133,10 @@ Requires trait(s): [`WithSpriteBody`](#withspritebody).
 | TickLifetime | 30 | Integer |  |  |
 | TickVelocity | 2 | Integer |  |  |
 | TickRate | 10 | Integer |  |  |
+
 ### Chronoshiftable
 **Can be teleported via Chronoshift power.**
-
-Inherits from: [`ConditionalTrait`](#conditionaltrait), [`Trait`](#trait).
+###### Inherits from: `ConditionalTrait`.
 
 | Property | Default Value | Type | Attributes | Description |
 | -------- | ------------- | ---- | ---------- | ----------- |
@@ -151,49 +146,46 @@ Inherits from: [`ConditionalTrait`](#conditionaltrait), [`Trait`](#trait).
 | ReturnToOrigin | True | Boolean |  | Should the actor return to its previous location after the chronoshift wore out? |
 | TimeBarColor | FFFFFF | Color (RRGGBB[AA] notation) |  | The color the bar of the 'return-to-origin' logic has. |
 | RequiresCondition |  | BooleanExpression | ConsumedConditionReference | Boolean expression defining the condition to enable this trait. |
+
 ### ClassicFacingBodyOrientation
 **Fudge the coordinate system angles like the early games (for sprite sequences that use classic facing fudge).**
-
-Inherits from: [`BodyOrientation`](#bodyorientation), [`Trait`](#trait).
+###### Inherits from: [`BodyOrientation`](#bodyorientation).
 
 | Property | Default Value | Type | Attributes | Description |
 | -------- | ------------- | ---- | ---------- | ----------- |
 | QuantizedFacings | -1 | Integer |  | Number of facings for gameplay calculations. -1 indicates auto-detection from another trait. |
 | CameraPitch | 113 | 1D World Angle |  | Camera pitch for rotation calculations. |
 | UseClassicPerspectiveFudge | True | Boolean |  | Fudge the coordinate system angles to simulate non-top-down perspective in mods with square cells. |
+
 ### Cloneable
 **Actors with the "ClonesProducedUnits" trait will produce a free duplicate of me.**
-
-Inherits from: [`TraitInfo`1`](#traitinfo`1), [`Trait`](#trait).
+###### Inherits from: `TraitInfo`1`.
 
 | Property | Default Value | Type | Attributes | Description |
 | -------- | ------------- | ---- | ---------- | ----------- |
 | Types |  | Collection of CloneableType | Require | This unit's cloneable type is: |
+
 ### ConyardChronoReturn
 **Implements the special case handling for the Chronoshiftable return on a construction yard. If ReturnOriginalActorOnCondition evaluates true and the actor is not being sold then OriginalActor will be returned to the origin. Otherwise, a vortex animation is played and damage is dealt each tick, ignoring modifiers.**
-
-Inherits from: [`Trait`](#trait).
-
-Requires trait(s): [`Health`](#health), [`WithSpriteBody`](#withspritebody).
+###### Requires trait(s): [`Health`](#health), [`WithSpriteBody`](#withspritebody).
 
 | Property | Default Value | Type | Attributes | Description |
 | -------- | ------------- | ---- | ---------- | ----------- |
-| Sequence | pdox | String | SequenceReference(None) | Sequence name with the baked-in vortex animation |
+| Sequence | pdox | String | SequenceReference (None) | Sequence name with the baked-in vortex animation |
 | Body | body | String |  | Sprite body to play the vortex animation on. |
 | Condition |  | String | GrantedConditionReference | Condition to grant while the vortex animation plays. |
 | Damage | 1000 | Integer |  | Amount of damage to apply each tick while the vortex animation plays. |
 | DamageTypes |  | Collection of DamageType |  | Apply the damage using these damagetypes. |
 | ReturnOriginalActorOnCondition |  | BooleanExpression | ConsumedConditionReference | Boolean expression defining the condition under which to teleport a replacement actor instead of triggering the vortex. |
-| OriginalActor | mcv | String | ActorReference(OpenRA.Mods.Common.Traits.MobileInfo, OpenRA.Mods.Common, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null) | Replacement actor to create when ReturnOriginalActorOnCondition evaluates true. |
+| OriginalActor | mcv | String | ActorReference (OpenRA.Mods.Common.Traits.MobileInfo, OpenRA.Mods.Common, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null) | Replacement actor to create when ReturnOriginalActorOnCondition evaluates true. |
 | Facing | 384 | 1D World Angle |  | Facing of the returned actor. |
 | ChronoshiftSound | chrono2.aud | String |  |  |
 | TimeBarColor | FFFFFF | Color (RRGGBB[AA] notation) |  | The color the bar of the 'return-to-origin' logic has. |
+
 ### DisguiseTooltip
 **Overrides the default Tooltip when this actor is disguised (aids in deceiving enemy players).**
-
-Inherits from: [`Tooltip`](#tooltip), [`TooltipInfoBase`](#tooltipinfobase), [`ConditionalTrait`](#conditionaltrait), [`Trait`](#trait).
-
-Requires trait(s): [`Disguise`](#disguise).
+###### Inherits from: [`Tooltip`](#tooltip), `TooltipInfoBase`, `ConditionalTrait`.
+###### Requires trait(s): [`Disguise`](#disguise).
 
 | Property | Default Value | Type | Attributes | Description |
 | -------- | ------------- | ---- | ---------- | ----------- |
@@ -206,10 +198,9 @@ Requires trait(s): [`Disguise`](#disguise).
 | ShowOwnerRow | True | Boolean |  | Show the actor's owner and their faction flag |
 | Name |  | String |  |  |
 | RequiresCondition |  | BooleanExpression | ConsumedConditionReference | Boolean expression defining the condition to enable this trait. |
+
 ### Disguise
 **Provides access to the disguise command, which makes the actor appear to be another player's actor.**
-
-Inherits from: [`Trait`](#trait).
 
 | Property | Default Value | Type | Attributes | Description |
 | -------- | ------------- | ---- | ---------- | ----------- |
@@ -218,12 +209,12 @@ Inherits from: [`Trait`](#trait).
 | ValidRelationships | Enemy, Neutral, Ally | PlayerRelationship |  | Player relationships the owner of the disguise target needs. |
 | TargetTypes | Disguise | Collection of TargetableType |  | Target types of actors that this actor disguise as. |
 | RevealDisguiseOn | Attack | RevealDisguiseType |  | Triggers which cause the actor to drop it's disguise. Possible values: None, Attack, Damaged, Unload, Infiltrate, Demolish, Move. |
-| DisguisedAsConditions |  | Dictionary with Key: String, Value: String | ActorReference(None) | Conditions to grant when disguised as specified actor. A dictionary of [actor id]: [condition]. |
-| Cursor | ability | String | CursorReference(0) | Cursor to display when hovering over a valid actor to disguise as. |
+| DisguisedAsConditions |  | Dictionary with Key: String, Value: String | ActorReference (None) | Conditions to grant when disguised as specified actor. A dictionary of [actor id]: [condition]. |
+| Cursor | ability | String | CursorReference (0) | Cursor to display when hovering over a valid actor to disguise as. |
+
 ### DrainPrerequisitePowerOnDamage
 **Converts damage to a charge level of a GrantPrerequisiteChargeDrainPower.**
-
-Inherits from: [`ConditionalTrait`](#conditionaltrait), [`Trait`](#trait).
+###### Inherits from: `ConditionalTrait`.
 
 | Property | Default Value | Type | Attributes | Description |
 | -------- | ------------- | ---- | ---------- | ----------- |
@@ -231,15 +222,14 @@ Inherits from: [`ConditionalTrait`](#conditionaltrait), [`Trait`](#trait).
 | DamageMultiplier | 1 | Integer |  | Damage is multiplied by this number when converting damage to drain ticks. |
 | DamageDivisor | 600 | Integer |  | Damage is divided by this number when converting damage to drain ticks. |
 | RequiresCondition |  | BooleanExpression | ConsumedConditionReference | Boolean expression defining the condition to enable this trait. |
+
 ### EdibleByLeap
 **Allows this actor to be the target of an attack leap.**
-
-Inherits from: [`TraitInfo`1`](#traitinfo`1), [`Trait`](#trait).
+###### Inherits from: `TraitInfo`1`.
 
 ### EnergyWall
 **Will open and be passable for actors that appear friendly when there are no enemies in range.**
-
-Inherits from: [`Building`](#building), [`Trait`](#trait).
+###### Inherits from: [`Building`](#building).
 
 | Property | Default Value | Type | Attributes | Description |
 | -------- | ------------- | ---- | ---------- | ----------- |
@@ -257,41 +247,33 @@ Inherits from: [`Building`](#building), [`Trait`](#trait).
 | RemoveSmudgesOnTransform | True | Boolean |  | Clear smudges from underneath the building footprint on transform. |
 | BuildSounds |  | Collection of String |  |  |
 | UndeploySounds |  | Collection of String |  |  |
+
 ### FrozenUnderFogUpdatedByGps
 **Updates frozen actors of actors that change owners, are sold or die whilst having an active GPS power.**
-
-Inherits from: [`Trait`](#trait).
-
-Requires trait(s): [`FrozenUnderFog`](#frozenunderfog).
+###### Requires trait(s): [`FrozenUnderFog`](#frozenunderfog).
 
 ### GpsDot
 **Show an indicator revealing the actor underneath the fog when a GPSWatcher is activated.**
 
-Inherits from: [`Trait`](#trait).
-
 | Property | Default Value | Type | Attributes | Description |
 | -------- | ------------- | ---- | ---------- | ----------- |
 | Image | gpsdot | String |  | Sprite collection for symbols. |
-| String | Infantry | String | SequenceReference(Image) | Sprite used for this actor. |
-| IndicatorPalettePrefix | player | String | PaletteReference(True) |  |
+| String | Infantry | String | SequenceReference (Image) | Sprite used for this actor. |
+| IndicatorPalettePrefix | player | String | PaletteReference (True) |  |
+
 ### GpsWatcher
 **Required for `GpsPower`. Attach this to the player actor.**
 
-Inherits from: [`Trait`](#trait).
-
 ### HarvesterHuskModifier
-Inherits from: [`Trait`](#trait).
-
-Requires trait(s): [`Harvester`](#harvester).
+###### Requires trait(s): [`Harvester`](#harvester).
 
 | Property | Default Value | Type | Attributes | Description |
 | -------- | ------------- | ---- | ---------- | ----------- |
-| FullHuskActor |  | String | ActorReference(None) |  |
+| FullHuskActor |  | String | ActorReference (None) |  |
 | FullnessThreshold | 50 | Integer |  |  |
+
 ### InfiltrateForCash
 **Funds are transferred from the owner to the infiltrator.**
-
-Inherits from: [`Trait`](#trait).
 
 | Property | Default Value | Type | Attributes | Description |
 | -------- | ------------- | ---- | ---------- | ----------- |
@@ -299,22 +281,22 @@ Inherits from: [`Trait`](#trait).
 | Percentage | 100 | Integer |  | Percentage of the victim's resources that will be stolen. |
 | Minimum | -1 | Integer |  | Amount of guaranteed funds to claim when the victim does not have enough resources. When negative, the production price of the infiltrating actor will be used instead. |
 | Maximum | 2147483647 | Integer |  | Maximum amount of funds which will be stolen. |
-| InfiltratedNotification |  | String | NotificationReference(Speech) | Sound the victim will hear when they get robbed. |
+| InfiltratedNotification |  | String | NotificationReference (Speech) | Sound the victim will hear when they get robbed. |
 | InfiltratedTextNotification |  | String |  | Text notification the victim will see when they get robbed. |
-| InfiltrationNotification |  | String | NotificationReference(Speech) | Sound the perpetrator will hear after successful infiltration. |
+| InfiltrationNotification |  | String | NotificationReference (Speech) | Sound the perpetrator will hear after successful infiltration. |
 | InfiltrationTextNotification |  | String |  | Text notification the perpetrator will see after successful infiltration. |
 | ShowTicks | True | Boolean |  | Whether to show the cash tick indicators rising from the actor. |
+
 ### InfiltrateForDecoration
 **Reveals a decoration sprite to the indicated players when infiltrated.**
-
-Inherits from: [`WithDecoration`](#withdecoration), [`WithDecorationBase`](#withdecorationbase), [`ConditionalTrait`](#conditionaltrait), [`Trait`](#trait).
+###### Inherits from: [`WithDecoration`](#withdecoration), `WithDecorationBase`, `ConditionalTrait`.
 
 | Property | Default Value | Type | Attributes | Description |
 | -------- | ------------- | ---- | ---------- | ----------- |
 | Types |  | Collection of TargetableType |  | The `TargetTypes` from `Targetable` that are allowed to enter. |
 | Image |  | String |  | Image used for this decoration. Defaults to the actor's type. |
-| Sequence |  | String | Require, SequenceReference(Image) | Sequence used for this decoration (can be animated). |
-| Palette | chrome | String | PaletteReference(IsPlayerPalette) | Palette to render the sprite in. Reference the world actor's PaletteFrom* traits. |
+| Sequence |  | String | Require, SequenceReference (Image) | Sequence used for this decoration (can be animated). |
+| Palette | chrome | String | PaletteReference (IsPlayerPalette) | Palette to render the sprite in. Reference the world actor's PaletteFrom* traits. |
 | IsPlayerPalette | False | Boolean |  | Custom palette is a player palette BaseName |
 | Position | TopLeft | String |  | Position in the actor's selection box to draw the decoration. |
 | ValidRelationships | Ally | PlayerRelationship |  | Player relationships who can view the decoration. |
@@ -325,63 +307,62 @@ Inherits from: [`WithDecoration`](#withdecoration), [`WithDecorationBase`](#with
 | BlinkPattern |  | Collection of BlinkState |  | A pattern of ticks (BlinkInterval long) where the decoration is visible or hidden. |
 | BlinkPatterns |  | Dictionary with Key: BooleanExpression, Value: Collection of BlinkState |  | Override blink conditions to use when defined conditions are enabled. A dictionary of [condition string]: [pattern]. |
 | RequiresCondition |  | BooleanExpression | ConsumedConditionReference | Boolean expression defining the condition to enable this trait. |
+
 ### InfiltrateForExploration
 **Steal and reset the owner's exploration.**
-
-Inherits from: [`Trait`](#trait).
 
 | Property | Default Value | Type | Attributes | Description |
 | -------- | ------------- | ---- | ---------- | ----------- |
 | Types |  | Collection of TargetableType |  | The `TargetTypes` from `Targetable` that are allowed to enter. |
-| InfiltratedNotification |  | String | NotificationReference(Speech) | Sound the victim will hear when they get sabotaged. |
+| InfiltratedNotification |  | String | NotificationReference (Speech) | Sound the victim will hear when they get sabotaged. |
 | InfiltratedTextNotification |  | String |  | Text notification the victim will see when they get sabotaged. |
-| InfiltrationNotification |  | String | NotificationReference(Speech) | Sound the perpetrator will hear after successful infiltration. |
+| InfiltrationNotification |  | String | NotificationReference (Speech) | Sound the perpetrator will hear after successful infiltration. |
 | InfiltrationTextNotification |  | String |  | Text notification the perpetrator will see after successful infiltration. |
+
 ### InfiltrateForPowerOutage
-Inherits from: [`Trait`](#trait).
 
 | Property | Default Value | Type | Attributes | Description |
 | -------- | ------------- | ---- | ---------- | ----------- |
 | Types |  | Collection of TargetableType |  | The `TargetTypes` from `Targetable` that are allowed to enter. |
 | Duration | 500 | Integer |  | Measured in ticks. |
-| InfiltratedNotification |  | String | NotificationReference(Speech) | Sound the victim will hear when they get sabotaged. |
+| InfiltratedNotification |  | String | NotificationReference (Speech) | Sound the victim will hear when they get sabotaged. |
 | InfiltratedTextNotification |  | String |  | Text notification the victim will see when they get sabotaged. |
-| InfiltrationNotification |  | String | NotificationReference(Speech) | Sound the perpetrator will hear after successful infiltration. |
+| InfiltrationNotification |  | String | NotificationReference (Speech) | Sound the perpetrator will hear after successful infiltration. |
 | InfiltrationTextNotification |  | String |  | Text notification the perpetrator will see after successful infiltration. |
+
 ### InfiltrateForSupportPower
-Inherits from: [`Trait`](#trait).
 
 | Property | Default Value | Type | Attributes | Description |
 | -------- | ------------- | ---- | ---------- | ----------- |
-| Proxy |  | String | ActorReference(None), Require |  |
+| Proxy |  | String | ActorReference (None), Require |  |
 | Types |  | Collection of TargetableType |  | The `TargetTypes` from `Targetable` that are allowed to enter. |
-| InfiltratedNotification |  | String | NotificationReference(Speech) | Sound the victim will hear when technology gets stolen. |
+| InfiltratedNotification |  | String | NotificationReference (Speech) | Sound the victim will hear when technology gets stolen. |
 | InfiltratedTextNotification |  | String |  | Text notification the victim will see when technology gets stolen. |
-| InfiltrationNotification |  | String | NotificationReference(Speech) | Sound the perpetrator will hear after successful infiltration. |
+| InfiltrationNotification |  | String | NotificationReference (Speech) | Sound the perpetrator will hear after successful infiltration. |
 | InfiltrationTextNotification |  | String |  | Text notification the perpetrator will see after successful infiltration. |
+
 ### InfiltrateForSupportPowerReset
-Inherits from: [`Trait`](#trait).
 
 | Property | Default Value | Type | Attributes | Description |
 | -------- | ------------- | ---- | ---------- | ----------- |
 | Types |  | Collection of TargetableType |  | The `TargetTypes` from `Targetable` that are allowed to enter. |
-| InfiltratedNotification |  | String | NotificationReference(Speech) | Sound the victim will hear when they get sabotaged. |
+| InfiltratedNotification |  | String | NotificationReference (Speech) | Sound the victim will hear when they get sabotaged. |
 | InfiltratedTextNotification |  | String |  | Text notification the victim will see when they get sabotaged. |
-| InfiltrationNotification |  | String | NotificationReference(Speech) | Sound the perpetrator will hear after successful infiltration. |
+| InfiltrationNotification |  | String | NotificationReference (Speech) | Sound the perpetrator will hear after successful infiltration. |
 | InfiltrationTextNotification |  | String |  | Text notification the perpetrator will see after successful infiltration. |
+
 ### InfiltrateForTransform
 **Transform into a different actor type.**
 
-Inherits from: [`Trait`](#trait).
-
 | Property | Default Value | Type | Attributes | Description |
 | -------- | ------------- | ---- | ---------- | ----------- |
-| IntoActor |  | String | ActorReference(None), Require |  |
+| IntoActor |  | String | ActorReference (None), Require |  |
 | ForceHealthPercentage | 0 | Integer |  |  |
 | SkipMakeAnims | True | Boolean |  |  |
 | Types |  | Collection of TargetableType |  | The `TargetTypes` from `Targetable` that are allowed to enter. |
+
 ### Infiltrates
-Inherits from: [`ConditionalTrait`](#conditionaltrait), [`Trait`](#trait).
+###### Inherits from: `ConditionalTrait`.
 
 | Property | Default Value | Type | Attributes | Description |
 | -------- | ------------- | ---- | ---------- | ----------- |
@@ -390,19 +371,18 @@ Inherits from: [`ConditionalTrait`](#conditionaltrait), [`Trait`](#trait).
 | TargetLineColor | DC143C | Color (RRGGBB[AA] notation) |  | Color to use for the target line. |
 | ValidRelationships | Enemy, Neutral | PlayerRelationship |  | Player relationships the owner of the infiltration target needs. |
 | EnterBehaviour | Dispose | EnterBehaviour |  | Behaviour when entering the target. Possible values are Exit, Suicide, Dispose. |
-| Notification |  | String | NotificationReference(Speech) | Notification to play when a target is infiltrated. |
+| Notification |  | String | NotificationReference (Speech) | Notification to play when a target is infiltrated. |
 | TextNotification |  | String |  | Text notification to display when a target is infiltrated. |
 | PlayerExperience | 0 | Integer |  | Experience to grant to the infiltrating player. |
-| EnterCursor | enter | String | CursorReference(0) | Cursor to display when able to infiltrate the target actor. |
+| EnterCursor | enter | String | CursorReference (0) | Cursor to display when able to infiltrate the target actor. |
 | RequiresCondition |  | BooleanExpression | ConsumedConditionReference | Boolean expression defining the condition to enable this trait. |
-### MadTank
-Inherits from: [`Trait`](#trait).
 
-Requires trait(s): [`Explodes`](#explodes), [`WithFacingSpriteBody`](#withfacingspritebody).
+### MadTank
+###### Requires trait(s): [`Explodes`](#explodes), [`WithFacingSpriteBody`](#withfacingspritebody).
 
 | Property | Default Value | Type | Attributes | Description |
 | -------- | ------------- | ---- | ---------- | ----------- |
-| ThumpSequence | piston | String | SequenceReference(None) |  |
+| ThumpSequence | piston | String | SequenceReference (None) |  |
 | ThumpInterval | 8 | Integer |  |  |
 | ThumpDamageWeapon | MADTankThump | String | WeaponReference |  |
 | ChargeDelay | 96 | Integer |  | Measured in ticks. |
@@ -410,14 +390,14 @@ Requires trait(s): [`Explodes`](#explodes), [`WithFacingSpriteBody`](#withfacing
 | DetonationDelay | 42 | Integer |  | Measured in ticks. |
 | DetonationSound | madexplo.aud | String |  |  |
 | DetonationWeapon | MADTankDetonate | String | WeaponReference |  |
-| DriverActor | e1 | String | ActorReference(None) |  |
+| DriverActor | e1 | String | ActorReference (None) |  |
 | Voice | Action | String | VoiceReference |  |
 | DeployedCondition |  | String | GrantedConditionReference | The condition to grant to self while deployed. |
 | DamageTypes |  | Collection of DamageType |  | Types of damage that this trait causes to self while self-destructing. Leave empty for no damage types. |
-| AttackCursor | attack | String | CursorReference(0) | Cursor to display when targeting. |
-| DeployCursor | deploy | String | CursorReference(0) | Cursor to display when able to set up the detonation sequence. |
+| AttackCursor | attack | String | CursorReference (0) | Cursor to display when targeting. |
+| DeployCursor | deploy | String | CursorReference (0) | Cursor to display when able to set up the detonation sequence. |
+
 ### Mine
-Inherits from: [`Trait`](#trait).
 
 | Property | Default Value | Type | Attributes | Description |
 | -------- | ------------- | ---- | ---------- | ----------- |
@@ -425,19 +405,17 @@ Inherits from: [`Trait`](#trait).
 | AvoidFriendly | True | Boolean |  |  |
 | BlockFriendly | True | Boolean |  |  |
 | DetonateClasses |  | Collection of CrushClass |  |  |
+
 ### MineImmune
 **Tag trait for stuff that should not trigger mines.**
-
-Inherits from: [`TraitInfo`1`](#traitinfo`1), [`Trait`](#trait).
+###### Inherits from: `TraitInfo`1`.
 
 ### Minelayer
-Inherits from: [`Trait`](#trait).
-
-Requires trait(s): [`Rearmable`](#rearmable).
+###### Requires trait(s): [`Rearmable`](#rearmable).
 
 | Property | Default Value | Type | Attributes | Description |
 | -------- | ------------- | ---- | ---------- | ----------- |
-| Mine | minv | String | ActorReference(None) |  |
+| Mine | minv | String | ActorReference (None) |  |
 | AmmoPoolName | primary | String |  |  |
 | MinefieldDepth | 1c512 | 1D World Distance |  |  |
 | Voice | Action | String | VoiceReference | Voice to use when ordered to lay a minefield. |
@@ -446,22 +424,20 @@ Requires trait(s): [`Rearmable`](#rearmable).
 | TileInvalidName | build-invalid | String |  | Sprite overlay to use for invalid minefield cells. |
 | TileUnknownName | build-unknown | String |  | Sprite overlay to use for minefield cells hidden behind fog or shroud. |
 | TerrainTypes |  | Set of String |  | Only allow laying mines on listed terrain types. Leave empty to allow all terrain types. |
-| DeployCursor | deploy | String | CursorReference(0) | Cursor to display when able to lay a mine. |
-| DeployBlockedCursor | deploy-blocked | String | CursorReference(0) | Cursor to display when unable to lay a mine. |
-| AbilityCursor | ability | String | CursorReference(0) | Cursor to display when able to lay a mine. |
+| DeployCursor | deploy | String | CursorReference (0) | Cursor to display when able to lay a mine. |
+| DeployBlockedCursor | deploy-blocked | String | CursorReference (0) | Cursor to display when unable to lay a mine. |
+| AbilityCursor | ability | String | CursorReference (0) | Cursor to display when able to lay a mine. |
 | AmmoUsage | 1 | Integer |  | Ammo the minelayer consumes per mine. |
+
 ### ChronoshiftPaletteEffect
 **Apply palette full screen rotations during chronoshifts. Add this to the world actor.**
-
-Inherits from: [`Trait`](#trait).
 
 | Property | Default Value | Type | Attributes | Description |
 | -------- | ------------- | ---- | ---------- | ----------- |
 | ChronoEffectLength | 60 | Integer |  | Measured in ticks. |
+
 ### LightPaletteRotator
 **Palette effect used for blinking "animations" on actors.**
-
-Inherits from: [`Trait`](#trait).
 
 | Property | Default Value | Type | Attributes | Description |
 | -------- | ------------- | ---- | ---------- | ----------- |
@@ -469,8 +445,9 @@ Inherits from: [`Trait`](#trait).
 | TimeStep | 0.5 | Real Number |  | 'Speed' at which the effect cycles through palette indices. |
 | ModifyIndex | 103 | Integer |  | Palette index to map to rotating color indices. |
 | RotationIndices | 230, 231, 232, 233, 234, 235, 236, 237, 238, 239, 238, 237, 236, 235, 234, 233, 232, 231 | Collection of Integer |  | Palette indices to rotate through. |
+
 ### PortableChrono
-Inherits from: [`PausableConditionalTrait`](#pausableconditionaltrait), [`ConditionalTrait`](#conditionaltrait), [`Trait`](#trait).
+###### Inherits from: `PausableConditionalTrait`, `ConditionalTrait`.
 
 | Property | Default Value | Type | Attributes | Description |
 | -------- | ------------- | ---- | ---------- | ----------- |
@@ -478,10 +455,10 @@ Inherits from: [`PausableConditionalTrait`](#pausableconditionaltrait), [`Condit
 | HasDistanceLimit | True | Boolean |  | Can the unit teleport only a certain distance? |
 | MaxDistance | 12 | Integer |  | The maximum distance in cells this unit can teleport (only used if HasDistanceLimit = true). |
 | ChronoshiftSound | chrotnk1.aud | String |  | Sound to play when teleporting. |
-| DeployCursor | deploy | String | CursorReference(0) | Cursor to display when able to deploy the actor. |
-| DeployBlockedCursor | deploy-blocked | String | CursorReference(0) | Cursor to display when unable to deploy the actor. |
-| TargetCursor | chrono-target | String | CursorReference(0) | Cursor to display when targeting a teleport location. |
-| TargetBlockedCursor | move-blocked | String | CursorReference(0) | Cursor to display when the targeted location is blocked. |
+| DeployCursor | deploy | String | CursorReference (0) | Cursor to display when able to deploy the actor. |
+| DeployBlockedCursor | deploy-blocked | String | CursorReference (0) | Cursor to display when unable to deploy the actor. |
+| TargetCursor | chrono-target | String | CursorReference (0) | Cursor to display when targeting a teleport location. |
+| TargetBlockedCursor | move-blocked | String | CursorReference (0) | Cursor to display when the targeted location is blocked. |
 | KillCargo | True | Boolean |  | Kill cargo on teleporting. |
 | FlashScreen | False | Boolean |  | Flash the screen on teleporting. |
 | Voice | Action | String | VoiceReference |  |
@@ -492,20 +469,19 @@ Inherits from: [`PausableConditionalTrait`](#pausableconditionaltrait), [`Condit
 | TargetLineColor | 7CFC00 | Color (RRGGBB[AA] notation) |  | Color to use for the target line. |
 | PauseOnCondition |  | BooleanExpression | ConsumedConditionReference | Boolean expression defining the condition to pause this trait. |
 | RequiresCondition |  | BooleanExpression | ConsumedConditionReference | Boolean expression defining the condition to enable this trait. |
-### WithBuildingBib
-Inherits from: [`Trait`](#trait).
 
-Requires trait(s): [`Building`](#building), [`RenderSprites`](#rendersprites).
+### WithBuildingBib
+###### Requires trait(s): [`Building`](#building), [`RenderSprites`](#rendersprites).
 
 | Property | Default Value | Type | Attributes | Description |
 | -------- | ------------- | ---- | ---------- | ----------- |
-| Sequence | bib | String | SequenceReference(None) |  |
-| Palette | terrain | String | PaletteReference(False) |  |
+| Sequence | bib | String | SequenceReference (None) |  |
+| Palette | terrain | String | PaletteReference (False) |  |
 | HasMinibib | False | Boolean |  |  |
+
 ### ResourcePurifier
 **Gives additional cash when resources are delivered to refineries.**
-
-Inherits from: [`ConditionalTrait`](#conditionaltrait), [`Trait`](#trait).
+###### Inherits from: `ConditionalTrait`.
 
 | Property | Default Value | Type | Attributes | Description |
 | -------- | ------------- | ---- | ---------- | ----------- |
@@ -514,10 +490,10 @@ Inherits from: [`ConditionalTrait`](#conditionaltrait), [`Trait`](#trait).
 | TickLifetime | 30 | Integer |  | How long the cash ticks stay on the screen. |
 | TickRate | 10 | Integer |  | How often the cash ticks can appear. |
 | RequiresCondition |  | BooleanExpression | ConsumedConditionReference | Boolean expression defining the condition to enable this trait. |
-### AttackOrderPower
-Inherits from: [`SupportPower`](#supportpower), [`PausableConditionalTrait`](#pausableconditionaltrait), [`ConditionalTrait`](#conditionaltrait), [`Trait`](#trait).
 
-Requires trait(s): [`AttackBase`](#attackbase).
+### AttackOrderPower
+###### Inherits from: `SupportPower`, `PausableConditionalTrait`, `ConditionalTrait`.
+###### Requires trait(s): `AttackBase`.
 
 | Property | Default Value | Type | Attributes | Description |
 | -------- | ------------- | ---- | ---------- | ----------- |
@@ -527,47 +503,47 @@ Requires trait(s): [`AttackBase`](#attackbase).
 | CircleBorderWidth | 3 | Real Number |  | Range circle border width. |
 | ChargeInterval | 0 | Integer |  | Measured in ticks. |
 | IconImage | icon | String |  |  |
-| Icon |  | String | SequenceReference(IconImage) | Icon sprite displayed in the support power palette. |
-| IconPalette | chrome | String | PaletteReference(False) | Palette used for the icon. |
+| Icon |  | String | SequenceReference (IconImage) | Icon sprite displayed in the support power palette. |
+| IconPalette | chrome | String | PaletteReference (False) | Palette used for the icon. |
 | Name |  | String |  |  |
 | Description |  | String |  |  |
 | AllowMultiple | False | Boolean |  | Allow multiple instances of the same support power. |
 | OneShot | False | Boolean |  | Allow this to be used only once. |
-| Cursor | ability | String | CursorReference(0) | Cursor to display for using this support power. |
+| Cursor | ability | String | CursorReference (0) | Cursor to display for using this support power. |
 | StartFullyCharged | False | Boolean |  | If set to true, the support power will be fully charged when it becomes available. Normal rules apply for subsequent charges. |
 | Prerequisites |  | Collection of String |  |  |
 | DetectedSound |  | String |  |  |
-| DetectedSpeechNotification |  | String | NotificationReference(Speech) |  |
+| DetectedSpeechNotification |  | String | NotificationReference (Speech) |  |
 | DetectedTextNotification |  | String |  |  |
 | BeginChargeSound |  | String |  |  |
-| BeginChargeSpeechNotification |  | String | NotificationReference(Speech) |  |
+| BeginChargeSpeechNotification |  | String | NotificationReference (Speech) |  |
 | BeginChargeTextNotification |  | String |  |  |
 | EndChargeSound |  | String |  |  |
-| EndChargeSpeechNotification |  | String | NotificationReference(Speech) |  |
+| EndChargeSpeechNotification |  | String | NotificationReference (Speech) |  |
 | EndChargeTextNotification |  | String |  |  |
 | SelectTargetSound |  | String |  |  |
-| SelectTargetSpeechNotification |  | String | NotificationReference(Speech) |  |
+| SelectTargetSpeechNotification |  | String | NotificationReference (Speech) |  |
 | SelectTargetTextNotification |  | String |  |  |
 | InsufficientPowerSound |  | String |  |  |
-| InsufficientPowerSpeechNotification |  | String | NotificationReference(Speech) |  |
+| InsufficientPowerSpeechNotification |  | String | NotificationReference (Speech) |  |
 | InsufficientPowerTextNotification |  | String |  |  |
 | LaunchSound |  | String |  |  |
-| LaunchSpeechNotification |  | String | NotificationReference(Speech) |  |
+| LaunchSpeechNotification |  | String | NotificationReference (Speech) |  |
 | LaunchTextNotification |  | String |  |  |
 | IncomingSound |  | String |  |  |
-| IncomingSpeechNotification |  | String | NotificationReference(Speech) |  |
+| IncomingSpeechNotification |  | String | NotificationReference (Speech) |  |
 | IncomingTextNotification |  | String |  |  |
 | DisplayTimerRelationships | None | PlayerRelationship |  | Defines to which players the timer is shown. |
 | DisplayBeacon | False | Boolean |  | Beacons are only supported on the Airstrike, Paratroopers, and Nuke powers |
 | BeaconPaletteIsPlayerPalette | True | Boolean |  |  |
-| BeaconPalette | player | String | PaletteReference(BeaconPaletteIsPlayerPalette) |  |
+| BeaconPalette | player | String | PaletteReference (BeaconPaletteIsPlayerPalette) |  |
 | BeaconImage | beacon | String |  |  |
-| BeaconPoster |  | String | SequenceReference(BeaconImage) |  |
-| BeaconPosterPalette | chrome | String | PaletteReference(False) |  |
-| ClockSequence |  | String | SequenceReference(BeaconImage) |  |
-| BeaconSequence |  | String | SequenceReference(BeaconImage) |  |
-| ArrowSequence |  | String | SequenceReference(BeaconImage) |  |
-| CircleSequence |  | String | SequenceReference(BeaconImage) |  |
+| BeaconPoster |  | String | SequenceReference (BeaconImage) |  |
+| BeaconPosterPalette | chrome | String | PaletteReference (False) |  |
+| ClockSequence |  | String | SequenceReference (BeaconImage) |  |
+| BeaconSequence |  | String | SequenceReference (BeaconImage) |  |
+| ArrowSequence |  | String | SequenceReference (BeaconImage) |  |
+| CircleSequence |  | String | SequenceReference (BeaconImage) |  |
 | BeaconDelay | 0 | Integer |  | Delay after launch, measured in ticks. |
 | DisplayRadarPing | False | Boolean |  |  |
 | RadarPingDuration | 125 | Integer |  | Measured in ticks. |
@@ -575,66 +551,67 @@ Requires trait(s): [`AttackBase`](#attackbase).
 | SupportPowerPaletteOrder | 9999 | Integer |  | Sort order for the support power palette. Smaller numbers are presented earlier. |
 | PauseOnCondition |  | BooleanExpression | ConsumedConditionReference | Boolean expression defining the condition to pause this trait. |
 | RequiresCondition |  | BooleanExpression | ConsumedConditionReference | Boolean expression defining the condition to enable this trait. |
+
 ### ChronoshiftPower
-Inherits from: [`SupportPower`](#supportpower), [`PausableConditionalTrait`](#pausableconditionaltrait), [`ConditionalTrait`](#conditionaltrait), [`Trait`](#trait).
+###### Inherits from: `SupportPower`, `PausableConditionalTrait`, `ConditionalTrait`.
 
 | Property | Default Value | Type | Attributes | Description |
 | -------- | ------------- | ---- | ---------- | ----------- |
 | Dimensions | 0,0 | 2D Cell Vector | Require | Size of the footprint of the affected area. |
 | Footprint |  | String | Require | Actual footprint. Cells marked as x will be affected. |
 | Duration | 750 | Integer |  | Ticks until returning after teleportation. |
-| TargetOverlayPalette | terrain | String | PaletteReference(False) |  |
+| TargetOverlayPalette | terrain | String | PaletteReference (False) |  |
 | FootprintImage | overlay | String |  |  |
-| ValidFootprintSequence | target-valid | String | SequenceReference(FootprintImage) |  |
-| InvalidFootprintSequence | target-invalid | String | SequenceReference(FootprintImage) |  |
-| SourceFootprintSequence | target-select | String | SequenceReference(FootprintImage) |  |
+| ValidFootprintSequence | target-valid | String | SequenceReference (FootprintImage) |  |
+| InvalidFootprintSequence | target-invalid | String | SequenceReference (FootprintImage) |  |
+| SourceFootprintSequence | target-select | String | SequenceReference (FootprintImage) |  |
 | KillCargo | True | Boolean |  |  |
-| SelectionCursor | chrono-select | String | CursorReference(0) | Cursor to display when selecting targets for the chronoshift. |
-| TargetCursor | chrono-target | String | CursorReference(0) | Cursor to display when targeting an area for the chronoshift. |
-| TargetBlockedCursor | move-blocked | String | CursorReference(0) | Cursor to display when the targeted area is blocked. |
+| SelectionCursor | chrono-select | String | CursorReference (0) | Cursor to display when selecting targets for the chronoshift. |
+| TargetCursor | chrono-target | String | CursorReference (0) | Cursor to display when targeting an area for the chronoshift. |
+| TargetBlockedCursor | move-blocked | String | CursorReference (0) | Cursor to display when the targeted area is blocked. |
 | ChargeInterval | 0 | Integer |  | Measured in ticks. |
 | IconImage | icon | String |  |  |
-| Icon |  | String | SequenceReference(IconImage) | Icon sprite displayed in the support power palette. |
-| IconPalette | chrome | String | PaletteReference(False) | Palette used for the icon. |
+| Icon |  | String | SequenceReference (IconImage) | Icon sprite displayed in the support power palette. |
+| IconPalette | chrome | String | PaletteReference (False) | Palette used for the icon. |
 | Name |  | String |  |  |
 | Description |  | String |  |  |
 | AllowMultiple | False | Boolean |  | Allow multiple instances of the same support power. |
 | OneShot | False | Boolean |  | Allow this to be used only once. |
-| Cursor | ability | String | CursorReference(0) | Cursor to display for using this support power. |
+| Cursor | ability | String | CursorReference (0) | Cursor to display for using this support power. |
 | StartFullyCharged | False | Boolean |  | If set to true, the support power will be fully charged when it becomes available. Normal rules apply for subsequent charges. |
 | Prerequisites |  | Collection of String |  |  |
 | DetectedSound |  | String |  |  |
-| DetectedSpeechNotification |  | String | NotificationReference(Speech) |  |
+| DetectedSpeechNotification |  | String | NotificationReference (Speech) |  |
 | DetectedTextNotification |  | String |  |  |
 | BeginChargeSound |  | String |  |  |
-| BeginChargeSpeechNotification |  | String | NotificationReference(Speech) |  |
+| BeginChargeSpeechNotification |  | String | NotificationReference (Speech) |  |
 | BeginChargeTextNotification |  | String |  |  |
 | EndChargeSound |  | String |  |  |
-| EndChargeSpeechNotification |  | String | NotificationReference(Speech) |  |
+| EndChargeSpeechNotification |  | String | NotificationReference (Speech) |  |
 | EndChargeTextNotification |  | String |  |  |
 | SelectTargetSound |  | String |  |  |
-| SelectTargetSpeechNotification |  | String | NotificationReference(Speech) |  |
+| SelectTargetSpeechNotification |  | String | NotificationReference (Speech) |  |
 | SelectTargetTextNotification |  | String |  |  |
 | InsufficientPowerSound |  | String |  |  |
-| InsufficientPowerSpeechNotification |  | String | NotificationReference(Speech) |  |
+| InsufficientPowerSpeechNotification |  | String | NotificationReference (Speech) |  |
 | InsufficientPowerTextNotification |  | String |  |  |
 | LaunchSound |  | String |  |  |
-| LaunchSpeechNotification |  | String | NotificationReference(Speech) |  |
+| LaunchSpeechNotification |  | String | NotificationReference (Speech) |  |
 | LaunchTextNotification |  | String |  |  |
 | IncomingSound |  | String |  |  |
-| IncomingSpeechNotification |  | String | NotificationReference(Speech) |  |
+| IncomingSpeechNotification |  | String | NotificationReference (Speech) |  |
 | IncomingTextNotification |  | String |  |  |
 | DisplayTimerRelationships | None | PlayerRelationship |  | Defines to which players the timer is shown. |
 | DisplayBeacon | False | Boolean |  | Beacons are only supported on the Airstrike, Paratroopers, and Nuke powers |
 | BeaconPaletteIsPlayerPalette | True | Boolean |  |  |
-| BeaconPalette | player | String | PaletteReference(BeaconPaletteIsPlayerPalette) |  |
+| BeaconPalette | player | String | PaletteReference (BeaconPaletteIsPlayerPalette) |  |
 | BeaconImage | beacon | String |  |  |
-| BeaconPoster |  | String | SequenceReference(BeaconImage) |  |
-| BeaconPosterPalette | chrome | String | PaletteReference(False) |  |
-| ClockSequence |  | String | SequenceReference(BeaconImage) |  |
-| BeaconSequence |  | String | SequenceReference(BeaconImage) |  |
-| ArrowSequence |  | String | SequenceReference(BeaconImage) |  |
-| CircleSequence |  | String | SequenceReference(BeaconImage) |  |
+| BeaconPoster |  | String | SequenceReference (BeaconImage) |  |
+| BeaconPosterPalette | chrome | String | PaletteReference (False) |  |
+| ClockSequence |  | String | SequenceReference (BeaconImage) |  |
+| BeaconSequence |  | String | SequenceReference (BeaconImage) |  |
+| ArrowSequence |  | String | SequenceReference (BeaconImage) |  |
+| CircleSequence |  | String | SequenceReference (BeaconImage) |  |
 | BeaconDelay | 0 | Integer |  | Delay after launch, measured in ticks. |
 | DisplayRadarPing | False | Boolean |  |  |
 | RadarPingDuration | 125 | Integer |  | Measured in ticks. |
@@ -642,65 +619,66 @@ Inherits from: [`SupportPower`](#supportpower), [`PausableConditionalTrait`](#pa
 | SupportPowerPaletteOrder | 9999 | Integer |  | Sort order for the support power palette. Smaller numbers are presented earlier. |
 | PauseOnCondition |  | BooleanExpression | ConsumedConditionReference | Boolean expression defining the condition to pause this trait. |
 | RequiresCondition |  | BooleanExpression | ConsumedConditionReference | Boolean expression defining the condition to enable this trait. |
+
 ### DropPodsPower
-Inherits from: [`SupportPower`](#supportpower), [`PausableConditionalTrait`](#pausableconditionaltrait), [`ConditionalTrait`](#conditionaltrait), [`Trait`](#trait).
+###### Inherits from: `SupportPower`, `PausableConditionalTrait`, `ConditionalTrait`.
 
 | Property | Default Value | Type | Attributes | Description |
 | -------- | ------------- | ---- | ---------- | ----------- |
-| UnitTypes |  | Collection of String | Require, ActorReference([{'ArgumentType': 'System.Type, System.Private.CoreLib, Version=6.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e', 'Value': 'OpenRA.Mods.Common.Traits.AircraftInfo, OpenRA.Mods.Common, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null'}, {'ArgumentType': 'System.Type, System.Private.CoreLib, Version=6.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e', 'Value': 'OpenRA.Mods.Common.Traits.FallsToEarthInfo, OpenRA.Mods.Common, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null'}]) | Drop pod unit |
+| UnitTypes |  | Collection of String | Require, ActorReference ([{'ArgumentType': 'System.Type, System.Private.CoreLib, Version=6.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e', 'Value': 'OpenRA.Mods.Common.Traits.AircraftInfo, OpenRA.Mods.Common, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null'}, {'ArgumentType': 'System.Type, System.Private.CoreLib, Version=6.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e', 'Value': 'OpenRA.Mods.Common.Traits.FallsToEarthInfo, OpenRA.Mods.Common, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null'}]) | Drop pod unit |
 | Drops | 5,8 | 2D Integer |  | Number of drop pods spawned. |
 | PodFacing | 128 | 1D World Angle |  | Sets the approach direction. |
 | PodScatter | 3 | Integer |  | Maximum offset from targetLocation |
 | EntryEffect | podring | String |  | Effect sequence sprite image |
-| EntryEffectSequence | idle | String | SequenceReference(EntryEffect) | Effect sequence to display in the air. |
-| EntryEffectPalette | effect | String | PaletteReference(False) |  |
-| CameraActor |  | String | ActorReference(None) | Actor to spawn when the attack starts |
+| EntryEffectSequence | idle | String | SequenceReference (EntryEffect) | Effect sequence to display in the air. |
+| EntryEffectPalette | effect | String | PaletteReference (False) |  |
+| CameraActor |  | String | ActorReference (None) | Actor to spawn when the attack starts |
 | CameraRemoveDelay | 25 | Integer |  | Number of ticks to keep the camera alive |
 | Weapon | Vulcan2 | String | WeaponReference | Which weapon to fire |
 | WeaponDelay | 0 | Integer |  | Apply the weapon impact this many ticks into the effect |
 | ChargeInterval | 0 | Integer |  | Measured in ticks. |
 | IconImage | icon | String |  |  |
-| Icon |  | String | SequenceReference(IconImage) | Icon sprite displayed in the support power palette. |
-| IconPalette | chrome | String | PaletteReference(False) | Palette used for the icon. |
+| Icon |  | String | SequenceReference (IconImage) | Icon sprite displayed in the support power palette. |
+| IconPalette | chrome | String | PaletteReference (False) | Palette used for the icon. |
 | Name |  | String |  |  |
 | Description |  | String |  |  |
 | AllowMultiple | False | Boolean |  | Allow multiple instances of the same support power. |
 | OneShot | False | Boolean |  | Allow this to be used only once. |
-| Cursor | ability | String | CursorReference(0) | Cursor to display for using this support power. |
+| Cursor | ability | String | CursorReference (0) | Cursor to display for using this support power. |
 | StartFullyCharged | False | Boolean |  | If set to true, the support power will be fully charged when it becomes available. Normal rules apply for subsequent charges. |
 | Prerequisites |  | Collection of String |  |  |
 | DetectedSound |  | String |  |  |
-| DetectedSpeechNotification |  | String | NotificationReference(Speech) |  |
+| DetectedSpeechNotification |  | String | NotificationReference (Speech) |  |
 | DetectedTextNotification |  | String |  |  |
 | BeginChargeSound |  | String |  |  |
-| BeginChargeSpeechNotification |  | String | NotificationReference(Speech) |  |
+| BeginChargeSpeechNotification |  | String | NotificationReference (Speech) |  |
 | BeginChargeTextNotification |  | String |  |  |
 | EndChargeSound |  | String |  |  |
-| EndChargeSpeechNotification |  | String | NotificationReference(Speech) |  |
+| EndChargeSpeechNotification |  | String | NotificationReference (Speech) |  |
 | EndChargeTextNotification |  | String |  |  |
 | SelectTargetSound |  | String |  |  |
-| SelectTargetSpeechNotification |  | String | NotificationReference(Speech) |  |
+| SelectTargetSpeechNotification |  | String | NotificationReference (Speech) |  |
 | SelectTargetTextNotification |  | String |  |  |
 | InsufficientPowerSound |  | String |  |  |
-| InsufficientPowerSpeechNotification |  | String | NotificationReference(Speech) |  |
+| InsufficientPowerSpeechNotification |  | String | NotificationReference (Speech) |  |
 | InsufficientPowerTextNotification |  | String |  |  |
 | LaunchSound |  | String |  |  |
-| LaunchSpeechNotification |  | String | NotificationReference(Speech) |  |
+| LaunchSpeechNotification |  | String | NotificationReference (Speech) |  |
 | LaunchTextNotification |  | String |  |  |
 | IncomingSound |  | String |  |  |
-| IncomingSpeechNotification |  | String | NotificationReference(Speech) |  |
+| IncomingSpeechNotification |  | String | NotificationReference (Speech) |  |
 | IncomingTextNotification |  | String |  |  |
 | DisplayTimerRelationships | None | PlayerRelationship |  | Defines to which players the timer is shown. |
 | DisplayBeacon | False | Boolean |  | Beacons are only supported on the Airstrike, Paratroopers, and Nuke powers |
 | BeaconPaletteIsPlayerPalette | True | Boolean |  |  |
-| BeaconPalette | player | String | PaletteReference(BeaconPaletteIsPlayerPalette) |  |
+| BeaconPalette | player | String | PaletteReference (BeaconPaletteIsPlayerPalette) |  |
 | BeaconImage | beacon | String |  |  |
-| BeaconPoster |  | String | SequenceReference(BeaconImage) |  |
-| BeaconPosterPalette | chrome | String | PaletteReference(False) |  |
-| ClockSequence |  | String | SequenceReference(BeaconImage) |  |
-| BeaconSequence |  | String | SequenceReference(BeaconImage) |  |
-| ArrowSequence |  | String | SequenceReference(BeaconImage) |  |
-| CircleSequence |  | String | SequenceReference(BeaconImage) |  |
+| BeaconPoster |  | String | SequenceReference (BeaconImage) |  |
+| BeaconPosterPalette | chrome | String | PaletteReference (False) |  |
+| ClockSequence |  | String | SequenceReference (BeaconImage) |  |
+| BeaconSequence |  | String | SequenceReference (BeaconImage) |  |
+| ArrowSequence |  | String | SequenceReference (BeaconImage) |  |
+| CircleSequence |  | String | SequenceReference (BeaconImage) |  |
 | BeaconDelay | 0 | Integer |  | Delay after launch, measured in ticks. |
 | DisplayRadarPing | False | Boolean |  |  |
 | RadarPingDuration | 125 | Integer |  | Measured in ticks. |
@@ -708,66 +686,66 @@ Inherits from: [`SupportPower`](#supportpower), [`PausableConditionalTrait`](#pa
 | SupportPowerPaletteOrder | 9999 | Integer |  | Sort order for the support power palette. Smaller numbers are presented earlier. |
 | PauseOnCondition |  | BooleanExpression | ConsumedConditionReference | Boolean expression defining the condition to pause this trait. |
 | RequiresCondition |  | BooleanExpression | ConsumedConditionReference | Boolean expression defining the condition to enable this trait. |
+
 ### GpsPower
 **Requires `GpsWatcher` on the player actor.**
-
-Inherits from: [`SupportPower`](#supportpower), [`PausableConditionalTrait`](#pausableconditionaltrait), [`ConditionalTrait`](#conditionaltrait), [`Trait`](#trait).
+###### Inherits from: `SupportPower`, `PausableConditionalTrait`, `ConditionalTrait`.
 
 | Property | Default Value | Type | Attributes | Description |
 | -------- | ------------- | ---- | ---------- | ----------- |
 | RevealDelay | 0 | Integer |  | Delay in ticks between launching and revealing the map. |
 | DoorImage | atek | String |  |  |
-| DoorSequence | active | String | SequenceReference(DoorImage) |  |
-| DoorPalette | player | String | PaletteReference(DoorPaletteIsPlayerPalette) | Palette to use for rendering the launch animation |
+| DoorSequence | active | String | SequenceReference (DoorImage) |  |
+| DoorPalette | player | String | PaletteReference (DoorPaletteIsPlayerPalette) | Palette to use for rendering the launch animation |
 | DoorPaletteIsPlayerPalette | True | Boolean |  | Custom palette is a player palette BaseName |
 | SatelliteImage | sputnik | String |  |  |
-| SatelliteSequence | idle | String | SequenceReference(SatelliteImage) |  |
-| SatellitePalette | player | String | PaletteReference(SatellitePaletteIsPlayerPalette) | Palette to use for rendering the satellite projectile |
+| SatelliteSequence | idle | String | SequenceReference (SatelliteImage) |  |
+| SatellitePalette | player | String | PaletteReference (SatellitePaletteIsPlayerPalette) | Palette to use for rendering the satellite projectile |
 | SatellitePaletteIsPlayerPalette | True | Boolean |  | Custom palette is a player palette BaseName |
 | RequiresActiveRadar | True | Boolean |  | Requires an actor with an online `ProvidesRadar` to show GPS dots. |
 | ChargeInterval | 0 | Integer |  | Measured in ticks. |
 | IconImage | icon | String |  |  |
-| Icon |  | String | SequenceReference(IconImage) | Icon sprite displayed in the support power palette. |
-| IconPalette | chrome | String | PaletteReference(False) | Palette used for the icon. |
+| Icon |  | String | SequenceReference (IconImage) | Icon sprite displayed in the support power palette. |
+| IconPalette | chrome | String | PaletteReference (False) | Palette used for the icon. |
 | Name |  | String |  |  |
 | Description |  | String |  |  |
 | AllowMultiple | False | Boolean |  | Allow multiple instances of the same support power. |
 | OneShot | False | Boolean |  | Allow this to be used only once. |
-| Cursor | ability | String | CursorReference(0) | Cursor to display for using this support power. |
+| Cursor | ability | String | CursorReference (0) | Cursor to display for using this support power. |
 | StartFullyCharged | False | Boolean |  | If set to true, the support power will be fully charged when it becomes available. Normal rules apply for subsequent charges. |
 | Prerequisites |  | Collection of String |  |  |
 | DetectedSound |  | String |  |  |
-| DetectedSpeechNotification |  | String | NotificationReference(Speech) |  |
+| DetectedSpeechNotification |  | String | NotificationReference (Speech) |  |
 | DetectedTextNotification |  | String |  |  |
 | BeginChargeSound |  | String |  |  |
-| BeginChargeSpeechNotification |  | String | NotificationReference(Speech) |  |
+| BeginChargeSpeechNotification |  | String | NotificationReference (Speech) |  |
 | BeginChargeTextNotification |  | String |  |  |
 | EndChargeSound |  | String |  |  |
-| EndChargeSpeechNotification |  | String | NotificationReference(Speech) |  |
+| EndChargeSpeechNotification |  | String | NotificationReference (Speech) |  |
 | EndChargeTextNotification |  | String |  |  |
 | SelectTargetSound |  | String |  |  |
-| SelectTargetSpeechNotification |  | String | NotificationReference(Speech) |  |
+| SelectTargetSpeechNotification |  | String | NotificationReference (Speech) |  |
 | SelectTargetTextNotification |  | String |  |  |
 | InsufficientPowerSound |  | String |  |  |
-| InsufficientPowerSpeechNotification |  | String | NotificationReference(Speech) |  |
+| InsufficientPowerSpeechNotification |  | String | NotificationReference (Speech) |  |
 | InsufficientPowerTextNotification |  | String |  |  |
 | LaunchSound |  | String |  |  |
-| LaunchSpeechNotification |  | String | NotificationReference(Speech) |  |
+| LaunchSpeechNotification |  | String | NotificationReference (Speech) |  |
 | LaunchTextNotification |  | String |  |  |
 | IncomingSound |  | String |  |  |
-| IncomingSpeechNotification |  | String | NotificationReference(Speech) |  |
+| IncomingSpeechNotification |  | String | NotificationReference (Speech) |  |
 | IncomingTextNotification |  | String |  |  |
 | DisplayTimerRelationships | None | PlayerRelationship |  | Defines to which players the timer is shown. |
 | DisplayBeacon | False | Boolean |  | Beacons are only supported on the Airstrike, Paratroopers, and Nuke powers |
 | BeaconPaletteIsPlayerPalette | True | Boolean |  |  |
-| BeaconPalette | player | String | PaletteReference(BeaconPaletteIsPlayerPalette) |  |
+| BeaconPalette | player | String | PaletteReference (BeaconPaletteIsPlayerPalette) |  |
 | BeaconImage | beacon | String |  |  |
-| BeaconPoster |  | String | SequenceReference(BeaconImage) |  |
-| BeaconPosterPalette | chrome | String | PaletteReference(False) |  |
-| ClockSequence |  | String | SequenceReference(BeaconImage) |  |
-| BeaconSequence |  | String | SequenceReference(BeaconImage) |  |
-| ArrowSequence |  | String | SequenceReference(BeaconImage) |  |
-| CircleSequence |  | String | SequenceReference(BeaconImage) |  |
+| BeaconPoster |  | String | SequenceReference (BeaconImage) |  |
+| BeaconPosterPalette | chrome | String | PaletteReference (False) |  |
+| ClockSequence |  | String | SequenceReference (BeaconImage) |  |
+| BeaconSequence |  | String | SequenceReference (BeaconImage) |  |
+| ArrowSequence |  | String | SequenceReference (BeaconImage) |  |
+| CircleSequence |  | String | SequenceReference (BeaconImage) |  |
 | BeaconDelay | 0 | Integer |  | Delay after launch, measured in ticks. |
 | DisplayRadarPing | False | Boolean |  |  |
 | RadarPingDuration | 125 | Integer |  | Measured in ticks. |
@@ -775,10 +753,10 @@ Inherits from: [`SupportPower`](#supportpower), [`PausableConditionalTrait`](#pa
 | SupportPowerPaletteOrder | 9999 | Integer |  | Sort order for the support power palette. Smaller numbers are presented earlier. |
 | PauseOnCondition |  | BooleanExpression | ConsumedConditionReference | Boolean expression defining the condition to pause this trait. |
 | RequiresCondition |  | BooleanExpression | ConsumedConditionReference | Boolean expression defining the condition to enable this trait. |
+
 ### GrantPrerequisiteChargeDrainPower
 **Grants a prerequisite while discharging at a configurable rate.**
-
-Inherits from: [`SupportPower`](#supportpower), [`PausableConditionalTrait`](#pausableconditionaltrait), [`ConditionalTrait`](#conditionaltrait), [`Trait`](#trait).
+###### Inherits from: `SupportPower`, `PausableConditionalTrait`, `ConditionalTrait`.
 
 | Property | Default Value | Type | Attributes | Description |
 | -------- | ------------- | ---- | ---------- | ----------- |
@@ -788,47 +766,47 @@ Inherits from: [`SupportPower`](#supportpower), [`PausableConditionalTrait`](#pa
 | AvailableText | READY | String |  | Label to display over the support power icon and in its tooltip while the power is available but not active. |
 | ChargeInterval | 0 | Integer |  | Measured in ticks. |
 | IconImage | icon | String |  |  |
-| Icon |  | String | SequenceReference(IconImage) | Icon sprite displayed in the support power palette. |
-| IconPalette | chrome | String | PaletteReference(False) | Palette used for the icon. |
+| Icon |  | String | SequenceReference (IconImage) | Icon sprite displayed in the support power palette. |
+| IconPalette | chrome | String | PaletteReference (False) | Palette used for the icon. |
 | Name |  | String |  |  |
 | Description |  | String |  |  |
 | AllowMultiple | False | Boolean |  | Allow multiple instances of the same support power. |
 | OneShot | False | Boolean |  | Allow this to be used only once. |
-| Cursor | ability | String | CursorReference(0) | Cursor to display for using this support power. |
+| Cursor | ability | String | CursorReference (0) | Cursor to display for using this support power. |
 | StartFullyCharged | False | Boolean |  | If set to true, the support power will be fully charged when it becomes available. Normal rules apply for subsequent charges. |
 | Prerequisites |  | Collection of String |  |  |
 | DetectedSound |  | String |  |  |
-| DetectedSpeechNotification |  | String | NotificationReference(Speech) |  |
+| DetectedSpeechNotification |  | String | NotificationReference (Speech) |  |
 | DetectedTextNotification |  | String |  |  |
 | BeginChargeSound |  | String |  |  |
-| BeginChargeSpeechNotification |  | String | NotificationReference(Speech) |  |
+| BeginChargeSpeechNotification |  | String | NotificationReference (Speech) |  |
 | BeginChargeTextNotification |  | String |  |  |
 | EndChargeSound |  | String |  |  |
-| EndChargeSpeechNotification |  | String | NotificationReference(Speech) |  |
+| EndChargeSpeechNotification |  | String | NotificationReference (Speech) |  |
 | EndChargeTextNotification |  | String |  |  |
 | SelectTargetSound |  | String |  |  |
-| SelectTargetSpeechNotification |  | String | NotificationReference(Speech) |  |
+| SelectTargetSpeechNotification |  | String | NotificationReference (Speech) |  |
 | SelectTargetTextNotification |  | String |  |  |
 | InsufficientPowerSound |  | String |  |  |
-| InsufficientPowerSpeechNotification |  | String | NotificationReference(Speech) |  |
+| InsufficientPowerSpeechNotification |  | String | NotificationReference (Speech) |  |
 | InsufficientPowerTextNotification |  | String |  |  |
 | LaunchSound |  | String |  |  |
-| LaunchSpeechNotification |  | String | NotificationReference(Speech) |  |
+| LaunchSpeechNotification |  | String | NotificationReference (Speech) |  |
 | LaunchTextNotification |  | String |  |  |
 | IncomingSound |  | String |  |  |
-| IncomingSpeechNotification |  | String | NotificationReference(Speech) |  |
+| IncomingSpeechNotification |  | String | NotificationReference (Speech) |  |
 | IncomingTextNotification |  | String |  |  |
 | DisplayTimerRelationships | None | PlayerRelationship |  | Defines to which players the timer is shown. |
 | DisplayBeacon | False | Boolean |  | Beacons are only supported on the Airstrike, Paratroopers, and Nuke powers |
 | BeaconPaletteIsPlayerPalette | True | Boolean |  |  |
-| BeaconPalette | player | String | PaletteReference(BeaconPaletteIsPlayerPalette) |  |
+| BeaconPalette | player | String | PaletteReference (BeaconPaletteIsPlayerPalette) |  |
 | BeaconImage | beacon | String |  |  |
-| BeaconPoster |  | String | SequenceReference(BeaconImage) |  |
-| BeaconPosterPalette | chrome | String | PaletteReference(False) |  |
-| ClockSequence |  | String | SequenceReference(BeaconImage) |  |
-| BeaconSequence |  | String | SequenceReference(BeaconImage) |  |
-| ArrowSequence |  | String | SequenceReference(BeaconImage) |  |
-| CircleSequence |  | String | SequenceReference(BeaconImage) |  |
+| BeaconPoster |  | String | SequenceReference (BeaconImage) |  |
+| BeaconPosterPalette | chrome | String | PaletteReference (False) |  |
+| ClockSequence |  | String | SequenceReference (BeaconImage) |  |
+| BeaconSequence |  | String | SequenceReference (BeaconImage) |  |
+| ArrowSequence |  | String | SequenceReference (BeaconImage) |  |
+| CircleSequence |  | String | SequenceReference (BeaconImage) |  |
 | BeaconDelay | 0 | Integer |  | Delay after launch, measured in ticks. |
 | DisplayRadarPing | False | Boolean |  |  |
 | RadarPingDuration | 125 | Integer |  | Measured in ticks. |
@@ -836,62 +814,63 @@ Inherits from: [`SupportPower`](#supportpower), [`PausableConditionalTrait`](#pa
 | SupportPowerPaletteOrder | 9999 | Integer |  | Sort order for the support power palette. Smaller numbers are presented earlier. |
 | PauseOnCondition |  | BooleanExpression | ConsumedConditionReference | Boolean expression defining the condition to pause this trait. |
 | RequiresCondition |  | BooleanExpression | ConsumedConditionReference | Boolean expression defining the condition to enable this trait. |
+
 ### IonCannonPower
-Inherits from: [`SupportPower`](#supportpower), [`PausableConditionalTrait`](#pausableconditionaltrait), [`ConditionalTrait`](#conditionaltrait), [`Trait`](#trait).
+###### Inherits from: `SupportPower`, `PausableConditionalTrait`, `ConditionalTrait`.
 
 | Property | Default Value | Type | Attributes | Description |
 | -------- | ------------- | ---- | ---------- | ----------- |
-| CameraActor |  | String | ActorReference(None) | Actor to spawn when the attack starts |
+| CameraActor |  | String | ActorReference (None) | Actor to spawn when the attack starts |
 | CameraRemoveDelay | 25 | Integer |  | Number of ticks to keep the camera alive |
 | Effect | ionsfx | String |  | Effect sequence sprite image |
-| EffectSequence | idle | String | SequenceReference(Effect) | Effect sequence to display |
-| EffectPalette | effect | String | PaletteReference(False) |  |
+| EffectSequence | idle | String | SequenceReference (Effect) | Effect sequence to display |
+| EffectPalette | effect | String | PaletteReference (False) |  |
 | Weapon | IonCannon | String | WeaponReference | Which weapon to fire |
 | WeaponDelay | 7 | Integer |  | Apply the weapon impact this many ticks into the effect |
 | OnFireSound |  | String |  | Sound to instantly play at the targeted area. |
 | ChargeInterval | 0 | Integer |  | Measured in ticks. |
 | IconImage | icon | String |  |  |
-| Icon |  | String | SequenceReference(IconImage) | Icon sprite displayed in the support power palette. |
-| IconPalette | chrome | String | PaletteReference(False) | Palette used for the icon. |
+| Icon |  | String | SequenceReference (IconImage) | Icon sprite displayed in the support power palette. |
+| IconPalette | chrome | String | PaletteReference (False) | Palette used for the icon. |
 | Name |  | String |  |  |
 | Description |  | String |  |  |
 | AllowMultiple | False | Boolean |  | Allow multiple instances of the same support power. |
 | OneShot | False | Boolean |  | Allow this to be used only once. |
-| Cursor | ability | String | CursorReference(0) | Cursor to display for using this support power. |
+| Cursor | ability | String | CursorReference (0) | Cursor to display for using this support power. |
 | StartFullyCharged | False | Boolean |  | If set to true, the support power will be fully charged when it becomes available. Normal rules apply for subsequent charges. |
 | Prerequisites |  | Collection of String |  |  |
 | DetectedSound |  | String |  |  |
-| DetectedSpeechNotification |  | String | NotificationReference(Speech) |  |
+| DetectedSpeechNotification |  | String | NotificationReference (Speech) |  |
 | DetectedTextNotification |  | String |  |  |
 | BeginChargeSound |  | String |  |  |
-| BeginChargeSpeechNotification |  | String | NotificationReference(Speech) |  |
+| BeginChargeSpeechNotification |  | String | NotificationReference (Speech) |  |
 | BeginChargeTextNotification |  | String |  |  |
 | EndChargeSound |  | String |  |  |
-| EndChargeSpeechNotification |  | String | NotificationReference(Speech) |  |
+| EndChargeSpeechNotification |  | String | NotificationReference (Speech) |  |
 | EndChargeTextNotification |  | String |  |  |
 | SelectTargetSound |  | String |  |  |
-| SelectTargetSpeechNotification |  | String | NotificationReference(Speech) |  |
+| SelectTargetSpeechNotification |  | String | NotificationReference (Speech) |  |
 | SelectTargetTextNotification |  | String |  |  |
 | InsufficientPowerSound |  | String |  |  |
-| InsufficientPowerSpeechNotification |  | String | NotificationReference(Speech) |  |
+| InsufficientPowerSpeechNotification |  | String | NotificationReference (Speech) |  |
 | InsufficientPowerTextNotification |  | String |  |  |
 | LaunchSound |  | String |  |  |
-| LaunchSpeechNotification |  | String | NotificationReference(Speech) |  |
+| LaunchSpeechNotification |  | String | NotificationReference (Speech) |  |
 | LaunchTextNotification |  | String |  |  |
 | IncomingSound |  | String |  |  |
-| IncomingSpeechNotification |  | String | NotificationReference(Speech) |  |
+| IncomingSpeechNotification |  | String | NotificationReference (Speech) |  |
 | IncomingTextNotification |  | String |  |  |
 | DisplayTimerRelationships | None | PlayerRelationship |  | Defines to which players the timer is shown. |
 | DisplayBeacon | False | Boolean |  | Beacons are only supported on the Airstrike, Paratroopers, and Nuke powers |
 | BeaconPaletteIsPlayerPalette | True | Boolean |  |  |
-| BeaconPalette | player | String | PaletteReference(BeaconPaletteIsPlayerPalette) |  |
+| BeaconPalette | player | String | PaletteReference (BeaconPaletteIsPlayerPalette) |  |
 | BeaconImage | beacon | String |  |  |
-| BeaconPoster |  | String | SequenceReference(BeaconImage) |  |
-| BeaconPosterPalette | chrome | String | PaletteReference(False) |  |
-| ClockSequence |  | String | SequenceReference(BeaconImage) |  |
-| BeaconSequence |  | String | SequenceReference(BeaconImage) |  |
-| ArrowSequence |  | String | SequenceReference(BeaconImage) |  |
-| CircleSequence |  | String | SequenceReference(BeaconImage) |  |
+| BeaconPoster |  | String | SequenceReference (BeaconImage) |  |
+| BeaconPosterPalette | chrome | String | PaletteReference (False) |  |
+| ClockSequence |  | String | SequenceReference (BeaconImage) |  |
+| BeaconSequence |  | String | SequenceReference (BeaconImage) |  |
+| ArrowSequence |  | String | SequenceReference (BeaconImage) |  |
+| CircleSequence |  | String | SequenceReference (BeaconImage) |  |
 | BeaconDelay | 0 | Integer |  | Delay after launch, measured in ticks. |
 | DisplayRadarPing | False | Boolean |  |  |
 | RadarPingDuration | 125 | Integer |  | Measured in ticks. |
@@ -899,81 +878,76 @@ Inherits from: [`SupportPower`](#supportpower), [`PausableConditionalTrait`](#pa
 | SupportPowerPaletteOrder | 9999 | Integer |  | Sort order for the support power palette. Smaller numbers are presented earlier. |
 | PauseOnCondition |  | BooleanExpression | ConsumedConditionReference | Boolean expression defining the condition to pause this trait. |
 | RequiresCondition |  | BooleanExpression | ConsumedConditionReference | Boolean expression defining the condition to enable this trait. |
+
 ### TDGunboat
-Inherits from: [`Trait`](#trait).
 
 | Property | Default Value | Type | Attributes | Description |
 | -------- | ------------- | ---- | ---------- | ----------- |
 | Speed | 28 | Integer |  |  |
 | InitialFacing | 256 | 1D World Angle |  | Facing to use when actor spawns. Only 256 and 768 supported. |
 | PreviewFacing | 256 | 1D World Angle |  | Facing to use for actor previews (map editor, color picker, etc). Only 256 and 768 supported. |
+
 ### TransferTimedExternalConditionOnTransform
 **A special case trait that re-grants a timed external condition when this actor transforms. This trait does not work with permanently granted external conditions. This trait changes the external condition source, so cannot be used for conditions that may later be revoked**
-
-Inherits from: [`Trait`](#trait).
-
-Requires trait(s): [`Transforms`](#transforms).
+###### Requires trait(s): [`Transforms`](#transforms).
 
 | Property | Default Value | Type | Attributes | Description |
 | -------- | ------------- | ---- | ---------- | ----------- |
 | Condition |  | String | Require | External condition to transfer |
+
 ### TransformsNearResources
 **Replace with another actor when a resource spawns adjacent.**
 
-Inherits from: [`Trait`](#trait).
-
 | Property | Default Value | Type | Attributes | Description |
 | -------- | ------------- | ---- | ---------- | ----------- |
-| IntoActor |  | String | Require, ActorReference(None) |  |
+| IntoActor |  | String | Require, ActorReference (None) |  |
 | Offset | 0,0 | 2D Cell Vector |  |  |
 | SkipMakeAnims | False | Boolean |  | Don't render the make animation. |
 | Type |  | String | Require | Resource type which triggers the transformation. |
 | Density | 1 | Integer |  | Resource density threshold which is required. |
 | Adjacency | 1 | Integer |  | This many adjacent resource tiles are required. |
 | Delay | 1000, 3000 | Collection of Integer |  | The range of time (in ticks) until the transformation starts. |
+
 ### ShroudPalette
 **Adds the hard-coded shroud palette to the game**
 
-Inherits from: [`Trait`](#trait).
-
 | Property | Default Value | Type | Attributes | Description |
 | -------- | ------------- | ---- | ---------- | ----------- |
-| Name | shroud | String | PaletteDefinition(False), Require | Internal palette name |
+| Name | shroud | String | PaletteDefinition (False), Require | Internal palette name |
 | Fog | False | Boolean |  | Palette type |
+
 ### TSEditorResourceLayer
-Inherits from: [`EditorResourceLayer`](#editorresourcelayer), [`Trait`](#trait).
-
-Requires trait(s): [`EditorActorLayer`](#editoractorlayer).
+###### Inherits from: [`EditorResourceLayer`](#editorresourcelayer).
+###### Requires trait(s): [`EditorActorLayer`](#editoractorlayer).
 
 | Property | Default Value | Type | Attributes | Description |
 | -------- | ------------- | ---- | ---------- | ----------- |
 | VeinType | Veins | String |  |  |
-| VeinholeActors |  | Set of String | ActorReference(None) | Actor types that should be treated as veins for adjacency. |
+| VeinholeActors |  | Set of String | ActorReference (None) | Actor types that should be treated as veins for adjacency. |
 | ResourceTypes |  | Dictionary with Key: String, Value: ResourceTypeInfo |  |  |
 | RecalculateResourceDensity | False | Boolean |  | Override the density saved in maps with values calculated based on the number of neighbouring resource cells. |
+
 ### TSResourceLayer
-Inherits from: [`ResourceLayer`](#resourcelayer), [`Trait`](#trait).
-
-Requires trait(s): [`BuildingInfluence`](#buildinginfluence).
+###### Inherits from: [`ResourceLayer`](#resourcelayer).
+###### Requires trait(s): [`BuildingInfluence`](#buildinginfluence).
 
 | Property | Default Value | Type | Attributes | Description |
 | -------- | ------------- | ---- | ---------- | ----------- |
 | VeinType | Veins | String |  |  |
-| VeinholeActors |  | Set of String | ActorReference(None) | Actor types that should be treated as veins for adjacency. |
+| VeinholeActors |  | Set of String | ActorReference (None) | Actor types that should be treated as veins for adjacency. |
 | ResourceTypes |  | Dictionary with Key: String, Value: ResourceTypeInfo |  |  |
 | RecalculateResourceDensity | False | Boolean |  | Override the density saved in maps with values calculated based on the number of neighbouring resource cells. |
+
 ### TSShroudPalette
 **Adds the hard-coded shroud palette to the game**
 
-Inherits from: [`Trait`](#trait).
-
 | Property | Default Value | Type | Attributes | Description |
 | -------- | ------------- | ---- | ---------- | ----------- |
-| Name | shroud | String | PaletteDefinition(False), Require | Internal palette name |
+| Name | shroud | String | PaletteDefinition (False), Require | Internal palette name |
+
 ### TSTiberiumRenderer
 **Renders the Tiberian Sun Tiberium resources. Attach this to the world actor**
-
-Inherits from: [`ResourceRenderer`](#resourcerenderer), [`Trait`](#trait).
+###### Inherits from: [`ResourceRenderer`](#resourcerenderer).
 
 | Property | Default Value | Type | Attributes | Description |
 | -------- | ------------- | ---- | ---------- | ----------- |
@@ -982,30 +956,28 @@ Inherits from: [`ResourceRenderer`](#resourcerenderer), [`Trait`](#trait).
 | Ramp3Sequences |  | Dictionary with Key: String, Value: Collection of String |  | Sequences to use for ramp type 3. Dictionary of [resource type]: [list of sequences]. |
 | Ramp4Sequences |  | Dictionary with Key: String, Value: Collection of String |  | Sequences to use for ramp type 4. Dictionary of [resource type]: [list of sequences]. |
 | ResourceTypes |  | Dictionary with Key: String, Value: ResourceTypeInfo |  |  |
+
 ### TSVeinsRenderer
 **Renders the Tiberian Sun Vein resources. Attach this to the world actor**
-
-Inherits from: [`Trait`](#trait).
 
 | Property | Default Value | Type | Attributes | Description |
 | -------- | ------------- | ---- | ---------- | ----------- |
 | ResourceType |  | String | Require | Resource type used for veins. |
 | Image | resources | String |  | Sequence image that holds the different variants. |
-| Sequence | veins | String | SequenceReference(Image) | Vein sequence name. |
-| Palette | terrain | String | PaletteReference(False) | Palette used for rendering the resource sprites. |
+| Sequence | veins | String | SequenceReference (Image) | Vein sequence name. |
+| Palette | terrain | String | PaletteReference (False) | Palette used for rendering the resource sprites. |
 | Name |  | String | Require | Resource name used by tooltips. |
-| VeinholeActors |  | Set of String | ActorReference(None) | Actor types that should be treated as veins for adjacency. |
+| VeinholeActors |  | Set of String | ActorReference (None) | Actor types that should be treated as veins for adjacency. |
+
 ### VoxelNormalsPalette
-Inherits from: [`Trait`](#trait).
 
 | Property | Default Value | Type | Attributes | Description |
 | -------- | ------------- | ---- | ---------- | ----------- |
-| Name | normals | String | PaletteDefinition(False) |  |
+| Name | normals | String | PaletteDefinition (False) |  |
 | Type | TiberianSun | NormalType |  | Can be TiberianSun or RedAlert2 |
+
 ### WithResourceAnimation
 **Allows to play animations on resources. Attach this to the world actor.**
-
-Inherits from: [`Trait`](#trait).
 
 | Property | Default Value | Type | Attributes | Description |
 | -------- | ------------- | ---- | ---------- | ----------- |
@@ -1013,176 +985,165 @@ Inherits from: [`Trait`](#trait).
 | Ratio | 1, 10 | Collection of Integer |  | The percentage of resource cells to play the animation on. Use two values to randomize between them. |
 | Interval | 200, 500 | Collection of Integer |  | Tick interval between two animation spawning. Use two values to randomize between them. |
 | Image |  | String | Require | Animation image. |
-| Sequences | idle | Collection of String | SequenceReference(Image) | Randomly select one of these sequences to render. |
-| Palette |  | String | PaletteReference(False) | Animation palette. |
+| Sequences | idle | Collection of String | SequenceReference (Image) | Randomly select one of these sequences to render. |
+| Palette |  | String | PaletteReference (False) | Animation palette. |
 
 ## OpenRA.Mods.Cnc.Traits.Render
 
 ### WithCargo
 **Renders the cargo loaded into the unit.**
-
-Inherits from: [`Trait`](#trait).
-
-Requires trait(s): [`BodyOrientation`](#bodyorientation), [`Cargo`](#cargo).
+###### Requires trait(s): [`BodyOrientation`](#bodyorientation), [`Cargo`](#cargo).
 
 | Property | Default Value | Type | Attributes | Description |
 | -------- | ------------- | ---- | ---------- | ----------- |
 | LocalOffset | 0,0,0 | Collection of 3D World Vector |  | Cargo position relative to turret or body in (forward, right, up) triples. The default offset should be in the middle of the list. |
 | DisplayTypes |  | Set of String |  | Passenger CargoType to display. |
-### WithDisguisingInfantryBody
-Inherits from: [`WithInfantryBody`](#withinfantrybody), [`ConditionalTrait`](#conditionaltrait), [`Trait`](#trait).
 
-Requires trait(s): [`Disguise`](#disguise), [`RenderSprites`](#rendersprites).
+### WithDisguisingInfantryBody
+###### Inherits from: [`WithInfantryBody`](#withinfantrybody), `ConditionalTrait`.
+###### Requires trait(s): [`Disguise`](#disguise), [`RenderSprites`](#rendersprites).
 
 | Property | Default Value | Type | Attributes | Description |
 | -------- | ------------- | ---- | ---------- | ----------- |
 | MinIdleDelay | 30 | Integer |  |  |
 | MaxIdleDelay | 110 | Integer |  |  |
-| MoveSequence | run | String | SequenceReference(None) |  |
-| DefaultAttackSequence |  | String | SequenceReference(None) |  |
-| AttackSequences |  | Dictionary with Key: String, Value: Collection of String | SequenceReference(None) | Attack sequence to use for each armament. A dictionary of [armament name]: [sequence name(s)]. Multiple sequence names can be defined to specify per-burst animations. |
-| IdleSequences |  | Collection of String | SequenceReference(None) |  |
-| StandSequences | stand | Collection of String | SequenceReference(None) |  |
-| Palette |  | String | PaletteReference(IsPlayerPalette) | Custom palette name |
+| MoveSequence | run | String | SequenceReference (None) |  |
+| DefaultAttackSequence |  | String | SequenceReference (None) |  |
+| AttackSequences |  | Dictionary with Key: String, Value: Collection of String | SequenceReference (None) | Attack sequence to use for each armament. A dictionary of [armament name]: [sequence name(s)]. Multiple sequence names can be defined to specify per-burst animations. |
+| IdleSequences |  | Collection of String | SequenceReference (None) |  |
+| StandSequences | stand | Collection of String | SequenceReference (None) |  |
+| Palette |  | String | PaletteReference (IsPlayerPalette) | Custom palette name |
 | IsPlayerPalette | False | Boolean |  | Palette is a player palette BaseName |
 | RequiresCondition |  | BooleanExpression | ConsumedConditionReference | Boolean expression defining the condition to enable this trait. |
+
 ### WithDockingOverlay
 **Rendered on the refinery when a voxel harvester is docking and undocking.**
-
-Inherits from: [`PausableConditionalTrait`](#pausableconditionaltrait), [`ConditionalTrait`](#conditionaltrait), [`Trait`](#trait).
-
-Requires trait(s): [`BodyOrientation`](#bodyorientation), [`RenderSprites`](#rendersprites).
+###### Inherits from: `PausableConditionalTrait`, `ConditionalTrait`.
+###### Requires trait(s): [`BodyOrientation`](#bodyorientation), [`RenderSprites`](#rendersprites).
 
 | Property | Default Value | Type | Attributes | Description |
 | -------- | ------------- | ---- | ---------- | ----------- |
-| Sequence | unload-overlay | String | SequenceReference(None) | Sequence name to use |
+| Sequence | unload-overlay | String | SequenceReference (None) | Sequence name to use |
 | Offset | 0,0,0 | 3D World Vector |  | Position relative to body |
-| Palette |  | String | PaletteReference(IsPlayerPalette) | Custom palette name |
+| Palette |  | String | PaletteReference (IsPlayerPalette) | Custom palette name |
 | IsPlayerPalette | False | Boolean |  | Custom palette is a player palette BaseName |
 | PauseOnCondition |  | BooleanExpression | ConsumedConditionReference | Boolean expression defining the condition to pause this trait. |
 | RequiresCondition |  | BooleanExpression | ConsumedConditionReference | Boolean expression defining the condition to enable this trait. |
+
 ### WithEmbeddedTurretSpriteBody
 **This actor has turret art with facings baked into the sprite.**
-
-Inherits from: [`WithSpriteBody`](#withspritebody), [`PausableConditionalTrait`](#pausableconditionaltrait), [`ConditionalTrait`](#conditionaltrait), [`Trait`](#trait).
-
-Requires trait(s): [`BodyOrientation`](#bodyorientation), [`RenderSprites`](#rendersprites), [`Turreted`](#turreted).
+###### Inherits from: [`WithSpriteBody`](#withspritebody), `PausableConditionalTrait`, `ConditionalTrait`.
+###### Requires trait(s): [`BodyOrientation`](#bodyorientation), [`RenderSprites`](#rendersprites), [`Turreted`](#turreted).
 
 | Property | Default Value | Type | Attributes | Description |
 | -------- | ------------- | ---- | ---------- | ----------- |
 | QuantizedFacings | -1 | Integer |  | Number of facings for gameplay calculations. -1 indicates auto-detection from the sequence. |
-| StartSequence |  | String | SequenceReference(None) | Animation to play when the actor is created. |
-| Sequence | idle | String | SequenceReference(None) | Animation to play when the actor is idle. |
+| StartSequence |  | String | SequenceReference (None) | Animation to play when the actor is created. |
+| Sequence | idle | String | SequenceReference (None) | Animation to play when the actor is idle. |
 | Name | body | String |  | Identifier used to assign modifying traits to this sprite body. |
 | ForceToGround | False | Boolean |  | Forces sprite body to be rendered on ground regardless of actor altitude (for example for custom shadow sprites). |
-| Palette |  | String | PaletteReference(IsPlayerPalette) | Custom palette name. |
+| Palette |  | String | PaletteReference (IsPlayerPalette) | Custom palette name. |
 | IsPlayerPalette | False | Boolean |  | Palette is a player palette BaseName. |
 | PauseOnCondition |  | BooleanExpression | ConsumedConditionReference | Boolean expression defining the condition to pause this trait. |
 | RequiresCondition |  | BooleanExpression | ConsumedConditionReference | Boolean expression defining the condition to enable this trait. |
-### WithGunboatBody
-Inherits from: [`WithSpriteBody`](#withspritebody), [`PausableConditionalTrait`](#pausableconditionaltrait), [`ConditionalTrait`](#conditionaltrait), [`Trait`](#trait).
 
-Requires trait(s): [`BodyOrientation`](#bodyorientation), [`RenderSprites`](#rendersprites), [`Turreted`](#turreted).
+### WithGunboatBody
+###### Inherits from: [`WithSpriteBody`](#withspritebody), `PausableConditionalTrait`, `ConditionalTrait`.
+###### Requires trait(s): [`BodyOrientation`](#bodyorientation), [`RenderSprites`](#rendersprites), [`Turreted`](#turreted).
 
 | Property | Default Value | Type | Attributes | Description |
 | -------- | ------------- | ---- | ---------- | ----------- |
 | Turret | primary | String |  | Turreted 'Turret' key to display |
-| LeftSequence | left | String | SequenceReference(None) |  |
-| RightSequence | right | String | SequenceReference(None) |  |
-| WakeLeftSequence | wake-left | String | SequenceReference(None) |  |
-| WakeRightSequence | wake-right | String | SequenceReference(None) |  |
-| StartSequence |  | String | SequenceReference(None) | Animation to play when the actor is created. |
-| Sequence | idle | String | SequenceReference(None) | Animation to play when the actor is idle. |
+| LeftSequence | left | String | SequenceReference (None) |  |
+| RightSequence | right | String | SequenceReference (None) |  |
+| WakeLeftSequence | wake-left | String | SequenceReference (None) |  |
+| WakeRightSequence | wake-right | String | SequenceReference (None) |  |
+| StartSequence |  | String | SequenceReference (None) | Animation to play when the actor is created. |
+| Sequence | idle | String | SequenceReference (None) | Animation to play when the actor is idle. |
 | Name | body | String |  | Identifier used to assign modifying traits to this sprite body. |
 | ForceToGround | False | Boolean |  | Forces sprite body to be rendered on ground regardless of actor altitude (for example for custom shadow sprites). |
-| Palette |  | String | PaletteReference(IsPlayerPalette) | Custom palette name. |
+| Palette |  | String | PaletteReference (IsPlayerPalette) | Custom palette name. |
 | IsPlayerPalette | False | Boolean |  | Palette is a player palette BaseName. |
 | PauseOnCondition |  | BooleanExpression | ConsumedConditionReference | Boolean expression defining the condition to pause this trait. |
 | RequiresCondition |  | BooleanExpression | ConsumedConditionReference | Boolean expression defining the condition to enable this trait. |
-### WithHarvesterSpriteBody
-Inherits from: [`WithFacingSpriteBody`](#withfacingspritebody), [`WithSpriteBody`](#withspritebody), [`PausableConditionalTrait`](#pausableconditionaltrait), [`ConditionalTrait`](#conditionaltrait), [`Trait`](#trait).
 
-Requires trait(s): [`BodyOrientation`](#bodyorientation), [`Harvester`](#harvester), [`RenderSprites`](#rendersprites).
+### WithHarvesterSpriteBody
+###### Inherits from: [`WithFacingSpriteBody`](#withfacingspritebody), [`WithSpriteBody`](#withspritebody), `PausableConditionalTrait`, `ConditionalTrait`.
+###### Requires trait(s): [`BodyOrientation`](#bodyorientation), [`Harvester`](#harvester), [`RenderSprites`](#rendersprites).
 
 | Property | Default Value | Type | Attributes | Description |
 | -------- | ------------- | ---- | ---------- | ----------- |
 | ImageByFullness |  | Collection of String |  | Images switched between depending on fullness of harvester. Overrides RenderSprites.Image. |
-| StartSequence |  | String | SequenceReference(None) | Animation to play when the actor is created. |
-| Sequence | idle | String | SequenceReference(None) | Animation to play when the actor is idle. |
+| StartSequence |  | String | SequenceReference (None) | Animation to play when the actor is created. |
+| Sequence | idle | String | SequenceReference (None) | Animation to play when the actor is idle. |
 | Name | body | String |  | Identifier used to assign modifying traits to this sprite body. |
 | ForceToGround | False | Boolean |  | Forces sprite body to be rendered on ground regardless of actor altitude (for example for custom shadow sprites). |
-| Palette |  | String | PaletteReference(IsPlayerPalette) | Custom palette name. |
+| Palette |  | String | PaletteReference (IsPlayerPalette) | Custom palette name. |
 | IsPlayerPalette | False | Boolean |  | Palette is a player palette BaseName. |
 | PauseOnCondition |  | BooleanExpression | ConsumedConditionReference | Boolean expression defining the condition to pause this trait. |
 | RequiresCondition |  | BooleanExpression | ConsumedConditionReference | Boolean expression defining the condition to enable this trait. |
-### WithLandingCraftAnimation
-Inherits from: [`Trait`](#trait).
 
-Requires trait(s): [`Cargo`](#cargo), [`WithSpriteBody`](#withspritebody).
+### WithLandingCraftAnimation
+###### Requires trait(s): [`Cargo`](#cargo), [`WithSpriteBody`](#withspritebody).
 
 | Property | Default Value | Type | Attributes | Description |
 | -------- | ------------- | ---- | ---------- | ----------- |
 | OpenTerrainTypes | Clear | Set of String |  |  |
-| OpenSequence | open | String | SequenceReference(None) |  |
-| CloseSequence | close | String | SequenceReference(None) |  |
-| UnloadSequence | unload | String | SequenceReference(None) |  |
+| OpenSequence | open | String | SequenceReference (None) |  |
+| CloseSequence | close | String | SequenceReference (None) |  |
+| UnloadSequence | unload | String | SequenceReference (None) |  |
 | Body | body | String |  | Which sprite body to play the animation on. |
-### WithSplitAttackPaletteInfantryBody
-Inherits from: [`WithInfantryBody`](#withinfantrybody), [`ConditionalTrait`](#conditionaltrait), [`Trait`](#trait).
 
-Requires trait(s): [`RenderSprites`](#rendersprites).
+### WithSplitAttackPaletteInfantryBody
+###### Inherits from: [`WithInfantryBody`](#withinfantrybody), `ConditionalTrait`.
+###### Requires trait(s): [`RenderSprites`](#rendersprites).
 
 | Property | Default Value | Type | Attributes | Description |
 | -------- | ------------- | ---- | ---------- | ----------- |
-| SplitAttackPalette |  | String | PaletteReference(False) | Palette to use for the split attack rendering. |
+| SplitAttackPalette |  | String | PaletteReference (False) | Palette to use for the split attack rendering. |
 | SplitAttackSuffix | muzzle | String |  | Sequence suffix to use. |
 | MinIdleDelay | 30 | Integer |  |  |
 | MaxIdleDelay | 110 | Integer |  |  |
-| MoveSequence | run | String | SequenceReference(None) |  |
-| DefaultAttackSequence |  | String | SequenceReference(None) |  |
-| AttackSequences |  | Dictionary with Key: String, Value: Collection of String | SequenceReference(None) | Attack sequence to use for each armament. A dictionary of [armament name]: [sequence name(s)]. Multiple sequence names can be defined to specify per-burst animations. |
-| IdleSequences |  | Collection of String | SequenceReference(None) |  |
-| StandSequences | stand | Collection of String | SequenceReference(None) |  |
-| Palette |  | String | PaletteReference(IsPlayerPalette) | Custom palette name |
+| MoveSequence | run | String | SequenceReference (None) |  |
+| DefaultAttackSequence |  | String | SequenceReference (None) |  |
+| AttackSequences |  | Dictionary with Key: String, Value: Collection of String | SequenceReference (None) | Attack sequence to use for each armament. A dictionary of [armament name]: [sequence name(s)]. Multiple sequence names can be defined to specify per-burst animations. |
+| IdleSequences |  | Collection of String | SequenceReference (None) |  |
+| StandSequences | stand | Collection of String | SequenceReference (None) |  |
+| Palette |  | String | PaletteReference (IsPlayerPalette) | Custom palette name |
 | IsPlayerPalette | False | Boolean |  | Palette is a player palette BaseName |
 | RequiresCondition |  | BooleanExpression | ConsumedConditionReference | Boolean expression defining the condition to enable this trait. |
+
 ### WithTeslaChargeAnimation
 **This actor displays a charge-up animation before firing.**
-
-Inherits from: [`Trait`](#trait).
-
-Requires trait(s): [`RenderSprites`](#rendersprites), [`WithSpriteBody`](#withspritebody).
+###### Requires trait(s): [`RenderSprites`](#rendersprites), [`WithSpriteBody`](#withspritebody).
 
 | Property | Default Value | Type | Attributes | Description |
 | -------- | ------------- | ---- | ---------- | ----------- |
-| ChargeSequence | active | String | SequenceReference(None) | Sequence to use for charge animation. |
+| ChargeSequence | active | String | SequenceReference (None) | Sequence to use for charge animation. |
 | Body | body | String |  | Which sprite body to play the animation on. |
+
 ### WithTeslaChargeOverlay
 **Rendered together with AttackCharge.**
-
-Inherits from: [`Trait`](#trait).
-
-Requires trait(s): [`RenderSprites`](#rendersprites).
+###### Requires trait(s): [`RenderSprites`](#rendersprites).
 
 | Property | Default Value | Type | Attributes | Description |
 | -------- | ------------- | ---- | ---------- | ----------- |
-| Sequence | active | String | SequenceReference(None) | Sequence name to use |
-| Palette |  | String | PaletteReference(IsPlayerPalette) | Custom palette name |
+| Sequence | active | String | SequenceReference (None) | Sequence name to use |
+| Palette |  | String | PaletteReference (IsPlayerPalette) | Custom palette name |
 | IsPlayerPalette | False | Boolean |  | Custom palette is a player palette BaseName |
-### WithVoxelUnloadBody
-Inherits from: [`Trait`](#trait).
 
-Requires trait(s): [`RenderVoxels`](#rendervoxels).
+### WithVoxelUnloadBody
+###### Requires trait(s): [`RenderVoxels`](#rendervoxels).
 
 | Property | Default Value | Type | Attributes | Description |
 | -------- | ------------- | ---- | ---------- | ----------- |
 | UnloadSequence | unload | String |  | Voxel sequence name to use when docked to a refinery. |
 | IdleSequence | idle | String |  | Voxel sequence name to use when undocked from a refinery. |
 | ShowShadow | True | Boolean |  | Defines if the Voxel should have a shadow. |
-### WithVoxelWalkerBody
-Inherits from: [`PausableConditionalTrait`](#pausableconditionaltrait), [`ConditionalTrait`](#conditionaltrait), [`Trait`](#trait).
 
-Requires trait(s): [`RenderVoxels`](#rendervoxels).
+### WithVoxelWalkerBody
+###### Inherits from: `PausableConditionalTrait`, `ConditionalTrait`.
+###### Requires trait(s): [`RenderVoxels`](#rendervoxels).
 
 | Property | Default Value | Type | Attributes | Description |
 | -------- | ------------- | ---- | ---------- | ----------- |
@@ -1196,82 +1157,68 @@ Requires trait(s): [`RenderVoxels`](#rendervoxels).
 
 ### ChatCommands
 **Enables commands triggered by typing them into the chatbox. Attach this to the world actor.**
-
-Inherits from: [`TraitInfo`1`](#traitinfo`1), [`Trait`](#trait).
+###### Inherits from: `TraitInfo`1`.
 
 ### DebugVisualizationCommands
 **Enables visualization commands via the chatbox. Attach this to the world actor.**
-
-Inherits from: [`TraitInfo`1`](#traitinfo`1), [`Trait`](#trait).
+###### Inherits from: `TraitInfo`1`.
 
 ### DevCommands
 **Enables developer cheats via the chatbox. Attach this to the world actor.**
-
-Inherits from: [`TraitInfo`1`](#traitinfo`1), [`Trait`](#trait).
+###### Inherits from: `TraitInfo`1`.
 
 ### HelpCommand
 **Shows a list of available commands in the chatbox. Attach this to the world actor.**
-
-Inherits from: [`TraitInfo`1`](#traitinfo`1), [`Trait`](#trait).
+###### Inherits from: `TraitInfo`1`.
 
 ### PlayerCommands
 **Allows the player to pause or surrender the game via the chatbox. Attach this to the world actor.**
-
-Inherits from: [`TraitInfo`1`](#traitinfo`1), [`Trait`](#trait).
-
+###### Inherits from: `TraitInfo`1`.
 
 ## OpenRA.Mods.Common.Scripting
 
 ### LuaScript
 **Part of the new Lua API.**
-
-Inherits from: [`Trait`](#trait).
-
-Requires trait(s): [`SpawnMapActors`](#spawnmapactors).
+###### Requires trait(s): [`SpawnMapActors`](#spawnmapactors).
 
 | Property | Default Value | Type | Attributes | Description |
 | -------- | ------------- | ---- | ---------- | ----------- |
 | Scripts |  | Set of String |  |  |
+
 ### ScriptTriggers
 **Allows map scripts to attach triggers to this actor via the Triggers global.**
-
-Inherits from: [`Trait`](#trait).
-
 
 ## OpenRA.Mods.Common.Traits
 
 ### AcceptsDeliveredCash
 **Tag trait for actors with `DeliversCash`.**
 
-Inherits from: [`Trait`](#trait).
-
 | Property | Default Value | Type | Attributes | Description |
 | -------- | ------------- | ---- | ---------- | ----------- |
 | ValidTypes |  | Set of String |  | Accepted `DeliversCash` types. Leave empty to accept all types. |
 | ValidRelationships | Ally | PlayerRelationship |  | Player relationships the owner of the delivering actor needs. |
 | Sounds |  | Collection of String |  | Play a randomly selected sound from this list when accepting cash. |
+
 ### AcceptsDeliveredExperience
 **Tag trait for actors with `DeliversExperience`.**
-
-Inherits from: [`Trait`](#trait).
-
-Requires trait(s): [`GainsExperience`](#gainsexperience).
+###### Requires trait(s): [`GainsExperience`](#gainsexperience).
 
 | Property | Default Value | Type | Attributes | Description |
 | -------- | ------------- | ---- | ---------- | ----------- |
 | ValidTypes |  | Set of String |  | Accepted `DeliversExperience` types. Leave empty to accept all types. |
 | ValidRelationships | Ally | PlayerRelationship |  | Player relationships the owner of the delivering actor needs. |
+
 ### ActorSpawner
 **An actor with this trait indicates a valid spawn point for actors of ActorSpawnManager.**
-
-Inherits from: [`ConditionalTrait`](#conditionaltrait), [`Trait`](#trait).
+###### Inherits from: `ConditionalTrait`.
 
 | Property | Default Value | Type | Attributes | Description |
 | -------- | ------------- | ---- | ---------- | ----------- |
 | Types |  | Set of String |  | Type of ActorSpawner with which it connects. |
 | RequiresCondition |  | BooleanExpression | ConsumedConditionReference | Boolean expression defining the condition to enable this trait. |
+
 ### Aircraft
-Inherits from: [`PausableConditionalTrait`](#pausableconditionaltrait), [`ConditionalTrait`](#conditionaltrait), [`Trait`](#trait).
+###### Inherits from: `PausableConditionalTrait`, `ConditionalTrait`.
 
 | Property | Default Value | Type | Attributes | Description |
 | -------- | ------------- | ---- | ---------- | ----------- |
@@ -1317,16 +1264,16 @@ Inherits from: [`PausableConditionalTrait`](#pausableconditionaltrait), [`Condit
 | PreviewFacing | 384 | 1D World Angle |  | Facing to use for actor previews (map editor, color picker, etc) |
 | EditorFacingDisplayOrder | 3 | Integer |  | Display order for the facing slider in the map editor |
 | RequireForceMoveCondition |  | BooleanExpression | ConsumedConditionReference | Boolean expression defining the condition under which the regular (non-force) move cursor is disabled. |
-| Cursor | move | String | CursorReference(0) | Cursor to display when a move order can be issued at target location. |
-| BlockedCursor | move-blocked | String | CursorReference(0) | Cursor to display when a move order cannot be issued at target location. |
-| EnterCursor | enter | String | CursorReference(0) | Cursor to display when able to land at target building. |
-| EnterBlockedCursor | enter-blocked | String | CursorReference(0) | Cursor to display when unable to land at target building. |
+| Cursor | move | String | CursorReference (0) | Cursor to display when a move order can be issued at target location. |
+| BlockedCursor | move-blocked | String | CursorReference (0) | Cursor to display when a move order cannot be issued at target location. |
+| EnterCursor | enter | String | CursorReference (0) | Cursor to display when able to land at target building. |
+| EnterBlockedCursor | enter-blocked | String | CursorReference (0) | Cursor to display when unable to land at target building. |
 | PauseOnCondition |  | BooleanExpression | ConsumedConditionReference | Boolean expression defining the condition to pause this trait. |
 | RequiresCondition |  | BooleanExpression | ConsumedConditionReference | Boolean expression defining the condition to enable this trait. |
-### AttackAircraft
-Inherits from: [`AttackFollow`](#attackfollow), [`AttackBase`](#attackbase), [`PausableConditionalTrait`](#pausableconditionaltrait), [`ConditionalTrait`](#conditionaltrait), [`Trait`](#trait).
 
-Requires trait(s): [`Aircraft`](#aircraft).
+### AttackAircraft
+###### Inherits from: [`AttackFollow`](#attackfollow), `AttackBase`, `PausableConditionalTrait`, `ConditionalTrait`.
+###### Requires trait(s): [`Aircraft`](#aircraft).
 
 | Property | Default Value | Type | Attributes | Description |
 | -------- | ------------- | ---- | ---------- | ----------- |
@@ -1337,8 +1284,8 @@ Requires trait(s): [`Aircraft`](#aircraft).
 | PersistentTargeting | True | Boolean |  | Keep firing on targets even after attack order is cancelled |
 | RangeMargin | 1c0 | 1D World Distance |  | Range to stay away from min and max ranges to give some leeway if the target starts moving. |
 | Armaments | primary, secondary | Collection of String |  | Armament names |
-| Cursor |  | String | CursorReference(0) | Cursor to display when hovering over a valid target. |
-| OutsideRangeCursor |  | String | CursorReference(0) | Cursor to display when hovering over a valid target that is outside of range. |
+| Cursor |  | String | CursorReference (0) | Cursor to display when hovering over a valid target. |
+| OutsideRangeCursor |  | String | CursorReference (0) | Cursor to display when hovering over a valid target that is outside of range. |
 | TargetLineColor | DC143C | Color (RRGGBB[AA] notation) |  | Color to use for the target line. |
 | AttackRequiresEnteringCell | False | Boolean |  | Does the attack type require the attacker to enter the target's cell? |
 | TargetFrozenActors | False | Boolean |  | Allow firing into the fog to target frozen actors without requiring force-fire. |
@@ -1348,14 +1295,15 @@ Requires trait(s): [`Aircraft`](#aircraft).
 | FacingTolerance | 512 | 1D World Angle |  | Tolerance for attack angle. Range [0, 512], 512 covers 360 degrees. |
 | PauseOnCondition |  | BooleanExpression | ConsumedConditionReference | Boolean expression defining the condition to pause this trait. |
 | RequiresCondition |  | BooleanExpression | ConsumedConditionReference | Boolean expression defining the condition to enable this trait. |
+
 ### AttackBomber
-Inherits from: [`AttackBase`](#attackbase), [`PausableConditionalTrait`](#pausableconditionaltrait), [`ConditionalTrait`](#conditionaltrait), [`Trait`](#trait).
+###### Inherits from: `AttackBase`, `PausableConditionalTrait`, `ConditionalTrait`.
 
 | Property | Default Value | Type | Attributes | Description |
 | -------- | ------------- | ---- | ---------- | ----------- |
 | Armaments | primary, secondary | Collection of String |  | Armament names |
-| Cursor |  | String | CursorReference(0) | Cursor to display when hovering over a valid target. |
-| OutsideRangeCursor |  | String | CursorReference(0) | Cursor to display when hovering over a valid target that is outside of range. |
+| Cursor |  | String | CursorReference (0) | Cursor to display when hovering over a valid target. |
+| OutsideRangeCursor |  | String | CursorReference (0) | Cursor to display when hovering over a valid target that is outside of range. |
 | TargetLineColor | DC143C | Color (RRGGBB[AA] notation) |  | Color to use for the target line. |
 | AttackRequiresEnteringCell | False | Boolean |  | Does the attack type require the attacker to enter the target's cell? |
 | TargetFrozenActors | False | Boolean |  | Allow firing into the fog to target frozen actors without requiring force-fire. |
@@ -1365,12 +1313,10 @@ Inherits from: [`AttackBase`](#attackbase), [`PausableConditionalTrait`](#pausab
 | FacingTolerance | 512 | 1D World Angle |  | Tolerance for attack angle. Range [0, 512], 512 covers 360 degrees. |
 | PauseOnCondition |  | BooleanExpression | ConsumedConditionReference | Boolean expression defining the condition to pause this trait. |
 | RequiresCondition |  | BooleanExpression | ConsumedConditionReference | Boolean expression defining the condition to enable this trait. |
+
 ### FallsToEarth
 **Causes aircraft husks that are spawned in the air to crash to the ground.**
-
-Inherits from: [`Trait`](#trait).
-
-Requires trait(s): [`Aircraft`](#aircraft).
+###### Requires trait(s): [`Aircraft`](#aircraft).
 
 | Property | Default Value | Type | Attributes | Description |
 | -------- | ------------- | ---- | ---------- | ----------- |
@@ -1378,10 +1324,9 @@ Requires trait(s): [`Aircraft`](#aircraft).
 | MaximumSpinSpeed |  | 1D World Angle (optional) |  | Limit the maximum spin (in angle units per tick) that can be achieved while crashing. 0 disables spinning. Leave undefined for no limit. |
 | Moves | False | Boolean |  | Does the aircraft (husk) move forward at aircraft speed? |
 | Velocity | 0c43 | 1D World Distance |  | Velocity (per tick) at which aircraft falls to ground. |
+
 ### AmmoPool
 **Actor has a limited amount of ammo, after using it all the actor must reload in some way.**
-
-Inherits from: [`Trait`](#trait).
 
 | Property | Default Value | Type | Attributes | Description |
 | -------- | ------------- | ---- | ---------- | ----------- |
@@ -1393,21 +1338,20 @@ Inherits from: [`Trait`](#trait).
 | RearmSound |  | String |  | Sound to play for each reloaded ammo magazine. |
 | ReloadDelay | 50 | Integer |  | Time to reload per ReloadCount on airfield etc. |
 | AmmoCondition |  | String | GrantedConditionReference | The condition to grant to self for each ammo point in this pool. |
+
 ### AppearsOnMapPreview
 **Render this actor when creating the minimap while saving the map.**
-
-Inherits from: [`TraitInfo`1`](#traitinfo`1), [`Trait`](#trait).
+###### Inherits from: `TraitInfo`1`.
 
 | Property | Default Value | Type | Attributes | Description |
 | -------- | ------------- | ---- | ---------- | ----------- |
 | Color | 00000000 | Color (RRGGBB[AA] notation) |  | Use this color to render the actor, instead of owner player color. |
 | Terrain |  | String |  | Use this terrain color to render the actor, instead of owner player color. Overrides `Color` if both set. |
+
 ### Armament
 **Allows you to attach weapons to the unit (use @IdentifierSuffix for > 1)**
-
-Inherits from: [`PausableConditionalTrait`](#pausableconditionaltrait), [`ConditionalTrait`](#conditionaltrait), [`Trait`](#trait).
-
-Requires trait(s): [`AttackBase`](#attackbase).
+###### Inherits from: `PausableConditionalTrait`, `ConditionalTrait`.
+###### Requires trait(s): `AttackBase`.
 
 | Property | Default Value | Type | Attributes | Description |
 | -------- | ------------- | ---- | ---------- | ----------- |
@@ -1419,29 +1363,29 @@ Requires trait(s): [`AttackBase`](#attackbase).
 | LocalYaw |  | Collection of 1D World Angle |  | Muzzle yaw relative to turret or body. |
 | Recoil | 0c0 | 1D World Distance |  | Move the turret backwards when firing. |
 | RecoilRecovery | 0c9 | 1D World Distance |  | Recoil recovery per-frame |
-| MuzzleSequence |  | String | SequenceReference(None) | Muzzle flash sequence to render |
-| MuzzlePalette | effect | String | PaletteReference(False) | Palette to render Muzzle flash sequence in |
+| MuzzleSequence |  | String | SequenceReference (None) | Muzzle flash sequence to render |
+| MuzzlePalette | effect | String | PaletteReference (False) | Palette to render Muzzle flash sequence in |
 | ReloadingCondition |  | String | GrantedConditionReference | Condition to grant while reloading. |
 | TargetRelationships | Enemy | PlayerRelationship |  |  |
 | ForceTargetRelationships | Enemy, Neutral, Ally | PlayerRelationship |  |  |
-| Cursor | attack | String | CursorReference(0) | Cursor to display when hovering over a valid target. |
-| OutsideRangeCursor | attackoutsiderange | String | CursorReference(0) | Cursor to display when hovering over a valid target that is outside of range. |
+| Cursor | attack | String | CursorReference (0) | Cursor to display when hovering over a valid target. |
+| OutsideRangeCursor | attackoutsiderange | String | CursorReference (0) | Cursor to display when hovering over a valid target that is outside of range. |
 | AmmoUsage | 1 | Integer |  | Ammo the weapon consumes per shot. |
 | PauseOnCondition |  | BooleanExpression | ConsumedConditionReference | Boolean expression defining the condition to pause this trait. |
 | RequiresCondition |  | BooleanExpression | ConsumedConditionReference | Boolean expression defining the condition to enable this trait. |
+
 ### Armor
 **Used to define weapon efficiency modifiers with different percentages per Type.**
-
-Inherits from: [`ConditionalTrait`](#conditionaltrait), [`Trait`](#trait).
+###### Inherits from: `ConditionalTrait`.
 
 | Property | Default Value | Type | Attributes | Description |
 | -------- | ------------- | ---- | ---------- | ----------- |
 | Type |  | String |  |  |
 | RequiresCondition |  | BooleanExpression | ConsumedConditionReference | Boolean expression defining the condition to enable this trait. |
+
 ### AttackCharges
 **Actor must charge up its armaments before firing.**
-
-Inherits from: [`AttackOmni`](#attackomni), [`AttackBase`](#attackbase), [`PausableConditionalTrait`](#pausableconditionaltrait), [`ConditionalTrait`](#conditionaltrait), [`Trait`](#trait).
+###### Inherits from: [`AttackOmni`](#attackomni), `AttackBase`, `PausableConditionalTrait`, `ConditionalTrait`.
 
 | Property | Default Value | Type | Attributes | Description |
 | -------- | ------------- | ---- | ---------- | ----------- |
@@ -1450,8 +1394,8 @@ Inherits from: [`AttackOmni`](#attackomni), [`AttackBase`](#attackbase), [`Pausa
 | DischargeRate | 1 | Integer |  | Amount to decrease the charge level each tick without a valid target. |
 | ChargingCondition |  | String | GrantedConditionReference | The condition to grant to self while the charge level is greater than zero. |
 | Armaments | primary, secondary | Collection of String |  | Armament names |
-| Cursor |  | String | CursorReference(0) | Cursor to display when hovering over a valid target. |
-| OutsideRangeCursor |  | String | CursorReference(0) | Cursor to display when hovering over a valid target that is outside of range. |
+| Cursor |  | String | CursorReference (0) | Cursor to display when hovering over a valid target. |
+| OutsideRangeCursor |  | String | CursorReference (0) | Cursor to display when hovering over a valid target that is outside of range. |
 | TargetLineColor | DC143C | Color (RRGGBB[AA] notation) |  | Color to use for the target line. |
 | AttackRequiresEnteringCell | False | Boolean |  | Does the attack type require the attacker to enter the target's cell? |
 | TargetFrozenActors | False | Boolean |  | Allow firing into the fog to target frozen actors without requiring force-fire. |
@@ -1461,10 +1405,10 @@ Inherits from: [`AttackOmni`](#attackomni), [`AttackBase`](#attackbase), [`Pausa
 | FacingTolerance | 512 | 1D World Angle |  | Tolerance for attack angle. Range [0, 512], 512 covers 360 degrees. |
 | PauseOnCondition |  | BooleanExpression | ConsumedConditionReference | Boolean expression defining the condition to pause this trait. |
 | RequiresCondition |  | BooleanExpression | ConsumedConditionReference | Boolean expression defining the condition to enable this trait. |
+
 ### AttackFollow
 **Actor will follow units until in range to attack them.**
-
-Inherits from: [`AttackBase`](#attackbase), [`PausableConditionalTrait`](#pausableconditionaltrait), [`ConditionalTrait`](#conditionaltrait), [`Trait`](#trait).
+###### Inherits from: `AttackBase`, `PausableConditionalTrait`, `ConditionalTrait`.
 
 | Property | Default Value | Type | Attributes | Description |
 | -------- | ------------- | ---- | ---------- | ----------- |
@@ -1472,8 +1416,8 @@ Inherits from: [`AttackBase`](#attackbase), [`PausableConditionalTrait`](#pausab
 | PersistentTargeting | True | Boolean |  | Keep firing on targets even after attack order is cancelled |
 | RangeMargin | 1c0 | 1D World Distance |  | Range to stay away from min and max ranges to give some leeway if the target starts moving. |
 | Armaments | primary, secondary | Collection of String |  | Armament names |
-| Cursor |  | String | CursorReference(0) | Cursor to display when hovering over a valid target. |
-| OutsideRangeCursor |  | String | CursorReference(0) | Cursor to display when hovering over a valid target that is outside of range. |
+| Cursor |  | String | CursorReference (0) | Cursor to display when hovering over a valid target. |
+| OutsideRangeCursor |  | String | CursorReference (0) | Cursor to display when hovering over a valid target that is outside of range. |
 | TargetLineColor | DC143C | Color (RRGGBB[AA] notation) |  | Color to use for the target line. |
 | AttackRequiresEnteringCell | False | Boolean |  | Does the attack type require the attacker to enter the target's cell? |
 | TargetFrozenActors | False | Boolean |  | Allow firing into the fog to target frozen actors without requiring force-fire. |
@@ -1483,16 +1427,16 @@ Inherits from: [`AttackBase`](#attackbase), [`PausableConditionalTrait`](#pausab
 | FacingTolerance | 512 | 1D World Angle |  | Tolerance for attack angle. Range [0, 512], 512 covers 360 degrees. |
 | PauseOnCondition |  | BooleanExpression | ConsumedConditionReference | Boolean expression defining the condition to pause this trait. |
 | RequiresCondition |  | BooleanExpression | ConsumedConditionReference | Boolean expression defining the condition to enable this trait. |
+
 ### AttackFrontal
 **Unit got to face the target**
-
-Inherits from: [`AttackBase`](#attackbase), [`PausableConditionalTrait`](#pausableconditionaltrait), [`ConditionalTrait`](#conditionaltrait), [`Trait`](#trait).
+###### Inherits from: `AttackBase`, `PausableConditionalTrait`, `ConditionalTrait`.
 
 | Property | Default Value | Type | Attributes | Description |
 | -------- | ------------- | ---- | ---------- | ----------- |
 | Armaments | primary, secondary | Collection of String |  | Armament names |
-| Cursor |  | String | CursorReference(0) | Cursor to display when hovering over a valid target. |
-| OutsideRangeCursor |  | String | CursorReference(0) | Cursor to display when hovering over a valid target that is outside of range. |
+| Cursor |  | String | CursorReference (0) | Cursor to display when hovering over a valid target. |
+| OutsideRangeCursor |  | String | CursorReference (0) | Cursor to display when hovering over a valid target that is outside of range. |
 | TargetLineColor | DC143C | Color (RRGGBB[AA] notation) |  | Color to use for the target line. |
 | AttackRequiresEnteringCell | False | Boolean |  | Does the attack type require the attacker to enter the target's cell? |
 | TargetFrozenActors | False | Boolean |  | Allow firing into the fog to target frozen actors without requiring force-fire. |
@@ -1502,25 +1446,24 @@ Inherits from: [`AttackBase`](#attackbase), [`PausableConditionalTrait`](#pausab
 | FacingTolerance | 512 | 1D World Angle |  | Tolerance for attack angle. Range [0, 512], 512 covers 360 degrees. |
 | PauseOnCondition |  | BooleanExpression | ConsumedConditionReference | Boolean expression defining the condition to pause this trait. |
 | RequiresCondition |  | BooleanExpression | ConsumedConditionReference | Boolean expression defining the condition to enable this trait. |
+
 ### AttackGarrisoned
 **Cargo can fire their weapons out of fire ports.**
-
-Inherits from: [`AttackFollow`](#attackfollow), [`AttackBase`](#attackbase), [`PausableConditionalTrait`](#pausableconditionaltrait), [`ConditionalTrait`](#conditionaltrait), [`Trait`](#trait).
-
-Requires trait(s): [`Cargo`](#cargo).
+###### Inherits from: [`AttackFollow`](#attackfollow), `AttackBase`, `PausableConditionalTrait`, `ConditionalTrait`.
+###### Requires trait(s): [`Cargo`](#cargo).
 
 | Property | Default Value | Type | Attributes | Description |
 | -------- | ------------- | ---- | ---------- | ----------- |
 | PortOffsets |  | Collection of 3D World Vector | Require | Fire port offsets in local coordinates. |
 | PortYaws |  | Collection of 1D World Angle | Require | Fire port yaw angles. |
 | PortCones |  | Collection of 1D World Angle | Require | Fire port yaw cone angle. |
-| MuzzlePalette | effect | String | PaletteReference(False) |  |
+| MuzzlePalette | effect | String | PaletteReference (False) |  |
 | OpportunityFire | True | Boolean |  | Automatically acquire and fire on targets of opportunity when not actively attacking. |
 | PersistentTargeting | True | Boolean |  | Keep firing on targets even after attack order is cancelled |
 | RangeMargin | 1c0 | 1D World Distance |  | Range to stay away from min and max ranges to give some leeway if the target starts moving. |
 | Armaments | primary, secondary | Collection of String |  | Armament names |
-| Cursor |  | String | CursorReference(0) | Cursor to display when hovering over a valid target. |
-| OutsideRangeCursor |  | String | CursorReference(0) | Cursor to display when hovering over a valid target that is outside of range. |
+| Cursor |  | String | CursorReference (0) | Cursor to display when hovering over a valid target. |
+| OutsideRangeCursor |  | String | CursorReference (0) | Cursor to display when hovering over a valid target that is outside of range. |
 | TargetLineColor | DC143C | Color (RRGGBB[AA] notation) |  | Color to use for the target line. |
 | AttackRequiresEnteringCell | False | Boolean |  | Does the attack type require the attacker to enter the target's cell? |
 | TargetFrozenActors | False | Boolean |  | Allow firing into the fog to target frozen actors without requiring force-fire. |
@@ -1530,14 +1473,15 @@ Requires trait(s): [`Cargo`](#cargo).
 | FacingTolerance | 512 | 1D World Angle |  | Tolerance for attack angle. Range [0, 512], 512 covers 360 degrees. |
 | PauseOnCondition |  | BooleanExpression | ConsumedConditionReference | Boolean expression defining the condition to pause this trait. |
 | RequiresCondition |  | BooleanExpression | ConsumedConditionReference | Boolean expression defining the condition to enable this trait. |
+
 ### AttackOmni
-Inherits from: [`AttackBase`](#attackbase), [`PausableConditionalTrait`](#pausableconditionaltrait), [`ConditionalTrait`](#conditionaltrait), [`Trait`](#trait).
+###### Inherits from: `AttackBase`, `PausableConditionalTrait`, `ConditionalTrait`.
 
 | Property | Default Value | Type | Attributes | Description |
 | -------- | ------------- | ---- | ---------- | ----------- |
 | Armaments | primary, secondary | Collection of String |  | Armament names |
-| Cursor |  | String | CursorReference(0) | Cursor to display when hovering over a valid target. |
-| OutsideRangeCursor |  | String | CursorReference(0) | Cursor to display when hovering over a valid target that is outside of range. |
+| Cursor |  | String | CursorReference (0) | Cursor to display when hovering over a valid target. |
+| OutsideRangeCursor |  | String | CursorReference (0) | Cursor to display when hovering over a valid target that is outside of range. |
 | TargetLineColor | DC143C | Color (RRGGBB[AA] notation) |  | Color to use for the target line. |
 | AttackRequiresEnteringCell | False | Boolean |  | Does the attack type require the attacker to enter the target's cell? |
 | TargetFrozenActors | False | Boolean |  | Allow firing into the fog to target frozen actors without requiring force-fire. |
@@ -1547,12 +1491,11 @@ Inherits from: [`AttackBase`](#attackbase), [`PausableConditionalTrait`](#pausab
 | FacingTolerance | 512 | 1D World Angle |  | Tolerance for attack angle. Range [0, 512], 512 covers 360 degrees. |
 | PauseOnCondition |  | BooleanExpression | ConsumedConditionReference | Boolean expression defining the condition to pause this trait. |
 | RequiresCondition |  | BooleanExpression | ConsumedConditionReference | Boolean expression defining the condition to enable this trait. |
+
 ### AttackTurreted
 **Actor has a visual turret used to attack.**
-
-Inherits from: [`AttackFollow`](#attackfollow), [`AttackBase`](#attackbase), [`PausableConditionalTrait`](#pausableconditionaltrait), [`ConditionalTrait`](#conditionaltrait), [`Trait`](#trait).
-
-Requires trait(s): [`Turreted`](#turreted).
+###### Inherits from: [`AttackFollow`](#attackfollow), `AttackBase`, `PausableConditionalTrait`, `ConditionalTrait`.
+###### Requires trait(s): [`Turreted`](#turreted).
 
 | Property | Default Value | Type | Attributes | Description |
 | -------- | ------------- | ---- | ---------- | ----------- |
@@ -1561,8 +1504,8 @@ Requires trait(s): [`Turreted`](#turreted).
 | PersistentTargeting | True | Boolean |  | Keep firing on targets even after attack order is cancelled |
 | RangeMargin | 1c0 | 1D World Distance |  | Range to stay away from min and max ranges to give some leeway if the target starts moving. |
 | Armaments | primary, secondary | Collection of String |  | Armament names |
-| Cursor |  | String | CursorReference(0) | Cursor to display when hovering over a valid target. |
-| OutsideRangeCursor |  | String | CursorReference(0) | Cursor to display when hovering over a valid target that is outside of range. |
+| Cursor |  | String | CursorReference (0) | Cursor to display when hovering over a valid target. |
+| OutsideRangeCursor |  | String | CursorReference (0) | Cursor to display when hovering over a valid target that is outside of range. |
 | TargetLineColor | DC143C | Color (RRGGBB[AA] notation) |  | Color to use for the target line. |
 | AttackRequiresEnteringCell | False | Boolean |  | Does the attack type require the attacker to enter the target's cell? |
 | TargetFrozenActors | False | Boolean |  | Allow firing into the fog to target frozen actors without requiring force-fire. |
@@ -1572,10 +1515,9 @@ Requires trait(s): [`Turreted`](#turreted).
 | FacingTolerance | 512 | 1D World Angle |  | Tolerance for attack angle. Range [0, 512], 512 covers 360 degrees. |
 | PauseOnCondition |  | BooleanExpression | ConsumedConditionReference | Boolean expression defining the condition to pause this trait. |
 | RequiresCondition |  | BooleanExpression | ConsumedConditionReference | Boolean expression defining the condition to enable this trait. |
+
 ### AttackMove
 **Provides access to the attack-move command, which will make the actor automatically engage viable targets while moving to the destination.**
-
-Inherits from: [`Trait`](#trait).
 
 | Property | Default Value | Type | Attributes | Description |
 | -------- | ------------- | ---- | ---------- | ----------- |
@@ -1584,16 +1526,15 @@ Inherits from: [`Trait`](#trait).
 | AttackMoveCondition |  | String | GrantedConditionReference | The condition to grant to self while an attack-move is active. |
 | AssaultMoveCondition |  | String | GrantedConditionReference | The condition to grant to self while an assault-move is active. |
 | MoveIntoShroud | True | Boolean |  | Can the actor be ordered to move in to shroud? |
-| AttackMoveCursor | attackmove | String | CursorReference(0) |  |
-| AttackMoveBlockedCursor | attackmove-blocked | String | CursorReference(0) |  |
-| AssaultMoveCursor | assaultmove | String | CursorReference(0) |  |
-| AssaultMoveBlockedCursor | assaultmove-blocked | String | CursorReference(0) |  |
+| AttackMoveCursor | attackmove | String | CursorReference (0) |  |
+| AttackMoveBlockedCursor | attackmove-blocked | String | CursorReference (0) |  |
+| AssaultMoveCursor | assaultmove | String | CursorReference (0) |  |
+| AssaultMoveBlockedCursor | assaultmove-blocked | String | CursorReference (0) |  |
+
 ### AttackWander
 **Will AttackMove to a random location within MoveRadius when idle. This conflicts with player orders and should only be added to animal creeps.**
-
-Inherits from: [`Wanders`](#wanders), [`ConditionalTrait`](#conditionaltrait), [`Trait`](#trait).
-
-Requires trait(s): [`AttackMove`](#attackmove).
+###### Inherits from: [`Wanders`](#wanders), `ConditionalTrait`.
+###### Requires trait(s): [`AttackMove`](#attackmove).
 
 | Property | Default Value | Type | Attributes | Description |
 | -------- | ------------- | ---- | ---------- | ----------- |
@@ -1603,10 +1544,10 @@ Requires trait(s): [`AttackMove`](#attackmove).
 | MaxMoveDelay | 0 | Integer |  | Maximum amount of ticks the actor will sit idly before starting to wander. |
 | AvoidTerrainTypes |  | Set of String |  | The terrain types that this actor should avoid wandering on to. |
 | RequiresCondition |  | BooleanExpression | ConsumedConditionReference | Boolean expression defining the condition to enable this trait. |
+
 ### AutoCarryable
 **Can be carried by units with the trait `Carryall`.**
-
-Inherits from: [`Carryable`](#carryable), [`ConditionalTrait`](#conditionaltrait), [`Trait`](#trait).
+###### Inherits from: [`Carryable`](#carryable), `ConditionalTrait`.
 
 | Property | Default Value | Type | Attributes | Description |
 | -------- | ------------- | ---- | ---------- | ----------- |
@@ -1616,36 +1557,34 @@ Inherits from: [`Carryable`](#carryable), [`ConditionalTrait`](#conditionaltrait
 | LockedCondition |  | String | GrantedConditionReference | The condition to grant to self while being locked for carry. |
 | LocalOffset | 0,0,0 | 3D World Vector |  | Carryall attachment point relative to body. |
 | RequiresCondition |  | BooleanExpression | ConsumedConditionReference | Boolean expression defining the condition to enable this trait. |
+
 ### AutoCarryall
 **Automatically transports harvesters with the Carryable trait between resource fields and refineries.**
-
-Inherits from: [`Carryall`](#carryall), [`Trait`](#trait).
-
-Requires trait(s): [`Aircraft`](#aircraft), [`BodyOrientation`](#bodyorientation).
+###### Inherits from: [`Carryall`](#carryall).
+###### Requires trait(s): [`Aircraft`](#aircraft), [`BodyOrientation`](#bodyorientation).
 
 | Property | Default Value | Type | Attributes | Description |
 | -------- | ------------- | ---- | ---------- | ----------- |
-| InitialActor |  | String | ActorReference(OpenRA.Mods.Common.Traits.CarryableInfo, OpenRA.Mods.Common, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null) | Actor type that is initially spawned into this actor. |
+| InitialActor |  | String | ActorReference (OpenRA.Mods.Common.Traits.CarryableInfo, OpenRA.Mods.Common, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null) | Actor type that is initially spawned into this actor. |
 | BeforeLoadDelay | 0 | Integer |  | Delay (in ticks) on the ground while attaching an actor to the carryall. |
 | BeforeUnloadDelay | 0 | Integer |  | Delay (in ticks) on the ground while detaching an actor from the carryall. |
 | LocalOffset | 0,0,0 | 3D World Vector |  | Carryable attachment point relative to body. |
 | DropRange | 5c0 | 1D World Distance |  | Radius around the target drop location that are considered if the target tile is blocked. |
-| UnloadCursor | deploy | String | CursorReference(0) | Cursor to display when able to unload the passengers. |
-| UnloadBlockedCursor | deploy-blocked | String | CursorReference(0) | Cursor to display when unable to unload the passengers. |
+| UnloadCursor | deploy | String | CursorReference (0) | Cursor to display when able to unload the passengers. |
+| UnloadBlockedCursor | deploy-blocked | String | CursorReference (0) | Cursor to display when unable to unload the passengers. |
 | AllowDropOff | False | Boolean |  | Allow moving and unloading with one order using force-move |
-| DropOffCursor | ability | String | CursorReference(0) | Cursor to display when able to drop off the passengers at location. |
-| DropOffBlockedCursor | move-blocked | String | CursorReference(0) | Cursor to display when unable to drop off the passengers at location. |
-| PickUpCursor | ability | String | CursorReference(0) | Cursor to display when picking up the passengers. |
+| DropOffCursor | ability | String | CursorReference (0) | Cursor to display when able to drop off the passengers at location. |
+| DropOffBlockedCursor | move-blocked | String | CursorReference (0) | Cursor to display when unable to drop off the passengers at location. |
+| PickUpCursor | ability | String | CursorReference (0) | Cursor to display when picking up the passengers. |
 | CarryCondition |  | String | GrantedConditionReference | Condition to grant to the Carryall while it is carrying something. |
-| CarryableConditions |  | Dictionary with Key: String, Value: String | ActorReference(None) | Conditions to grant when a specified actor is being carried. A dictionary of [actor name]: [condition]. |
+| CarryableConditions |  | Dictionary with Key: String, Value: String | ActorReference (None) | Conditions to grant when a specified actor is being carried. A dictionary of [actor name]: [condition]. |
 | Voice | Action | String | VoiceReference |  |
 | TargetLineColor | FFFF00 | Color (RRGGBB[AA] notation) |  | Color to use for the target line. |
+
 ### AutoTarget
 **The actor will automatically engage the enemy when it is in range.**
-
-Inherits from: [`ConditionalTrait`](#conditionaltrait), [`Trait`](#trait).
-
-Requires trait(s): [`AttackBase`](#attackbase).
+###### Inherits from: `ConditionalTrait`.
+###### Requires trait(s): `AttackBase`.
 
 | Property | Default Value | Type | Attributes | Description |
 | -------- | ------------- | ---- | ---------- | ----------- |
@@ -1664,12 +1603,11 @@ Requires trait(s): [`AttackBase`](#attackbase).
 | MaximumScanTimeInterval | 8 | Integer |  | Ticks to wait until next AutoTarget: attempt. |
 | EditorStanceDisplayOrder | 1 | Integer |  | Display order for the stance dropdown in the map editor |
 | RequiresCondition |  | BooleanExpression | ConsumedConditionReference | Boolean expression defining the condition to enable this trait. |
+
 ### AutoTargetPriority
 **Specifies the target types and relative priority used by AutoTarget to decide what to target.**
-
-Inherits from: [`ConditionalTrait`](#conditionaltrait), [`Trait`](#trait).
-
-Requires trait(s): [`AutoTarget`](#autotarget).
+###### Inherits from: `ConditionalTrait`.
+###### Requires trait(s): [`AutoTarget`](#autotarget).
 
 | Property | Default Value | Type | Attributes | Description |
 | -------- | ------------- | ---- | ---------- | ----------- |
@@ -1678,28 +1616,28 @@ Requires trait(s): [`AutoTarget`](#autotarget).
 | ValidRelationships | Enemy, Neutral, Ally | PlayerRelationship |  | Relationships between actor's and target's owner needed for AutoTargeting. |
 | Priority | 1 | Integer |  | ValidTargets with larger priorities will be AutoTargeted before lower priorities. |
 | RequiresCondition |  | BooleanExpression | ConsumedConditionReference | Boolean expression defining the condition to enable this trait. |
+
 ### BlocksProjectiles
 **This actor blocks bullets and missiles with 'Blockable' property.**
-
-Inherits from: [`ConditionalTrait`](#conditionaltrait), [`Trait`](#trait).
+###### Inherits from: `ConditionalTrait`.
 
 | Property | Default Value | Type | Attributes | Description |
 | -------- | ------------- | ---- | ---------- | ----------- |
 | Height | 1c0 | 1D World Distance |  |  |
 | ValidRelationships | Enemy, Neutral, Ally | PlayerRelationship |  | Determines what projectiles to block based on their allegiance to the wall owner. |
 | RequiresCondition |  | BooleanExpression | ConsumedConditionReference | Boolean expression defining the condition to enable this trait. |
+
 ### BodyOrientation
-Inherits from: [`Trait`](#trait).
 
 | Property | Default Value | Type | Attributes | Description |
 | -------- | ------------- | ---- | ---------- | ----------- |
 | QuantizedFacings | -1 | Integer |  | Number of facings for gameplay calculations. -1 indicates auto-detection from another trait. |
 | CameraPitch | 113 | 1D World Angle |  | Camera pitch for rotation calculations. |
 | UseClassicPerspectiveFudge | True | Boolean |  | Fudge the coordinate system angles to simulate non-top-down perspective in mods with square cells. |
+
 ### BaseBuilderBotModule
 **Manages AI base construction.**
-
-Inherits from: [`ConditionalTrait`](#conditionaltrait), [`Trait`](#trait).
+###### Inherits from: `ConditionalTrait`.
 
 | Property | Default Value | Type | Attributes | Description |
 | -------- | ------------- | ---- | ---------- | ----------- |
@@ -1740,18 +1678,18 @@ Inherits from: [`ConditionalTrait`](#conditionaltrait), [`Trait`](#trait).
 | BuildingLimits |  | Dictionary with Key: String, Value: Integer |  | What buildings should the AI have a maximum limit to build. |
 | BuildingDelays |  | Dictionary with Key: String, Value: Integer |  | When should the AI start building specific buildings. |
 | RequiresCondition |  | BooleanExpression | ConsumedConditionReference | Boolean expression defining the condition to enable this trait. |
+
 ### BuildingRepairBotModule
 **Manages AI repairing base buildings.**
-
-Inherits from: [`ConditionalTrait`](#conditionaltrait), [`Trait`](#trait).
+###### Inherits from: `ConditionalTrait`.
 
 | Property | Default Value | Type | Attributes | Description |
 | -------- | ------------- | ---- | ---------- | ----------- |
 | RequiresCondition |  | BooleanExpression | ConsumedConditionReference | Boolean expression defining the condition to enable this trait. |
+
 ### CaptureManagerBotModule
 **Manages AI capturing logic.**
-
-Inherits from: [`ConditionalTrait`](#conditionaltrait), [`Trait`](#trait).
+###### Inherits from: `ConditionalTrait`.
 
 | Property | Default Value | Type | Attributes | Description |
 | -------- | ------------- | ---- | ---------- | ----------- |
@@ -1762,10 +1700,10 @@ Inherits from: [`ConditionalTrait`](#conditionaltrait), [`Trait`](#trait).
 | CheckCaptureTargetsForVisibility | True | Boolean |  | Should visibility (Shroud, Fog, Cloak, etc) be considered when searching for capturable targets? |
 | CapturableRelationships | Enemy, Neutral | PlayerRelationship |  | Player relationships that capturers should attempt to target. |
 | RequiresCondition |  | BooleanExpression | ConsumedConditionReference | Boolean expression defining the condition to enable this trait. |
+
 ### HarvesterBotModule
 **Put this on the Player actor. Manages bot harvesters to ensure they always continue harvesting as long as there are resources on the map.**
-
-Inherits from: [`ConditionalTrait`](#conditionaltrait), [`Trait`](#trait).
+###### Inherits from: `ConditionalTrait`.
 
 | Property | Default Value | Type | Attributes | Description |
 | -------- | ------------- | ---- | ---------- | ----------- |
@@ -1774,10 +1712,10 @@ Inherits from: [`ConditionalTrait`](#conditionaltrait), [`Trait`](#trait).
 | ScanForIdleHarvestersInterval | 50 | Integer |  | Interval (in ticks) between giving out orders to idle harvesters. |
 | HarvesterEnemyAvoidanceRadius | 8c0 | 1D World Distance |  | Avoid enemy actors nearby when searching for a new resource patch. Should be somewhere near the max weapon range. |
 | RequiresCondition |  | BooleanExpression | ConsumedConditionReference | Boolean expression defining the condition to enable this trait. |
+
 ### McvManagerBotModule
 **Manages AI MCVs.**
-
-Inherits from: [`ConditionalTrait`](#conditionaltrait), [`Trait`](#trait).
+###### Inherits from: `ConditionalTrait`.
 
 | Property | Default Value | Type | Attributes | Description |
 | -------- | ------------- | ---- | ---------- | ----------- |
@@ -1790,10 +1728,10 @@ Inherits from: [`ConditionalTrait`](#conditionaltrait), [`Trait`](#trait).
 | MaxBaseRadius | 20 | Integer |  | Maximum distance in cells from center of the base when checking for MCV deployment location. Only applies if RestrictMCVDeploymentFallbackToBase is enabled and there's at least one construction yard. |
 | RestrictMCVDeploymentFallbackToBase | True | Boolean |  | Should deployment of additional MCVs be restricted to MaxBaseRadius if explicit deploy locations are missing or occupied? |
 | RequiresCondition |  | BooleanExpression | ConsumedConditionReference | Boolean expression defining the condition to enable this trait. |
+
 ### SquadManagerBotModule
 **Manages AI squads.**
-
-Inherits from: [`ConditionalTrait`](#conditionaltrait), [`Trait`](#trait).
+###### Inherits from: `ConditionalTrait`.
 
 | Property | Default Value | Type | Attributes | Description |
 | -------- | ------------- | ---- | ---------- | ----------- |
@@ -1818,21 +1756,20 @@ Inherits from: [`ConditionalTrait`](#conditionaltrait), [`Trait`](#trait).
 | ProtectionScanRadius | 8 | Integer |  | Radius in cells that protecting squads should scan for enemies around their position. |
 | IgnoredEnemyTargetTypes |  | Collection of TargetableType |  | Enemy target types to never target. |
 | RequiresCondition |  | BooleanExpression | ConsumedConditionReference | Boolean expression defining the condition to enable this trait. |
+
 ### SupportPowerBotModule
 **Manages bot support power handling.**
-
-Inherits from: [`ConditionalTrait`](#conditionaltrait), [`Trait`](#trait).
-
-Requires trait(s): [`SupportPowerManager`](#supportpowermanager).
+###### Inherits from: `ConditionalTrait`.
+###### Requires trait(s): [`SupportPowerManager`](#supportpowermanager).
 
 | Property | Default Value | Type | Attributes | Description |
 | -------- | ------------- | ---- | ---------- | ----------- |
 | Decisions |  | Collection of SupportPowerDecision |  | Tells the AI how to use its support powers. |
 | RequiresCondition |  | BooleanExpression | ConsumedConditionReference | Boolean expression defining the condition to enable this trait. |
+
 ### UnitBuilderBotModule
 **Controls AI unit production.**
-
-Inherits from: [`ConditionalTrait`](#conditionaltrait), [`Trait`](#trait).
+###### Inherits from: `ConditionalTrait`.
 
 | Property | Default Value | Type | Attributes | Description |
 | -------- | ------------- | ---- | ---------- | ----------- |
@@ -1842,8 +1779,9 @@ Inherits from: [`ConditionalTrait`](#conditionaltrait), [`Trait`](#trait).
 | UnitLimits |  | Dictionary with Key: String, Value: Integer |  | What units should the AI have a maximum limit to train. |
 | UnitDelays |  | Dictionary with Key: String, Value: Integer |  | When should the AI start train specific units. |
 | RequiresCondition |  | BooleanExpression | ConsumedConditionReference | Boolean expression defining the condition to enable this trait. |
+
 ### Buildable
-Inherits from: [`TraitInfo`1`](#traitinfo`1), [`Trait`](#trait).
+###### Inherits from: `TraitInfo`1`.
 
 | Property | Default Value | Type | Attributes | Description |
 | -------- | ------------- | ---- | ---------- | ----------- |
@@ -1852,17 +1790,17 @@ Inherits from: [`TraitInfo`1`](#traitinfo`1), [`Trait`](#trait).
 | BuildAtProductionType |  | String |  | Override the production structure type (from the Production Produces list) that this unit should be built at. |
 | BuildLimit | 0 | Integer |  | Disable production when there are more than this many of this actor on the battlefield. Set to 0 to disable. |
 | ForceFaction |  | String |  | Force a specific faction variant, overriding the faction of the producing actor. |
-| Icon | icon | String | SequenceReference(None) | Sequence of the actor that contains the icon. |
-| IconPalette | chrome | String | PaletteReference(IconPaletteIsPlayerPalette) | Palette used for the production icon. |
+| Icon | icon | String | SequenceReference (None) | Sequence of the actor that contains the icon. |
+| IconPalette | chrome | String | PaletteReference (IconPaletteIsPlayerPalette) | Palette used for the production icon. |
 | IconPaletteIsPlayerPalette | False | Boolean |  | Custom palette is a player palette BaseName |
 | BuildDuration | -1 | Integer |  | Base build time in frames (-1 indicates to use the unit's Value). |
 | BuildDurationModifier | 60 | Integer |  | Percentage modifier to apply to the build duration. |
 | BuildPaletteOrder | 9999 | Integer |  | Sort order for the production palette. Smaller numbers are presented earlier. |
 | Description |  | String |  | Text shown in the production tooltip. |
+
 ### ActorPreviewPlaceBuildingPreview
 **Creates a building placement preview based on the map editor actor preview.**
-
-Inherits from: [`FootprintPlaceBuildingPreview`](#footprintplacebuildingpreview), [`TraitInfo`1`](#traitinfo`1), [`Trait`](#trait).
+###### Inherits from: [`FootprintPlaceBuildingPreview`](#footprintplacebuildingpreview), `TraitInfo`1`.
 
 | Property | Default Value | Type | Attributes | Description |
 | -------- | ------------- | ---- | ---------- | ----------- |
@@ -1870,18 +1808,17 @@ Inherits from: [`FootprintPlaceBuildingPreview`](#footprintplacebuildingpreview)
 | PreviewAlpha | 1 | Real Number |  | Custom opacity to apply to the actor preview. |
 | FootprintUnderPreview | Valid, LineBuild | PlaceBuildingCellType |  | Footprint types to draw underneath the actor preview. |
 | FootprintOverPreview | Invalid | PlaceBuildingCellType |  | Footprint types to draw above the actor preview. |
-| Palette | terrain | String | PaletteReference(False) | Palette to use for rendering the placement sprite. |
+| Palette | terrain | String | PaletteReference (False) | Palette to use for rendering the placement sprite. |
 | FootprintAlpha | 1 | Real Number |  | Custom opacity to apply to the placement sprite. |
 | LineBuildFootprintAlpha | 1 | Real Number |  | Custom opacity to apply to the line-build placement sprite. |
+
 ### BaseBuilding
 **Tag trait for construction yard and MCVs. Used by the cycle bases hotkey to identify actors.**
-
-Inherits from: [`TraitInfo`1`](#traitinfo`1), [`Trait`](#trait).
+###### Inherits from: `TraitInfo`1`.
 
 ### BaseProvider
 **Limits the zone where buildings can be constructed to a radius around this actor.**
-
-Inherits from: [`PausableConditionalTrait`](#pausableconditionaltrait), [`ConditionalTrait`](#conditionaltrait), [`Trait`](#trait).
+###### Inherits from: `PausableConditionalTrait`, `ConditionalTrait`.
 
 | Property | Default Value | Type | Attributes | Description |
 | -------- | ------------- | ---- | ---------- | ----------- |
@@ -1895,10 +1832,9 @@ Inherits from: [`PausableConditionalTrait`](#pausableconditionaltrait), [`Condit
 | CircleBorderWidth | 3 | Real Number |  | Range circle border width. |
 | PauseOnCondition |  | BooleanExpression | ConsumedConditionReference | Boolean expression defining the condition to pause this trait. |
 | RequiresCondition |  | BooleanExpression | ConsumedConditionReference | Boolean expression defining the condition to enable this trait. |
-### Bridge
-Inherits from: [`Trait`](#trait).
 
-Requires trait(s): [`Building`](#building), [`Health`](#health).
+### Bridge
+###### Requires trait(s): [`Building`](#building), [`Health`](#health).
 
 | Property | Default Value | Type | Attributes | Description |
 | -------- | ------------- | ---- | ---------- | ----------- |
@@ -1915,10 +1851,9 @@ Requires trait(s): [`Building`](#building), [`Health`](#health).
 | SouthOffset |  | Collection of Integer |  |  |
 | DemolishWeapon | Demolish | String | WeaponReference | The name of the weapon to use when demolishing the bridge |
 | DamageTypes |  | Collection of DamageType |  | Types of damage that this bridge causes to units over/in path of it while being destroyed/repaired. Leave empty for no damage types. |
+
 ### BridgeHut
 **Allows bridges to be targeted for demolition and repair.**
-
-Inherits from: [`Trait`](#trait).
 
 | Property | Default Value | Type | Attributes | Description |
 | -------- | ------------- | ---- | ---------- | ----------- |
@@ -1927,19 +1862,18 @@ Inherits from: [`Trait`](#trait).
 | RepairPropagationDelay | 20 | Integer |  | Delay between each segment repair step |
 | DemolishPropagationDelay | 5 | Integer |  | Delay between each segment demolish step |
 | RequireForceAttackForHeal | False | Boolean |  | Hide the repair cursor if the bridge is only damaged (not destroyed) |
+
 ### BridgePlaceholder
 **Placeholder actor used for dead segments and bridge end ramps.**
-
-Inherits from: [`Trait`](#trait).
 
 | Property | Default Value | Type | Attributes | Description |
 | -------- | ------------- | ---- | ---------- | ----------- |
 | Type | GroundLevelBridge | String |  |  |
 | DamageState | Undamaged | DamageState |  |  |
-| ReplaceWithActor |  | String | ActorReference(None) | Actor type to replace with on repair. |
+| ReplaceWithActor |  | String | ActorReference (None) | Actor type to replace with on repair. |
 | NeighbourOffsets |  | Collection of 2D Cell Vector |  |  |
+
 ### Building
-Inherits from: [`Trait`](#trait).
 
 | Property | Default Value | Type | Attributes | Description |
 | -------- | ------------- | ---- | ---------- | ----------- |
@@ -1955,3 +1889,191 @@ Inherits from: [`Trait`](#trait).
 | RemoveSmudgesOnTransform | True | Boolean |  | Clear smudges from underneath the building footprint on transform. |
 | BuildSounds |  | Collection of String |  |  |
 | UndeploySounds |  | Collection of String |  |  |
+
+### BuildingInfluence
+**A dictionary of buildings placed on the map. Attach this to the world actor.**
+
+### Exit
+**Where the unit should leave the building. Multiples are allowed if IDs are added: Exit@2, ...**
+###### Inherits from: `ConditionalTrait`.
+
+| Property | Default Value | Type | Attributes | Description |
+| -------- | ------------- | ---- | ---------- | ----------- |
+| SpawnOffset | 0,0,0 | 3D World Vector |  | Offset at which that the exiting actor is spawned relative to the center of the producing actor. |
+| ExitCell | 0,0 | 2D Cell Vector |  | Cell offset where the exiting actor enters the ActorMap relative to the topleft cell of the producing actor. |
+| Facing |  | 1D World Angle (optional) |  |  |
+| ProductionTypes |  | Set of String |  | Type tags on this exit. |
+| ExitDelay | 0 | Integer |  | Number of ticks to wait before moving into the world. |
+| Priority | 1 | Integer |  | Exits with larger priorities will be used before lower priorities. |
+| RequiresCondition |  | BooleanExpression | ConsumedConditionReference | Boolean expression defining the condition to enable this trait. |
+
+### FootprintPlaceBuildingPreview
+**Creates a building placement preview showing only the building footprint.**
+###### Inherits from: `TraitInfo`1`.
+
+| Property | Default Value | Type | Attributes | Description |
+| -------- | ------------- | ---- | ---------- | ----------- |
+| Palette | terrain | String | PaletteReference (False) | Palette to use for rendering the placement sprite. |
+| FootprintAlpha | 1 | Real Number |  | Custom opacity to apply to the placement sprite. |
+| LineBuildFootprintAlpha | 1 | Real Number |  | Custom opacity to apply to the line-build placement sprite. |
+
+### FreeActor
+**Player receives a unit for free once the building is placed. This also works for structures. If you want more than one unit to appear copy this section and assign IDs like FreeActor@2, ...**
+###### Inherits from: `ConditionalTrait`.
+
+| Property | Default Value | Type | Attributes | Description |
+| -------- | ------------- | ---- | ---------- | ----------- |
+| Actor |  | String | ActorReference (None), Require | Name of the actor. |
+| SpawnOffset | 0,0 | 2D Cell Vector |  | Offset relative to the top-left cell of the building. |
+| Facing | 0 | 1D World Angle |  | Which direction the unit should face. |
+| AllowRespawn | False | Boolean |  | Whether another actor should spawn upon re-enabling the trait. |
+| EditorFreeActorDisplayOrder | 4 | Integer |  | Display order for the free actor checkbox in the map editor |
+| RequiresCondition |  | BooleanExpression | ConsumedConditionReference | Boolean expression defining the condition to enable this trait. |
+
+### FreeActorWithDelivery
+**Player receives a unit for free once the building is placed. If you want more than one unit to be delivered, copy this section and assign IDs like FreeActorWithDelivery@2, ...**
+###### Inherits from: [`FreeActor`](#freeactor), `ConditionalTrait`.
+
+| Property | Default Value | Type | Attributes | Description |
+| -------- | ------------- | ---- | ---------- | ----------- |
+| DeliveringActor |  | String | ActorReference (None), Require | Name of the delivering actor. This actor must have the `Carryall` trait |
+| SpawnLocation | 0,0 | 2D Cell Position |  | Cell coordinates for spawning the delivering actor. If left blank, the closest edge cell will be chosen. |
+| DeliveryOffset | 0,0 | 2D Cell Vector |  | Offset relative to the top-left cell of the building. |
+| DeliveryRange | 0c0 | 1D World Distance |  | Range to search for an alternative delivery location if the DeliveryOffset cell is blocked. |
+| Actor |  | String | ActorReference (None), Require | Name of the actor. |
+| SpawnOffset | 0,0 | 2D Cell Vector |  | Offset relative to the top-left cell of the building. |
+| Facing | 0 | 1D World Angle |  | Which direction the unit should face. |
+| AllowRespawn | False | Boolean |  | Whether another actor should spawn upon re-enabling the trait. |
+| EditorFreeActorDisplayOrder | 4 | Integer |  | Display order for the free actor checkbox in the map editor |
+| RequiresCondition |  | BooleanExpression | ConsumedConditionReference | Boolean expression defining the condition to enable this trait. |
+
+### Gate
+**Will open and be passable for actors that appear friendly when there are no enemies in range.**
+###### Inherits from: `PausableConditionalTrait`, `ConditionalTrait`.
+###### Requires trait(s): [`Building`](#building).
+
+| Property | Default Value | Type | Attributes | Description |
+| -------- | ------------- | ---- | ---------- | ----------- |
+| OpeningSound |  | String |  |  |
+| ClosingSound |  | String |  |  |
+| CloseDelay | 150 | Integer |  | Ticks until the gate closes. |
+| TransitionDelay | 33 | Integer |  | Ticks until the gate is considered open. |
+| BlocksProjectilesHeight | 0c640 | 1D World Distance |  | Blocks bullets scaled to open value. |
+| BlocksProjectilesValidRelationships | Enemy, Neutral, Ally | PlayerRelationship |  | Determines what projectiles to block based on their allegiance to the gate owner. |
+| PauseOnCondition |  | BooleanExpression | ConsumedConditionReference | Boolean expression defining the condition to pause this trait. |
+| RequiresCondition |  | BooleanExpression | ConsumedConditionReference | Boolean expression defining the condition to enable this trait. |
+
+### GivesBuildableArea
+**This actor allows placement of other actors with 'RequiresBuildableArea' trait around it.**
+###### Inherits from: `ConditionalTrait`.
+
+| Property | Default Value | Type | Attributes | Description |
+| -------- | ------------- | ---- | ---------- | ----------- |
+| AreaTypes |  | Set of String | Require | Types of buildable area this actor gives. |
+| RequiresCondition |  | BooleanExpression | ConsumedConditionReference | Boolean expression defining the condition to enable this trait. |
+
+### GroundLevelBridge
+**Bridge actor that can't be passed underneath.**
+###### Requires trait(s): [`Building`](#building).
+
+| Property | Default Value | Type | Attributes | Description |
+| -------- | ------------- | ---- | ---------- | ----------- |
+| TerrainType | Bridge | String |  |  |
+| Type | GroundLevelBridge | String |  |  |
+| NeighbourOffsets |  | Collection of 2D Cell Vector |  |  |
+| DemolishWeapon | Demolish | String | WeaponReference | The name of the weapon to use when demolishing the bridge |
+| DamageTypes |  | Collection of DamageType |  | Types of damage that this bridge causes to units over/in path of it while being destroyed/repaired. Leave empty for no damage types. |
+
+### LegacyBridgeHut
+**Allows bridges to be targeted for demolition and repair.**
+
+### LineBuild
+**Place the second actor in line to build more of the same at once (used for walls).**
+
+| Property | Default Value | Type | Attributes | Description |
+| -------- | ------------- | ---- | ---------- | ----------- |
+| Range | 5 | Integer |  | The maximum allowed length of the line. |
+| NodeTypes | wall | Set of String |  | LineBuildNode 'Types' to attach to. |
+| SegmentType |  | String | ActorReference (OpenRA.Mods.Common.Traits.LineBuildInfo, OpenRA.Mods.Common, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null) | Actor type for line-built segments (defaults to same actor). |
+| SegmentsRequireNode | False | Boolean |  | Delete generated segments when destroyed or sold. |
+
+### LineBuildNode
+**LineBuild actors attach to LineBuildNodes.**
+###### Inherits from: `TraitInfo`1`.
+
+| Property | Default Value | Type | Attributes | Description |
+| -------- | ------------- | ---- | ---------- | ----------- |
+| Types | wall | Set of String |  | This actor is of LineBuild 'NodeType'... |
+| Connections | 1,0, 0,1, -1,0, 0,-1 | Collection of 2D Cell Vector |  | Cells (outside the footprint) that contain cells that can connect to this actor. |
+
+### PlaceBuildingVariants
+**Place a different building when PlaceBuilding's ToggleVariantKey hotkey is pressed while the PlaceBuildingOrderGenerator is active.**
+###### Inherits from: `TraitInfo`1`.
+###### Requires trait(s): [`Buildable`](#buildable), [`Building`](#building).
+
+| Property | Default Value | Type | Attributes | Description |
+| -------- | ------------- | ---- | ---------- | ----------- |
+| Actors |  | Collection of String | Require, ActorReference (OpenRA.Mods.Common.Traits.BuildingInfo, OpenRA.Mods.Common, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null) | Variant actors that can be cycled between when placing a structure. |
+| Facings |  | Collection of 1D World Angle |  | Facing of the non-variant actor, followed by facings for each variant actor. The length equals the length of Actors + 1. |
+
+### PrimaryBuilding
+**Used together with ClassicProductionQueue.**
+###### Inherits from: `ConditionalTrait`.
+
+| Property | Default Value | Type | Attributes | Description |
+| -------- | ------------- | ---- | ---------- | ----------- |
+| PrimaryCondition |  | String | GrantedConditionReference | The condition to grant to self while this is the primary building. |
+| SelectionNotification |  | String | NotificationReference (Speech) | Speech notification to play when selecting a primary building. |
+| SelectionTextNotification |  | String |  | Text notification to display when selecting a primary building. |
+| ProductionQueues |  | Collection of String |  | List of production queues for which the primary flag should be set. If empty, the list given in the `Produces` property of the `Production` trait will be used. |
+| Cursor | deploy | String | CursorReference (0) | Cursor to display when setting the primary building. |
+| RequiresCondition |  | BooleanExpression | ConsumedConditionReference | Boolean expression defining the condition to enable this trait. |
+
+### ProductionAirdrop
+**Deliver the unit in production via skylift.**
+###### Inherits from: [`Production`](#production), `PausableConditionalTrait`, `ConditionalTrait`.
+
+| Property | Default Value | Type | Attributes | Description |
+| -------- | ------------- | ---- | ---------- | ----------- |
+| ReadyAudio | Reinforce | String | NotificationReference (Speech) | Speech notification to play when a unit is delivered. |
+| ReadyTextNotification |  | String |  | Text notification to display when a unit is delivered. |
+| ActorType |  | String | Require, ActorReference (OpenRA.Mods.Common.Traits.AircraftInfo, OpenRA.Mods.Common, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null) | Cargo aircraft used for delivery. Must have the `Aircraft` trait. |
+| BaselineSpawn | False | Boolean |  | The cargo aircraft will spawn at the player baseline (map edge closest to the player spawn) |
+| Facing | 256 | 1D World Angle |  | Direction the aircraft should face to land. |
+| Produces |  | Collection of String | Require | e.g. Infantry, Vehicles, Aircraft, Buildings |
+| PauseOnCondition |  | BooleanExpression | ConsumedConditionReference | Boolean expression defining the condition to pause this trait. |
+| RequiresCondition |  | BooleanExpression | ConsumedConditionReference | Boolean expression defining the condition to enable this trait. |
+
+### RallyPoint
+**Used to waypoint units after production or repair is finished.**
+
+| Property | Default Value | Type | Attributes | Description |
+| -------- | ------------- | ---- | ---------- | ----------- |
+| Image | rallypoint | String |  |  |
+| LineWidth | 1 | Integer |  | Width (in pixels) of the rallypoint line. |
+| FlagSequence | flag | String | SequenceReference (Image) |  |
+| CirclesSequence | circles | String | SequenceReference (Image) |  |
+| Cursor | ability | String | CursorReference (0) | Cursor to display when rally point can be set. |
+| Palette | player | String | PaletteReference (IsPlayerPalette) | Custom indicator palette name |
+| IsPlayerPalette | True | Boolean |  | Custom palette is a player palette BaseName |
+| Path |  | Collection of 2D Cell Vector |  | A list of 0 or more offsets defining the initial rally point path. |
+| Notification |  | String | NotificationReference (Speech) | Speech notification to play when setting a new rallypoint. |
+| TextNotification |  | String |  | Text notification to display when setting a new rallypoint. |
+| ForceSetType |  | String |  | Used to group equivalent actors to allow force-setting a rallypoint (e.g. for Primary production). |
+
+### Refinery
+###### Requires trait(s): [`WithSpriteBody`](#withspritebody).
+
+| Property | Default Value | Type | Attributes | Description |
+| -------- | ------------- | ---- | ---------- | ----------- |
+| DockAngle | 0 | 1D World Angle |  | Actual harvester facing when docking. |
+| DockOffset | 0,0 | 2D Cell Vector |  | Docking cell relative to top-left cell. |
+| IsDragRequired | False | Boolean |  | Does the refinery require the harvester to be dragged in? |
+| DragOffset | 0,0,0 | 3D World Vector |  | Vector by which the harvester will be dragged when docking. |
+| DragLength | 0 | Integer |  | In how many steps to perform the dragging? |
+| UseStorage | True | Boolean |  | Store resources in silos. Adds cash directly without storing if set to false. |
+| DiscardExcessResources | False | Boolean |  | Discard resources once silo capacity has been reached. |
+| ShowTicks | True | Boolean |  |  |
+| TickLifetime | 30 | Integer |  |  |
+| TickVelocity | 2 | Integer |  |  |
+| TickRate | 10 | Integer |  |  |
