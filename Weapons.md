@@ -1,4 +1,4 @@
-This documentation is aimed at modders and has been automatically generated for version `dev-20220612` of OpenRA. Please do not edit it directly, but instead add new `[Desc("String")]` tags to the source code.
+This documentation is aimed at modders and has been automatically generated for version `{DEV_VERSION}` of OpenRA. Please do not edit it directly, but instead add new `[Desc("String")]` tags to the source code.
 
 Listed below are a template for weapon definitions and the types it can use (warheads and projectiles) with default values and developer commentary.
 
@@ -438,22 +438,6 @@ Listed below are a template for weapon definitions and the types it can use (war
 | Damage | 0 | Integer |  | How much (raw) damage to deal. |
 | DamageTypes |  | Collection of DamageType |  | Types of damage that this warhead causes. Leave empty for no damage types. |
 | Versus |  | Dictionary with Key: String, Value: Integer |  | Damage percentage versus each armor type. |
-| ValidTargets | Ground, Water | Collection of TargetableType |  | What types of targets are affected. |
-| InvalidTargets |  | Collection of TargetableType |  | What types of targets are unaffected. Overrules ValidTargets. |
-| ValidRelationships | Enemy, Neutral, Ally | PlayerRelationship |  | What player relationships are affected. |
-| AffectsParent | False | Boolean |  | Can this warhead affect the actor that fired it. |
-| AirThreshold | 0c128 | 1D World Distance |  | If impact is above this altitude, warheads that would affect terrain ignore terrain target types (and either do nothing or perform their own checks). |
-| Delay | 0 | Integer |  | Delay in ticks before applying the warhead effect. 0 = instant (old model). |
-| DebugOverlayColor | FF0000 | Color (RRGGBB[AA] notation) |  | The color used for this warhead's visualization in the world's `WarheadDebugOverlay` trait. |
-
-## OpenRA.Mods.D2k.Warheads
-
-### DamagesConcreteWarhead
-**Interacts with the BuildableTerrainLayer trait.**
-
-| Property | Default Value | Type | Attributes | Description |
-| -------- | ------------- | ---- | ---------- | ----------- |
-| Damage | 0 | Integer | Require | How much damage to deal. |
 | ValidTargets | Ground, Water | Collection of TargetableType |  | What types of targets are affected. |
 | InvalidTargets |  | Collection of TargetableType |  | What types of targets are unaffected. Overrules ValidTargets. |
 | ValidRelationships | Enemy, Neutral, Ally | PlayerRelationship |  | What player relationships are affected. |
