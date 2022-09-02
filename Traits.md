@@ -14,8 +14,8 @@ Listed below are all traits with their properties and their default values plus 
 | Speed | 0c426 | 1D World Distance |  | Leap speed (in WDist units/tick). |
 | LeapCondition | attacking | String | GrantedConditionReference | Conditions that last from start of the leap until the attack. |
 | Armaments | primary, secondary | Collection of String |  | Armament names |
-| Cursor |  | String | CursorReference (dictionaryReference: None) | Cursor to display when hovering over a valid target. |
-| OutsideRangeCursor |  | String | CursorReference (dictionaryReference: None) | Cursor to display when hovering over a valid target that is outside of range. |
+| Cursor |  | String | CursorReference | Cursor to display when hovering over a valid target. |
+| OutsideRangeCursor |  | String | CursorReference | Cursor to display when hovering over a valid target that is outside of range. |
 | TargetLineColor | DC143C | Color (RRGGBB[AA] notation) |  | Color to use for the target line. |
 | AttackRequiresEnteringCell | False | Boolean |  | Does the attack type require the attacker to enter the target's cell? |
 | TargetFrozenActors | False | Boolean |  | Allow firing into the fog to target frozen actors without requiring force-fire. |
@@ -36,17 +36,17 @@ Listed below are all traits with their properties and their default values plus 
 | CloseDelay | 125 | Integer |  | How many game ticks should pass before closing the actor's turret. |
 | DefaultFacing | 0 | 1D World Angle |  |  |
 | ClosedDamageMultiplier | 50 | Integer |  | The percentage of damage that is received while this actor is closed. |
-| OpeningSequence | opening | String | SequenceReference (imageReference: None; prefix: False; allowNullImage: False; dictionaryReference: None) | Sequence to play when opening. |
-| ClosingSequence | closing | String | SequenceReference (imageReference: None; prefix: False; allowNullImage: False; dictionaryReference: None) | Sequence to play when closing. |
-| ClosedIdleSequence | closed-idle | String | SequenceReference (imageReference: None; prefix: False; allowNullImage: False; dictionaryReference: None) | Idle sequence to play when closed. |
+| OpeningSequence | opening | String | SequenceReference | Sequence to play when opening. |
+| ClosingSequence | closing | String | SequenceReference | Sequence to play when closing. |
+| ClosedIdleSequence | closed-idle | String | SequenceReference | Idle sequence to play when closed. |
 | Body | body | String |  | Which sprite body to play the animation on. |
 | Turrets | primary | Collection of String |  | Turret names |
 | OpportunityFire | True | Boolean |  | Automatically acquire and fire on targets of opportunity when not actively attacking. |
 | PersistentTargeting | True | Boolean |  | Keep firing on targets even after attack order is cancelled |
 | RangeMargin | 1c0 | 1D World Distance |  | Range to stay away from min and max ranges to give some leeway if the target starts moving. |
 | Armaments | primary, secondary | Collection of String |  | Armament names |
-| Cursor |  | String | CursorReference (dictionaryReference: None) | Cursor to display when hovering over a valid target. |
-| OutsideRangeCursor |  | String | CursorReference (dictionaryReference: None) | Cursor to display when hovering over a valid target that is outside of range. |
+| Cursor |  | String | CursorReference | Cursor to display when hovering over a valid target. |
+| OutsideRangeCursor |  | String | CursorReference | Cursor to display when hovering over a valid target that is outside of range. |
 | TargetLineColor | DC143C | Color (RRGGBB[AA] notation) |  | Color to use for the target line. |
 | AttackRequiresEnteringCell | False | Boolean |  | Does the attack type require the attacker to enter the target's cell? |
 | TargetFrozenActors | False | Boolean |  | Allow firing into the fog to target frozen actors without requiring force-fire. |
@@ -69,8 +69,8 @@ Listed below are all traits with their properties and their default values plus 
 | PersistentTargeting | True | Boolean |  | Keep firing on targets even after attack order is cancelled |
 | RangeMargin | 1c0 | 1D World Distance |  | Range to stay away from min and max ranges to give some leeway if the target starts moving. |
 | Armaments | primary, secondary | Collection of String |  | Armament names |
-| Cursor |  | String | CursorReference (dictionaryReference: None) | Cursor to display when hovering over a valid target. |
-| OutsideRangeCursor |  | String | CursorReference (dictionaryReference: None) | Cursor to display when hovering over a valid target that is outside of range. |
+| Cursor |  | String | CursorReference | Cursor to display when hovering over a valid target. |
+| OutsideRangeCursor |  | String | CursorReference | Cursor to display when hovering over a valid target that is outside of range. |
 | TargetLineColor | DC143C | Color (RRGGBB[AA] notation) |  | Color to use for the target line. |
 | AttackRequiresEnteringCell | False | Boolean |  | Does the attack type require the attacker to enter the target's cell? |
 | TargetFrozenActors | False | Boolean |  | Allow firing into the fog to target frozen actors without requiring force-fire. |
@@ -93,8 +93,8 @@ Listed below are all traits with their properties and their default values plus 
 | ChargeDelay | 3 | Integer |  | Delay between charge attacks (in ticks). |
 | ChargeAudio |  | String |  | Sound to play when actor charges. |
 | Armaments | primary, secondary | Collection of String |  | Armament names |
-| Cursor |  | String | CursorReference (dictionaryReference: None) | Cursor to display when hovering over a valid target. |
-| OutsideRangeCursor |  | String | CursorReference (dictionaryReference: None) | Cursor to display when hovering over a valid target that is outside of range. |
+| Cursor |  | String | CursorReference | Cursor to display when hovering over a valid target. |
+| OutsideRangeCursor |  | String | CursorReference | Cursor to display when hovering over a valid target that is outside of range. |
 | TargetLineColor | DC143C | Color (RRGGBB[AA] notation) |  | Color to use for the target line. |
 | AttackRequiresEnteringCell | False | Boolean |  | Does the attack type require the attacker to enter the target's cell? |
 | TargetFrozenActors | False | Boolean |  | Allow firing into the fog to target frozen actors without requiring force-fire. |
@@ -170,13 +170,13 @@ Listed below are all traits with their properties and their default values plus 
 
 | Property | Default Value | Type | Attributes | Description |
 | -------- | ------------- | ---- | ---------- | ----------- |
-| Sequence | pdox | String | SequenceReference (imageReference: None; prefix: False; allowNullImage: False; dictionaryReference: None) | Sequence name with the baked-in vortex animation |
+| Sequence | pdox | String | SequenceReference | Sequence name with the baked-in vortex animation |
 | Body | body | String |  | Sprite body to play the vortex animation on. |
 | Condition |  | String | GrantedConditionReference | Condition to grant while the vortex animation plays. |
 | Damage | 1000 | Integer |  | Amount of damage to apply each tick while the vortex animation plays. |
 | DamageTypes |  | Collection of DamageType |  | Apply the damage using these damagetypes. |
 | ReturnOriginalActorOnCondition |  | BooleanExpression | ConsumedConditionReference | Boolean expression defining the condition under which to teleport a replacement actor instead of triggering the vortex. |
-| OriginalActor | mcv | String | ActorReference (requiredTrait: MobileInfo; dictionaryReference: None) | Replacement actor to create when ReturnOriginalActorOnCondition evaluates true. |
+| OriginalActor | mcv | String | ActorReference | Replacement actor to create when ReturnOriginalActorOnCondition evaluates true. |
 | Facing | 384 | 1D World Angle |  | Facing of the returned actor. |
 | ChronoshiftSound | chrono2.aud | String |  |  |
 | TimeBarColor | FFFFFF | Color (RRGGBB[AA] notation) |  | The color the bar of the 'return-to-origin' logic has. |
@@ -208,8 +208,8 @@ Listed below are all traits with their properties and their default values plus 
 | ValidRelationships | Enemy, Neutral, Ally | PlayerRelationship |  | Player relationships the owner of the disguise target needs. |
 | TargetTypes | Disguise | Collection of TargetableType |  | Target types of actors that this actor disguise as. |
 | RevealDisguiseOn | Attack | RevealDisguiseType |  | Triggers which cause the actor to drop it's disguise. Possible values: None, Attack, Damaged, Unload, Infiltrate, Demolish, Move. |
-| DisguisedAsConditions |  | Dictionary with Key: String, Value: String | ActorReference (requiredTrait: None; dictionaryReference: Keys) | Conditions to grant when disguised as specified actor. A dictionary of [actor id]: [condition]. |
-| Cursor | ability | String | CursorReference (dictionaryReference: None) | Cursor to display when hovering over a valid actor to disguise as. |
+| DisguisedAsConditions |  | Dictionary with Key: String, Value: String | ActorReference | Conditions to grant when disguised as specified actor. A dictionary of [actor id]: [condition]. |
+| Cursor | ability | String | CursorReference | Cursor to display when hovering over a valid actor to disguise as. |
 
 ### DrainPrerequisitePowerOnDamage
 **Converts damage to a charge level of a GrantPrerequisiteChargeDrainPower.**
@@ -256,8 +256,8 @@ Listed below are all traits with their properties and their default values plus 
 | Property | Default Value | Type | Attributes | Description |
 | -------- | ------------- | ---- | ---------- | ----------- |
 | Image | gpsdot | String |  | Sprite collection for symbols. |
-| String | Infantry | String | SequenceReference (imageReference: Image; prefix: False; allowNullImage: False; dictionaryReference: None) | Sprite used for this actor. |
-| IndicatorPalettePrefix | player | String | PaletteReference (isPlayerPalette: True) |  |
+| String | Infantry | String | SequenceReference | Sprite used for this actor. |
+| IndicatorPalettePrefix | player | String | PaletteReference |  |
 
 ### GpsWatcher
 **Required for `GpsPower`. Attach this to the player actor.**
@@ -267,7 +267,7 @@ Listed below are all traits with their properties and their default values plus 
 
 | Property | Default Value | Type | Attributes | Description |
 | -------- | ------------- | ---- | ---------- | ----------- |
-| FullHuskActor |  | String | ActorReference (requiredTrait: None; dictionaryReference: None) |  |
+| FullHuskActor |  | String | ActorReference |  |
 | FullnessThreshold | 50 | Integer |  |  |
 
 ### InfiltrateForCash
@@ -279,9 +279,9 @@ Listed below are all traits with their properties and their default values plus 
 | Percentage | 100 | Integer |  | Percentage of the victim's resources that will be stolen. |
 | Minimum | -1 | Integer |  | Amount of guaranteed funds to claim when the victim does not have enough resources. When negative, the production price of the infiltrating actor will be used instead. |
 | Maximum | 2147483647 | Integer |  | Maximum amount of funds which will be stolen. |
-| InfiltratedNotification |  | String | NotificationReference (type: Speech; typeFromField: None) | Sound the victim will hear when they get robbed. |
+| InfiltratedNotification |  | String | NotificationReference | Sound the victim will hear when they get robbed. |
 | InfiltratedTextNotification |  | String |  | Text notification the victim will see when they get robbed. |
-| InfiltrationNotification |  | String | NotificationReference (type: Speech; typeFromField: None) | Sound the perpetrator will hear after successful infiltration. |
+| InfiltrationNotification |  | String | NotificationReference | Sound the perpetrator will hear after successful infiltration. |
 | InfiltrationTextNotification |  | String |  | Text notification the perpetrator will see after successful infiltration. |
 | ShowTicks | True | Boolean |  | Whether to show the cash tick indicators rising from the actor. |
 
@@ -293,8 +293,8 @@ Listed below are all traits with their properties and their default values plus 
 | -------- | ------------- | ---- | ---------- | ----------- |
 | Types |  | Collection of TargetableType |  | The `TargetTypes` from `Targetable` that are allowed to enter. |
 | Image |  | String |  | Image used for this decoration. Defaults to the actor's type. |
-| Sequence |  | String | Require, SequenceReference (imageReference: Image; prefix: False; allowNullImage: True; dictionaryReference: None) | Sequence used for this decoration (can be animated). |
-| Palette | chrome | String | PaletteReference (playerPaletteReferenceSwitch: IsPlayerPalette) | Palette to render the sprite in. Reference the world actor's PaletteFrom* traits. |
+| Sequence |  | String | Require, SequenceReference | Sequence used for this decoration (can be animated). |
+| Palette | chrome | String | PaletteReference | Palette to render the sprite in. Reference the world actor's PaletteFrom* traits. |
 | IsPlayerPalette | False | Boolean |  | Custom palette is a player palette BaseName |
 | Position | TopLeft | String |  | Position in the actor's selection box to draw the decoration. |
 | ValidRelationships | Ally | PlayerRelationship |  | Player relationships who can view the decoration. |
@@ -312,9 +312,9 @@ Listed below are all traits with their properties and their default values plus 
 | Property | Default Value | Type | Attributes | Description |
 | -------- | ------------- | ---- | ---------- | ----------- |
 | Types |  | Collection of TargetableType |  | The `TargetTypes` from `Targetable` that are allowed to enter. |
-| InfiltratedNotification |  | String | NotificationReference (type: Speech; typeFromField: None) | Sound the victim will hear when they get sabotaged. |
+| InfiltratedNotification |  | String | NotificationReference | Sound the victim will hear when they get sabotaged. |
 | InfiltratedTextNotification |  | String |  | Text notification the victim will see when they get sabotaged. |
-| InfiltrationNotification |  | String | NotificationReference (type: Speech; typeFromField: None) | Sound the perpetrator will hear after successful infiltration. |
+| InfiltrationNotification |  | String | NotificationReference | Sound the perpetrator will hear after successful infiltration. |
 | InfiltrationTextNotification |  | String |  | Text notification the perpetrator will see after successful infiltration. |
 
 ### InfiltrateForPowerOutage
@@ -323,20 +323,20 @@ Listed below are all traits with their properties and their default values plus 
 | -------- | ------------- | ---- | ---------- | ----------- |
 | Types |  | Collection of TargetableType |  | The `TargetTypes` from `Targetable` that are allowed to enter. |
 | Duration | 500 | Integer |  | Measured in ticks. |
-| InfiltratedNotification |  | String | NotificationReference (type: Speech; typeFromField: None) | Sound the victim will hear when they get sabotaged. |
+| InfiltratedNotification |  | String | NotificationReference | Sound the victim will hear when they get sabotaged. |
 | InfiltratedTextNotification |  | String |  | Text notification the victim will see when they get sabotaged. |
-| InfiltrationNotification |  | String | NotificationReference (type: Speech; typeFromField: None) | Sound the perpetrator will hear after successful infiltration. |
+| InfiltrationNotification |  | String | NotificationReference | Sound the perpetrator will hear after successful infiltration. |
 | InfiltrationTextNotification |  | String |  | Text notification the perpetrator will see after successful infiltration. |
 
 ### InfiltrateForSupportPower
 
 | Property | Default Value | Type | Attributes | Description |
 | -------- | ------------- | ---- | ---------- | ----------- |
-| Proxy |  | String | ActorReference (requiredTrait: None; dictionaryReference: None), Require |  |
+| Proxy |  | String | ActorReference, Require |  |
 | Types |  | Collection of TargetableType |  | The `TargetTypes` from `Targetable` that are allowed to enter. |
-| InfiltratedNotification |  | String | NotificationReference (type: Speech; typeFromField: None) | Sound the victim will hear when technology gets stolen. |
+| InfiltratedNotification |  | String | NotificationReference | Sound the victim will hear when technology gets stolen. |
 | InfiltratedTextNotification |  | String |  | Text notification the victim will see when technology gets stolen. |
-| InfiltrationNotification |  | String | NotificationReference (type: Speech; typeFromField: None) | Sound the perpetrator will hear after successful infiltration. |
+| InfiltrationNotification |  | String | NotificationReference | Sound the perpetrator will hear after successful infiltration. |
 | InfiltrationTextNotification |  | String |  | Text notification the perpetrator will see after successful infiltration. |
 
 ### InfiltrateForSupportPowerReset
@@ -344,9 +344,9 @@ Listed below are all traits with their properties and their default values plus 
 | Property | Default Value | Type | Attributes | Description |
 | -------- | ------------- | ---- | ---------- | ----------- |
 | Types |  | Collection of TargetableType |  | The `TargetTypes` from `Targetable` that are allowed to enter. |
-| InfiltratedNotification |  | String | NotificationReference (type: Speech; typeFromField: None) | Sound the victim will hear when they get sabotaged. |
+| InfiltratedNotification |  | String | NotificationReference | Sound the victim will hear when they get sabotaged. |
 | InfiltratedTextNotification |  | String |  | Text notification the victim will see when they get sabotaged. |
-| InfiltrationNotification |  | String | NotificationReference (type: Speech; typeFromField: None) | Sound the perpetrator will hear after successful infiltration. |
+| InfiltrationNotification |  | String | NotificationReference | Sound the perpetrator will hear after successful infiltration. |
 | InfiltrationTextNotification |  | String |  | Text notification the perpetrator will see after successful infiltration. |
 
 ### InfiltrateForTransform
@@ -354,7 +354,7 @@ Listed below are all traits with their properties and their default values plus 
 
 | Property | Default Value | Type | Attributes | Description |
 | -------- | ------------- | ---- | ---------- | ----------- |
-| IntoActor |  | String | ActorReference (requiredTrait: None; dictionaryReference: None), Require |  |
+| IntoActor |  | String | ActorReference, Require |  |
 | ForceHealthPercentage | 0 | Integer |  |  |
 | SkipMakeAnims | True | Boolean |  |  |
 | Types |  | Collection of TargetableType |  | The `TargetTypes` from `Targetable` that are allowed to enter. |
@@ -369,10 +369,10 @@ Listed below are all traits with their properties and their default values plus 
 | TargetLineColor | DC143C | Color (RRGGBB[AA] notation) |  | Color to use for the target line. |
 | ValidRelationships | Enemy, Neutral | PlayerRelationship |  | Player relationships the owner of the infiltration target needs. |
 | EnterBehaviour | Dispose | EnterBehaviour |  | Behaviour when entering the target. Possible values are Exit, Suicide, Dispose. |
-| Notification |  | String | NotificationReference (type: Speech; typeFromField: None) | Notification to play when a target is infiltrated. |
+| Notification |  | String | NotificationReference | Notification to play when a target is infiltrated. |
 | TextNotification |  | String |  | Text notification to display when a target is infiltrated. |
 | PlayerExperience | 0 | Integer |  | Experience to grant to the infiltrating player. |
-| EnterCursor | enter | String | CursorReference (dictionaryReference: None) | Cursor to display when able to infiltrate the target actor. |
+| EnterCursor | enter | String | CursorReference | Cursor to display when able to infiltrate the target actor. |
 | RequiresCondition |  | BooleanExpression | ConsumedConditionReference | Boolean expression defining the condition to enable this trait. |
 
 ### MadTank
@@ -380,7 +380,7 @@ Listed below are all traits with their properties and their default values plus 
 
 | Property | Default Value | Type | Attributes | Description |
 | -------- | ------------- | ---- | ---------- | ----------- |
-| ThumpSequence | piston | String | SequenceReference (imageReference: None; prefix: False; allowNullImage: False; dictionaryReference: None) |  |
+| ThumpSequence | piston | String | SequenceReference |  |
 | ThumpInterval | 8 | Integer |  |  |
 | ThumpDamageWeapon | MADTankThump | String | WeaponReference |  |
 | ChargeDelay | 96 | Integer |  | Measured in ticks. |
@@ -388,12 +388,12 @@ Listed below are all traits with their properties and their default values plus 
 | DetonationDelay | 42 | Integer |  | Measured in ticks. |
 | DetonationSound | madexplo.aud | String |  |  |
 | DetonationWeapon | MADTankDetonate | String | WeaponReference |  |
-| DriverActor | e1 | String | ActorReference (requiredTrait: None; dictionaryReference: None) |  |
+| DriverActor | e1 | String | ActorReference |  |
 | Voice | Action | String | VoiceReference |  |
 | DeployedCondition |  | String | GrantedConditionReference | The condition to grant to self while deployed. |
 | DamageTypes |  | Collection of DamageType |  | Types of damage that this trait causes to self while self-destructing. Leave empty for no damage types. |
-| AttackCursor | attack | String | CursorReference (dictionaryReference: None) | Cursor to display when targeting. |
-| DeployCursor | deploy | String | CursorReference (dictionaryReference: None) | Cursor to display when able to set up the detonation sequence. |
+| AttackCursor | attack | String | CursorReference | Cursor to display when targeting. |
+| DeployCursor | deploy | String | CursorReference | Cursor to display when able to set up the detonation sequence. |
 
 ### Mine
 
@@ -412,7 +412,7 @@ Listed below are all traits with their properties and their default values plus 
 
 | Property | Default Value | Type | Attributes | Description |
 | -------- | ------------- | ---- | ---------- | ----------- |
-| Mine | minv | String | ActorReference (requiredTrait: None; dictionaryReference: None) |  |
+| Mine | minv | String | ActorReference |  |
 | AmmoPoolName | primary | String |  |  |
 | MinefieldDepth | 1c512 | 1D World Distance |  |  |
 | Voice | Action | String | VoiceReference | Voice to use when ordered to lay a minefield. |
@@ -421,9 +421,9 @@ Listed below are all traits with their properties and their default values plus 
 | TileInvalidName | build-invalid | String |  | Sprite overlay to use for invalid minefield cells. |
 | TileUnknownName | build-unknown | String |  | Sprite overlay to use for minefield cells hidden behind fog or shroud. |
 | TerrainTypes |  | Set of String |  | Only allow laying mines on listed terrain types. Leave empty to allow all terrain types. |
-| DeployCursor | deploy | String | CursorReference (dictionaryReference: None) | Cursor to display when able to lay a mine. |
-| DeployBlockedCursor | deploy-blocked | String | CursorReference (dictionaryReference: None) | Cursor to display when unable to lay a mine. |
-| AbilityCursor | ability | String | CursorReference (dictionaryReference: None) | Cursor to display when able to lay a mine. |
+| DeployCursor | deploy | String | CursorReference | Cursor to display when able to lay a mine. |
+| DeployBlockedCursor | deploy-blocked | String | CursorReference | Cursor to display when unable to lay a mine. |
+| AbilityCursor | ability | String | CursorReference | Cursor to display when able to lay a mine. |
 | AmmoUsage | 1 | Integer |  | Ammo the minelayer consumes per mine. |
 
 ### ChronoshiftPaletteEffect
@@ -452,10 +452,10 @@ Listed below are all traits with their properties and their default values plus 
 | HasDistanceLimit | True | Boolean |  | Can the unit teleport only a certain distance? |
 | MaxDistance | 12 | Integer |  | The maximum distance in cells this unit can teleport (only used if HasDistanceLimit = true). |
 | ChronoshiftSound | chrotnk1.aud | String |  | Sound to play when teleporting. |
-| DeployCursor | deploy | String | CursorReference (dictionaryReference: None) | Cursor to display when able to deploy the actor. |
-| DeployBlockedCursor | deploy-blocked | String | CursorReference (dictionaryReference: None) | Cursor to display when unable to deploy the actor. |
-| TargetCursor | chrono-target | String | CursorReference (dictionaryReference: None) | Cursor to display when targeting a teleport location. |
-| TargetBlockedCursor | move-blocked | String | CursorReference (dictionaryReference: None) | Cursor to display when the targeted location is blocked. |
+| DeployCursor | deploy | String | CursorReference | Cursor to display when able to deploy the actor. |
+| DeployBlockedCursor | deploy-blocked | String | CursorReference | Cursor to display when unable to deploy the actor. |
+| TargetCursor | chrono-target | String | CursorReference | Cursor to display when targeting a teleport location. |
+| TargetBlockedCursor | move-blocked | String | CursorReference | Cursor to display when the targeted location is blocked. |
 | KillCargo | True | Boolean |  | Kill cargo on teleporting. |
 | FlashScreen | False | Boolean |  | Flash the screen on teleporting. |
 | Voice | Action | String | VoiceReference |  |
@@ -472,8 +472,8 @@ Listed below are all traits with their properties and their default values plus 
 
 | Property | Default Value | Type | Attributes | Description |
 | -------- | ------------- | ---- | ---------- | ----------- |
-| Sequence | bib | String | SequenceReference (imageReference: None; prefix: False; allowNullImage: False; dictionaryReference: None) |  |
-| Palette | terrain | String | PaletteReference (isPlayerPalette: False) |  |
+| Sequence | bib | String | SequenceReference |  |
+| Palette | terrain | String | PaletteReference |  |
 | HasMinibib | False | Boolean |  |  |
 
 ### ResourcePurifier
@@ -500,47 +500,47 @@ Listed below are all traits with their properties and their default values plus 
 | CircleBorderWidth | 3 | Real Number |  | Range circle border width. |
 | ChargeInterval | 0 | Integer |  | Measured in ticks. |
 | IconImage | icon | String |  |  |
-| Icon |  | String | SequenceReference (imageReference: IconImage; prefix: False; allowNullImage: False; dictionaryReference: None) | Icon sprite displayed in the support power palette. |
-| IconPalette | chrome | String | PaletteReference (isPlayerPalette: False) | Palette used for the icon. |
+| Icon |  | String | SequenceReference | Icon sprite displayed in the support power palette. |
+| IconPalette | chrome | String | PaletteReference | Palette used for the icon. |
 | Name |  | String |  |  |
 | Description |  | String |  |  |
 | AllowMultiple | False | Boolean |  | Allow multiple instances of the same support power. |
 | OneShot | False | Boolean |  | Allow this to be used only once. |
-| Cursor | ability | String | CursorReference (dictionaryReference: None) | Cursor to display for using this support power. |
+| Cursor | ability | String | CursorReference | Cursor to display for using this support power. |
 | StartFullyCharged | False | Boolean |  | If set to true, the support power will be fully charged when it becomes available. Normal rules apply for subsequent charges. |
 | Prerequisites |  | Collection of String |  |  |
 | DetectedSound |  | String |  |  |
-| DetectedSpeechNotification |  | String | NotificationReference (type: Speech; typeFromField: None) |  |
+| DetectedSpeechNotification |  | String | NotificationReference |  |
 | DetectedTextNotification |  | String |  |  |
 | BeginChargeSound |  | String |  |  |
-| BeginChargeSpeechNotification |  | String | NotificationReference (type: Speech; typeFromField: None) |  |
+| BeginChargeSpeechNotification |  | String | NotificationReference |  |
 | BeginChargeTextNotification |  | String |  |  |
 | EndChargeSound |  | String |  |  |
-| EndChargeSpeechNotification |  | String | NotificationReference (type: Speech; typeFromField: None) |  |
+| EndChargeSpeechNotification |  | String | NotificationReference |  |
 | EndChargeTextNotification |  | String |  |  |
 | SelectTargetSound |  | String |  |  |
-| SelectTargetSpeechNotification |  | String | NotificationReference (type: Speech; typeFromField: None) |  |
+| SelectTargetSpeechNotification |  | String | NotificationReference |  |
 | SelectTargetTextNotification |  | String |  |  |
 | InsufficientPowerSound |  | String |  |  |
-| InsufficientPowerSpeechNotification |  | String | NotificationReference (type: Speech; typeFromField: None) |  |
+| InsufficientPowerSpeechNotification |  | String | NotificationReference |  |
 | InsufficientPowerTextNotification |  | String |  |  |
 | LaunchSound |  | String |  |  |
-| LaunchSpeechNotification |  | String | NotificationReference (type: Speech; typeFromField: None) |  |
+| LaunchSpeechNotification |  | String | NotificationReference |  |
 | LaunchTextNotification |  | String |  |  |
 | IncomingSound |  | String |  |  |
-| IncomingSpeechNotification |  | String | NotificationReference (type: Speech; typeFromField: None) |  |
+| IncomingSpeechNotification |  | String | NotificationReference |  |
 | IncomingTextNotification |  | String |  |  |
 | DisplayTimerRelationships | None | PlayerRelationship |  | Defines to which players the timer is shown. |
 | DisplayBeacon | False | Boolean |  | Beacons are only supported on the Airstrike, Paratroopers, and Nuke powers |
 | BeaconPaletteIsPlayerPalette | True | Boolean |  |  |
-| BeaconPalette | player | String | PaletteReference (playerPaletteReferenceSwitch: BeaconPaletteIsPlayerPalette) |  |
+| BeaconPalette | player | String | PaletteReference |  |
 | BeaconImage | beacon | String |  |  |
-| BeaconPoster |  | String | SequenceReference (imageReference: BeaconImage; prefix: False; allowNullImage: False; dictionaryReference: None) |  |
-| BeaconPosterPalette | chrome | String | PaletteReference (isPlayerPalette: False) |  |
-| ClockSequence |  | String | SequenceReference (imageReference: BeaconImage; prefix: False; allowNullImage: False; dictionaryReference: None) |  |
-| BeaconSequence |  | String | SequenceReference (imageReference: BeaconImage; prefix: False; allowNullImage: False; dictionaryReference: None) |  |
-| ArrowSequence |  | String | SequenceReference (imageReference: BeaconImage; prefix: False; allowNullImage: False; dictionaryReference: None) |  |
-| CircleSequence |  | String | SequenceReference (imageReference: BeaconImage; prefix: False; allowNullImage: False; dictionaryReference: None) |  |
+| BeaconPoster |  | String | SequenceReference |  |
+| BeaconPosterPalette | chrome | String | PaletteReference |  |
+| ClockSequence |  | String | SequenceReference |  |
+| BeaconSequence |  | String | SequenceReference |  |
+| ArrowSequence |  | String | SequenceReference |  |
+| CircleSequence |  | String | SequenceReference |  |
 | BeaconDelay | 0 | Integer |  | Delay after launch, measured in ticks. |
 | DisplayRadarPing | False | Boolean |  |  |
 | RadarPingDuration | 125 | Integer |  | Measured in ticks. |
@@ -557,58 +557,58 @@ Listed below are all traits with their properties and their default values plus 
 | Dimensions | 0,0 | 2D Cell Vector | Require | Size of the footprint of the affected area. |
 | Footprint |  | String | Require | Actual footprint. Cells marked as x will be affected. |
 | Duration | 750 | Integer |  | Ticks until returning after teleportation. |
-| TargetOverlayPalette | terrain | String | PaletteReference (isPlayerPalette: False) |  |
+| TargetOverlayPalette | terrain | String | PaletteReference |  |
 | FootprintImage | overlay | String |  |  |
-| ValidFootprintSequence | target-valid | String | SequenceReference (imageReference: FootprintImage; prefix: True; allowNullImage: False; dictionaryReference: None) |  |
-| InvalidFootprintSequence | target-invalid | String | SequenceReference (imageReference: FootprintImage; prefix: False; allowNullImage: False; dictionaryReference: None) |  |
-| SourceFootprintSequence | target-select | String | SequenceReference (imageReference: FootprintImage; prefix: False; allowNullImage: False; dictionaryReference: None) |  |
+| ValidFootprintSequence | target-valid | String | SequenceReference |  |
+| InvalidFootprintSequence | target-invalid | String | SequenceReference |  |
+| SourceFootprintSequence | target-select | String | SequenceReference |  |
 | KillCargo | True | Boolean |  |  |
-| SelectionCursor | chrono-select | String | CursorReference (dictionaryReference: None) | Cursor to display when selecting targets for the chronoshift. |
-| TargetCursor | chrono-target | String | CursorReference (dictionaryReference: None) | Cursor to display when targeting an area for the chronoshift. |
-| TargetBlockedCursor | move-blocked | String | CursorReference (dictionaryReference: None) | Cursor to display when the targeted area is blocked. |
+| SelectionCursor | chrono-select | String | CursorReference | Cursor to display when selecting targets for the chronoshift. |
+| TargetCursor | chrono-target | String | CursorReference | Cursor to display when targeting an area for the chronoshift. |
+| TargetBlockedCursor | move-blocked | String | CursorReference | Cursor to display when the targeted area is blocked. |
 | ChargeInterval | 0 | Integer |  | Measured in ticks. |
 | IconImage | icon | String |  |  |
-| Icon |  | String | SequenceReference (imageReference: IconImage; prefix: False; allowNullImage: False; dictionaryReference: None) | Icon sprite displayed in the support power palette. |
-| IconPalette | chrome | String | PaletteReference (isPlayerPalette: False) | Palette used for the icon. |
+| Icon |  | String | SequenceReference | Icon sprite displayed in the support power palette. |
+| IconPalette | chrome | String | PaletteReference | Palette used for the icon. |
 | Name |  | String |  |  |
 | Description |  | String |  |  |
 | AllowMultiple | False | Boolean |  | Allow multiple instances of the same support power. |
 | OneShot | False | Boolean |  | Allow this to be used only once. |
-| Cursor | ability | String | CursorReference (dictionaryReference: None) | Cursor to display for using this support power. |
+| Cursor | ability | String | CursorReference | Cursor to display for using this support power. |
 | StartFullyCharged | False | Boolean |  | If set to true, the support power will be fully charged when it becomes available. Normal rules apply for subsequent charges. |
 | Prerequisites |  | Collection of String |  |  |
 | DetectedSound |  | String |  |  |
-| DetectedSpeechNotification |  | String | NotificationReference (type: Speech; typeFromField: None) |  |
+| DetectedSpeechNotification |  | String | NotificationReference |  |
 | DetectedTextNotification |  | String |  |  |
 | BeginChargeSound |  | String |  |  |
-| BeginChargeSpeechNotification |  | String | NotificationReference (type: Speech; typeFromField: None) |  |
+| BeginChargeSpeechNotification |  | String | NotificationReference |  |
 | BeginChargeTextNotification |  | String |  |  |
 | EndChargeSound |  | String |  |  |
-| EndChargeSpeechNotification |  | String | NotificationReference (type: Speech; typeFromField: None) |  |
+| EndChargeSpeechNotification |  | String | NotificationReference |  |
 | EndChargeTextNotification |  | String |  |  |
 | SelectTargetSound |  | String |  |  |
-| SelectTargetSpeechNotification |  | String | NotificationReference (type: Speech; typeFromField: None) |  |
+| SelectTargetSpeechNotification |  | String | NotificationReference |  |
 | SelectTargetTextNotification |  | String |  |  |
 | InsufficientPowerSound |  | String |  |  |
-| InsufficientPowerSpeechNotification |  | String | NotificationReference (type: Speech; typeFromField: None) |  |
+| InsufficientPowerSpeechNotification |  | String | NotificationReference |  |
 | InsufficientPowerTextNotification |  | String |  |  |
 | LaunchSound |  | String |  |  |
-| LaunchSpeechNotification |  | String | NotificationReference (type: Speech; typeFromField: None) |  |
+| LaunchSpeechNotification |  | String | NotificationReference |  |
 | LaunchTextNotification |  | String |  |  |
 | IncomingSound |  | String |  |  |
-| IncomingSpeechNotification |  | String | NotificationReference (type: Speech; typeFromField: None) |  |
+| IncomingSpeechNotification |  | String | NotificationReference |  |
 | IncomingTextNotification |  | String |  |  |
 | DisplayTimerRelationships | None | PlayerRelationship |  | Defines to which players the timer is shown. |
 | DisplayBeacon | False | Boolean |  | Beacons are only supported on the Airstrike, Paratroopers, and Nuke powers |
 | BeaconPaletteIsPlayerPalette | True | Boolean |  |  |
-| BeaconPalette | player | String | PaletteReference (playerPaletteReferenceSwitch: BeaconPaletteIsPlayerPalette) |  |
+| BeaconPalette | player | String | PaletteReference |  |
 | BeaconImage | beacon | String |  |  |
-| BeaconPoster |  | String | SequenceReference (imageReference: BeaconImage; prefix: False; allowNullImage: False; dictionaryReference: None) |  |
-| BeaconPosterPalette | chrome | String | PaletteReference (isPlayerPalette: False) |  |
-| ClockSequence |  | String | SequenceReference (imageReference: BeaconImage; prefix: False; allowNullImage: False; dictionaryReference: None) |  |
-| BeaconSequence |  | String | SequenceReference (imageReference: BeaconImage; prefix: False; allowNullImage: False; dictionaryReference: None) |  |
-| ArrowSequence |  | String | SequenceReference (imageReference: BeaconImage; prefix: False; allowNullImage: False; dictionaryReference: None) |  |
-| CircleSequence |  | String | SequenceReference (imageReference: BeaconImage; prefix: False; allowNullImage: False; dictionaryReference: None) |  |
+| BeaconPoster |  | String | SequenceReference |  |
+| BeaconPosterPalette | chrome | String | PaletteReference |  |
+| ClockSequence |  | String | SequenceReference |  |
+| BeaconSequence |  | String | SequenceReference |  |
+| ArrowSequence |  | String | SequenceReference |  |
+| CircleSequence |  | String | SequenceReference |  |
 | BeaconDelay | 0 | Integer |  | Delay after launch, measured in ticks. |
 | DisplayRadarPing | False | Boolean |  |  |
 | RadarPingDuration | 125 | Integer |  | Measured in ticks. |
@@ -622,60 +622,60 @@ Listed below are all traits with their properties and their default values plus 
 
 | Property | Default Value | Type | Attributes | Description |
 | -------- | ------------- | ---- | ---------- | ----------- |
-| UnitTypes |  | Collection of String | Require, ActorReference (requiredTraits: AircraftInfo, FallsToEarthInfo; dictionaryReference: None) | Drop pod unit |
+| UnitTypes |  | Collection of String | Require, ActorReference | Drop pod unit |
 | Drops | 5,8 | 2D Integer |  | Number of drop pods spawned. |
 | PodFacing | 128 | 1D World Angle |  | Sets the approach direction. |
 | PodScatter | 3 | Integer |  | Maximum offset from targetLocation |
 | EntryEffect | podring | String |  | Effect sequence sprite image |
-| EntryEffectSequence | idle | String | SequenceReference (imageReference: EntryEffect; prefix: False; allowNullImage: False; dictionaryReference: None) | Effect sequence to display in the air. |
-| EntryEffectPalette | effect | String | PaletteReference (isPlayerPalette: False) |  |
-| CameraActor |  | String | ActorReference (requiredTrait: None; dictionaryReference: None) | Actor to spawn when the attack starts |
+| EntryEffectSequence | idle | String | SequenceReference | Effect sequence to display in the air. |
+| EntryEffectPalette | effect | String | PaletteReference |  |
+| CameraActor |  | String | ActorReference | Actor to spawn when the attack starts |
 | CameraRemoveDelay | 25 | Integer |  | Number of ticks to keep the camera alive |
 | Weapon | Vulcan2 | String | WeaponReference | Which weapon to fire |
 | WeaponDelay | 0 | Integer |  | Apply the weapon impact this many ticks into the effect |
 | ChargeInterval | 0 | Integer |  | Measured in ticks. |
 | IconImage | icon | String |  |  |
-| Icon |  | String | SequenceReference (imageReference: IconImage; prefix: False; allowNullImage: False; dictionaryReference: None) | Icon sprite displayed in the support power palette. |
-| IconPalette | chrome | String | PaletteReference (isPlayerPalette: False) | Palette used for the icon. |
+| Icon |  | String | SequenceReference | Icon sprite displayed in the support power palette. |
+| IconPalette | chrome | String | PaletteReference | Palette used for the icon. |
 | Name |  | String |  |  |
 | Description |  | String |  |  |
 | AllowMultiple | False | Boolean |  | Allow multiple instances of the same support power. |
 | OneShot | False | Boolean |  | Allow this to be used only once. |
-| Cursor | ability | String | CursorReference (dictionaryReference: None) | Cursor to display for using this support power. |
+| Cursor | ability | String | CursorReference | Cursor to display for using this support power. |
 | StartFullyCharged | False | Boolean |  | If set to true, the support power will be fully charged when it becomes available. Normal rules apply for subsequent charges. |
 | Prerequisites |  | Collection of String |  |  |
 | DetectedSound |  | String |  |  |
-| DetectedSpeechNotification |  | String | NotificationReference (type: Speech; typeFromField: None) |  |
+| DetectedSpeechNotification |  | String | NotificationReference |  |
 | DetectedTextNotification |  | String |  |  |
 | BeginChargeSound |  | String |  |  |
-| BeginChargeSpeechNotification |  | String | NotificationReference (type: Speech; typeFromField: None) |  |
+| BeginChargeSpeechNotification |  | String | NotificationReference |  |
 | BeginChargeTextNotification |  | String |  |  |
 | EndChargeSound |  | String |  |  |
-| EndChargeSpeechNotification |  | String | NotificationReference (type: Speech; typeFromField: None) |  |
+| EndChargeSpeechNotification |  | String | NotificationReference |  |
 | EndChargeTextNotification |  | String |  |  |
 | SelectTargetSound |  | String |  |  |
-| SelectTargetSpeechNotification |  | String | NotificationReference (type: Speech; typeFromField: None) |  |
+| SelectTargetSpeechNotification |  | String | NotificationReference |  |
 | SelectTargetTextNotification |  | String |  |  |
 | InsufficientPowerSound |  | String |  |  |
-| InsufficientPowerSpeechNotification |  | String | NotificationReference (type: Speech; typeFromField: None) |  |
+| InsufficientPowerSpeechNotification |  | String | NotificationReference |  |
 | InsufficientPowerTextNotification |  | String |  |  |
 | LaunchSound |  | String |  |  |
-| LaunchSpeechNotification |  | String | NotificationReference (type: Speech; typeFromField: None) |  |
+| LaunchSpeechNotification |  | String | NotificationReference |  |
 | LaunchTextNotification |  | String |  |  |
 | IncomingSound |  | String |  |  |
-| IncomingSpeechNotification |  | String | NotificationReference (type: Speech; typeFromField: None) |  |
+| IncomingSpeechNotification |  | String | NotificationReference |  |
 | IncomingTextNotification |  | String |  |  |
 | DisplayTimerRelationships | None | PlayerRelationship |  | Defines to which players the timer is shown. |
 | DisplayBeacon | False | Boolean |  | Beacons are only supported on the Airstrike, Paratroopers, and Nuke powers |
 | BeaconPaletteIsPlayerPalette | True | Boolean |  |  |
-| BeaconPalette | player | String | PaletteReference (playerPaletteReferenceSwitch: BeaconPaletteIsPlayerPalette) |  |
+| BeaconPalette | player | String | PaletteReference |  |
 | BeaconImage | beacon | String |  |  |
-| BeaconPoster |  | String | SequenceReference (imageReference: BeaconImage; prefix: False; allowNullImage: False; dictionaryReference: None) |  |
-| BeaconPosterPalette | chrome | String | PaletteReference (isPlayerPalette: False) |  |
-| ClockSequence |  | String | SequenceReference (imageReference: BeaconImage; prefix: False; allowNullImage: False; dictionaryReference: None) |  |
-| BeaconSequence |  | String | SequenceReference (imageReference: BeaconImage; prefix: False; allowNullImage: False; dictionaryReference: None) |  |
-| ArrowSequence |  | String | SequenceReference (imageReference: BeaconImage; prefix: False; allowNullImage: False; dictionaryReference: None) |  |
-| CircleSequence |  | String | SequenceReference (imageReference: BeaconImage; prefix: False; allowNullImage: False; dictionaryReference: None) |  |
+| BeaconPoster |  | String | SequenceReference |  |
+| BeaconPosterPalette | chrome | String | PaletteReference |  |
+| ClockSequence |  | String | SequenceReference |  |
+| BeaconSequence |  | String | SequenceReference |  |
+| ArrowSequence |  | String | SequenceReference |  |
+| CircleSequence |  | String | SequenceReference |  |
 | BeaconDelay | 0 | Integer |  | Delay after launch, measured in ticks. |
 | DisplayRadarPing | False | Boolean |  |  |
 | RadarPingDuration | 125 | Integer |  | Measured in ticks. |
@@ -692,57 +692,57 @@ Listed below are all traits with their properties and their default values plus 
 | -------- | ------------- | ---- | ---------- | ----------- |
 | RevealDelay | 0 | Integer |  | Delay in ticks between launching and revealing the map. |
 | DoorImage | atek | String |  |  |
-| DoorSequence | active | String | SequenceReference (imageReference: DoorImage; prefix: False; allowNullImage: False; dictionaryReference: None) |  |
-| DoorPalette | player | String | PaletteReference (playerPaletteReferenceSwitch: DoorPaletteIsPlayerPalette) | Palette to use for rendering the launch animation |
+| DoorSequence | active | String | SequenceReference |  |
+| DoorPalette | player | String | PaletteReference | Palette to use for rendering the launch animation |
 | DoorPaletteIsPlayerPalette | True | Boolean |  | Custom palette is a player palette BaseName |
 | SatelliteImage | sputnik | String |  |  |
-| SatelliteSequence | idle | String | SequenceReference (imageReference: SatelliteImage; prefix: False; allowNullImage: False; dictionaryReference: None) |  |
-| SatellitePalette | player | String | PaletteReference (playerPaletteReferenceSwitch: SatellitePaletteIsPlayerPalette) | Palette to use for rendering the satellite projectile |
+| SatelliteSequence | idle | String | SequenceReference |  |
+| SatellitePalette | player | String | PaletteReference | Palette to use for rendering the satellite projectile |
 | SatellitePaletteIsPlayerPalette | True | Boolean |  | Custom palette is a player palette BaseName |
 | RequiresActiveRadar | True | Boolean |  | Requires an actor with an online `ProvidesRadar` to show GPS dots. |
 | ChargeInterval | 0 | Integer |  | Measured in ticks. |
 | IconImage | icon | String |  |  |
-| Icon |  | String | SequenceReference (imageReference: IconImage; prefix: False; allowNullImage: False; dictionaryReference: None) | Icon sprite displayed in the support power palette. |
-| IconPalette | chrome | String | PaletteReference (isPlayerPalette: False) | Palette used for the icon. |
+| Icon |  | String | SequenceReference | Icon sprite displayed in the support power palette. |
+| IconPalette | chrome | String | PaletteReference | Palette used for the icon. |
 | Name |  | String |  |  |
 | Description |  | String |  |  |
 | AllowMultiple | False | Boolean |  | Allow multiple instances of the same support power. |
 | OneShot | False | Boolean |  | Allow this to be used only once. |
-| Cursor | ability | String | CursorReference (dictionaryReference: None) | Cursor to display for using this support power. |
+| Cursor | ability | String | CursorReference | Cursor to display for using this support power. |
 | StartFullyCharged | False | Boolean |  | If set to true, the support power will be fully charged when it becomes available. Normal rules apply for subsequent charges. |
 | Prerequisites |  | Collection of String |  |  |
 | DetectedSound |  | String |  |  |
-| DetectedSpeechNotification |  | String | NotificationReference (type: Speech; typeFromField: None) |  |
+| DetectedSpeechNotification |  | String | NotificationReference |  |
 | DetectedTextNotification |  | String |  |  |
 | BeginChargeSound |  | String |  |  |
-| BeginChargeSpeechNotification |  | String | NotificationReference (type: Speech; typeFromField: None) |  |
+| BeginChargeSpeechNotification |  | String | NotificationReference |  |
 | BeginChargeTextNotification |  | String |  |  |
 | EndChargeSound |  | String |  |  |
-| EndChargeSpeechNotification |  | String | NotificationReference (type: Speech; typeFromField: None) |  |
+| EndChargeSpeechNotification |  | String | NotificationReference |  |
 | EndChargeTextNotification |  | String |  |  |
 | SelectTargetSound |  | String |  |  |
-| SelectTargetSpeechNotification |  | String | NotificationReference (type: Speech; typeFromField: None) |  |
+| SelectTargetSpeechNotification |  | String | NotificationReference |  |
 | SelectTargetTextNotification |  | String |  |  |
 | InsufficientPowerSound |  | String |  |  |
-| InsufficientPowerSpeechNotification |  | String | NotificationReference (type: Speech; typeFromField: None) |  |
+| InsufficientPowerSpeechNotification |  | String | NotificationReference |  |
 | InsufficientPowerTextNotification |  | String |  |  |
 | LaunchSound |  | String |  |  |
-| LaunchSpeechNotification |  | String | NotificationReference (type: Speech; typeFromField: None) |  |
+| LaunchSpeechNotification |  | String | NotificationReference |  |
 | LaunchTextNotification |  | String |  |  |
 | IncomingSound |  | String |  |  |
-| IncomingSpeechNotification |  | String | NotificationReference (type: Speech; typeFromField: None) |  |
+| IncomingSpeechNotification |  | String | NotificationReference |  |
 | IncomingTextNotification |  | String |  |  |
 | DisplayTimerRelationships | None | PlayerRelationship |  | Defines to which players the timer is shown. |
 | DisplayBeacon | False | Boolean |  | Beacons are only supported on the Airstrike, Paratroopers, and Nuke powers |
 | BeaconPaletteIsPlayerPalette | True | Boolean |  |  |
-| BeaconPalette | player | String | PaletteReference (playerPaletteReferenceSwitch: BeaconPaletteIsPlayerPalette) |  |
+| BeaconPalette | player | String | PaletteReference |  |
 | BeaconImage | beacon | String |  |  |
-| BeaconPoster |  | String | SequenceReference (imageReference: BeaconImage; prefix: False; allowNullImage: False; dictionaryReference: None) |  |
-| BeaconPosterPalette | chrome | String | PaletteReference (isPlayerPalette: False) |  |
-| ClockSequence |  | String | SequenceReference (imageReference: BeaconImage; prefix: False; allowNullImage: False; dictionaryReference: None) |  |
-| BeaconSequence |  | String | SequenceReference (imageReference: BeaconImage; prefix: False; allowNullImage: False; dictionaryReference: None) |  |
-| ArrowSequence |  | String | SequenceReference (imageReference: BeaconImage; prefix: False; allowNullImage: False; dictionaryReference: None) |  |
-| CircleSequence |  | String | SequenceReference (imageReference: BeaconImage; prefix: False; allowNullImage: False; dictionaryReference: None) |  |
+| BeaconPoster |  | String | SequenceReference |  |
+| BeaconPosterPalette | chrome | String | PaletteReference |  |
+| ClockSequence |  | String | SequenceReference |  |
+| BeaconSequence |  | String | SequenceReference |  |
+| ArrowSequence |  | String | SequenceReference |  |
+| CircleSequence |  | String | SequenceReference |  |
 | BeaconDelay | 0 | Integer |  | Delay after launch, measured in ticks. |
 | DisplayRadarPing | False | Boolean |  |  |
 | RadarPingDuration | 125 | Integer |  | Measured in ticks. |
@@ -763,47 +763,47 @@ Listed below are all traits with their properties and their default values plus 
 | AvailableText | READY | String |  | Label to display over the support power icon and in its tooltip while the power is available but not active. |
 | ChargeInterval | 0 | Integer |  | Measured in ticks. |
 | IconImage | icon | String |  |  |
-| Icon |  | String | SequenceReference (imageReference: IconImage; prefix: False; allowNullImage: False; dictionaryReference: None) | Icon sprite displayed in the support power palette. |
-| IconPalette | chrome | String | PaletteReference (isPlayerPalette: False) | Palette used for the icon. |
+| Icon |  | String | SequenceReference | Icon sprite displayed in the support power palette. |
+| IconPalette | chrome | String | PaletteReference | Palette used for the icon. |
 | Name |  | String |  |  |
 | Description |  | String |  |  |
 | AllowMultiple | False | Boolean |  | Allow multiple instances of the same support power. |
 | OneShot | False | Boolean |  | Allow this to be used only once. |
-| Cursor | ability | String | CursorReference (dictionaryReference: None) | Cursor to display for using this support power. |
+| Cursor | ability | String | CursorReference | Cursor to display for using this support power. |
 | StartFullyCharged | False | Boolean |  | If set to true, the support power will be fully charged when it becomes available. Normal rules apply for subsequent charges. |
 | Prerequisites |  | Collection of String |  |  |
 | DetectedSound |  | String |  |  |
-| DetectedSpeechNotification |  | String | NotificationReference (type: Speech; typeFromField: None) |  |
+| DetectedSpeechNotification |  | String | NotificationReference |  |
 | DetectedTextNotification |  | String |  |  |
 | BeginChargeSound |  | String |  |  |
-| BeginChargeSpeechNotification |  | String | NotificationReference (type: Speech; typeFromField: None) |  |
+| BeginChargeSpeechNotification |  | String | NotificationReference |  |
 | BeginChargeTextNotification |  | String |  |  |
 | EndChargeSound |  | String |  |  |
-| EndChargeSpeechNotification |  | String | NotificationReference (type: Speech; typeFromField: None) |  |
+| EndChargeSpeechNotification |  | String | NotificationReference |  |
 | EndChargeTextNotification |  | String |  |  |
 | SelectTargetSound |  | String |  |  |
-| SelectTargetSpeechNotification |  | String | NotificationReference (type: Speech; typeFromField: None) |  |
+| SelectTargetSpeechNotification |  | String | NotificationReference |  |
 | SelectTargetTextNotification |  | String |  |  |
 | InsufficientPowerSound |  | String |  |  |
-| InsufficientPowerSpeechNotification |  | String | NotificationReference (type: Speech; typeFromField: None) |  |
+| InsufficientPowerSpeechNotification |  | String | NotificationReference |  |
 | InsufficientPowerTextNotification |  | String |  |  |
 | LaunchSound |  | String |  |  |
-| LaunchSpeechNotification |  | String | NotificationReference (type: Speech; typeFromField: None) |  |
+| LaunchSpeechNotification |  | String | NotificationReference |  |
 | LaunchTextNotification |  | String |  |  |
 | IncomingSound |  | String |  |  |
-| IncomingSpeechNotification |  | String | NotificationReference (type: Speech; typeFromField: None) |  |
+| IncomingSpeechNotification |  | String | NotificationReference |  |
 | IncomingTextNotification |  | String |  |  |
 | DisplayTimerRelationships | None | PlayerRelationship |  | Defines to which players the timer is shown. |
 | DisplayBeacon | False | Boolean |  | Beacons are only supported on the Airstrike, Paratroopers, and Nuke powers |
 | BeaconPaletteIsPlayerPalette | True | Boolean |  |  |
-| BeaconPalette | player | String | PaletteReference (playerPaletteReferenceSwitch: BeaconPaletteIsPlayerPalette) |  |
+| BeaconPalette | player | String | PaletteReference |  |
 | BeaconImage | beacon | String |  |  |
-| BeaconPoster |  | String | SequenceReference (imageReference: BeaconImage; prefix: False; allowNullImage: False; dictionaryReference: None) |  |
-| BeaconPosterPalette | chrome | String | PaletteReference (isPlayerPalette: False) |  |
-| ClockSequence |  | String | SequenceReference (imageReference: BeaconImage; prefix: False; allowNullImage: False; dictionaryReference: None) |  |
-| BeaconSequence |  | String | SequenceReference (imageReference: BeaconImage; prefix: False; allowNullImage: False; dictionaryReference: None) |  |
-| ArrowSequence |  | String | SequenceReference (imageReference: BeaconImage; prefix: False; allowNullImage: False; dictionaryReference: None) |  |
-| CircleSequence |  | String | SequenceReference (imageReference: BeaconImage; prefix: False; allowNullImage: False; dictionaryReference: None) |  |
+| BeaconPoster |  | String | SequenceReference |  |
+| BeaconPosterPalette | chrome | String | PaletteReference |  |
+| ClockSequence |  | String | SequenceReference |  |
+| BeaconSequence |  | String | SequenceReference |  |
+| ArrowSequence |  | String | SequenceReference |  |
+| CircleSequence |  | String | SequenceReference |  |
 | BeaconDelay | 0 | Integer |  | Delay after launch, measured in ticks. |
 | DisplayRadarPing | False | Boolean |  |  |
 | RadarPingDuration | 125 | Integer |  | Measured in ticks. |
@@ -817,57 +817,57 @@ Listed below are all traits with their properties and their default values plus 
 
 | Property | Default Value | Type | Attributes | Description |
 | -------- | ------------- | ---- | ---------- | ----------- |
-| CameraActor |  | String | ActorReference (requiredTrait: None; dictionaryReference: None) | Actor to spawn when the attack starts |
+| CameraActor |  | String | ActorReference | Actor to spawn when the attack starts |
 | CameraRemoveDelay | 25 | Integer |  | Number of ticks to keep the camera alive |
 | Effect | ionsfx | String |  | Effect sequence sprite image |
-| EffectSequence | idle | String | SequenceReference (imageReference: Effect; prefix: False; allowNullImage: False; dictionaryReference: None) | Effect sequence to display |
-| EffectPalette | effect | String | PaletteReference (isPlayerPalette: False) |  |
+| EffectSequence | idle | String | SequenceReference | Effect sequence to display |
+| EffectPalette | effect | String | PaletteReference |  |
 | Weapon | IonCannon | String | WeaponReference | Which weapon to fire |
 | WeaponDelay | 7 | Integer |  | Apply the weapon impact this many ticks into the effect |
 | OnFireSound |  | String |  | Sound to instantly play at the targeted area. |
 | ChargeInterval | 0 | Integer |  | Measured in ticks. |
 | IconImage | icon | String |  |  |
-| Icon |  | String | SequenceReference (imageReference: IconImage; prefix: False; allowNullImage: False; dictionaryReference: None) | Icon sprite displayed in the support power palette. |
-| IconPalette | chrome | String | PaletteReference (isPlayerPalette: False) | Palette used for the icon. |
+| Icon |  | String | SequenceReference | Icon sprite displayed in the support power palette. |
+| IconPalette | chrome | String | PaletteReference | Palette used for the icon. |
 | Name |  | String |  |  |
 | Description |  | String |  |  |
 | AllowMultiple | False | Boolean |  | Allow multiple instances of the same support power. |
 | OneShot | False | Boolean |  | Allow this to be used only once. |
-| Cursor | ability | String | CursorReference (dictionaryReference: None) | Cursor to display for using this support power. |
+| Cursor | ability | String | CursorReference | Cursor to display for using this support power. |
 | StartFullyCharged | False | Boolean |  | If set to true, the support power will be fully charged when it becomes available. Normal rules apply for subsequent charges. |
 | Prerequisites |  | Collection of String |  |  |
 | DetectedSound |  | String |  |  |
-| DetectedSpeechNotification |  | String | NotificationReference (type: Speech; typeFromField: None) |  |
+| DetectedSpeechNotification |  | String | NotificationReference |  |
 | DetectedTextNotification |  | String |  |  |
 | BeginChargeSound |  | String |  |  |
-| BeginChargeSpeechNotification |  | String | NotificationReference (type: Speech; typeFromField: None) |  |
+| BeginChargeSpeechNotification |  | String | NotificationReference |  |
 | BeginChargeTextNotification |  | String |  |  |
 | EndChargeSound |  | String |  |  |
-| EndChargeSpeechNotification |  | String | NotificationReference (type: Speech; typeFromField: None) |  |
+| EndChargeSpeechNotification |  | String | NotificationReference |  |
 | EndChargeTextNotification |  | String |  |  |
 | SelectTargetSound |  | String |  |  |
-| SelectTargetSpeechNotification |  | String | NotificationReference (type: Speech; typeFromField: None) |  |
+| SelectTargetSpeechNotification |  | String | NotificationReference |  |
 | SelectTargetTextNotification |  | String |  |  |
 | InsufficientPowerSound |  | String |  |  |
-| InsufficientPowerSpeechNotification |  | String | NotificationReference (type: Speech; typeFromField: None) |  |
+| InsufficientPowerSpeechNotification |  | String | NotificationReference |  |
 | InsufficientPowerTextNotification |  | String |  |  |
 | LaunchSound |  | String |  |  |
-| LaunchSpeechNotification |  | String | NotificationReference (type: Speech; typeFromField: None) |  |
+| LaunchSpeechNotification |  | String | NotificationReference |  |
 | LaunchTextNotification |  | String |  |  |
 | IncomingSound |  | String |  |  |
-| IncomingSpeechNotification |  | String | NotificationReference (type: Speech; typeFromField: None) |  |
+| IncomingSpeechNotification |  | String | NotificationReference |  |
 | IncomingTextNotification |  | String |  |  |
 | DisplayTimerRelationships | None | PlayerRelationship |  | Defines to which players the timer is shown. |
 | DisplayBeacon | False | Boolean |  | Beacons are only supported on the Airstrike, Paratroopers, and Nuke powers |
 | BeaconPaletteIsPlayerPalette | True | Boolean |  |  |
-| BeaconPalette | player | String | PaletteReference (playerPaletteReferenceSwitch: BeaconPaletteIsPlayerPalette) |  |
+| BeaconPalette | player | String | PaletteReference |  |
 | BeaconImage | beacon | String |  |  |
-| BeaconPoster |  | String | SequenceReference (imageReference: BeaconImage; prefix: False; allowNullImage: False; dictionaryReference: None) |  |
-| BeaconPosterPalette | chrome | String | PaletteReference (isPlayerPalette: False) |  |
-| ClockSequence |  | String | SequenceReference (imageReference: BeaconImage; prefix: False; allowNullImage: False; dictionaryReference: None) |  |
-| BeaconSequence |  | String | SequenceReference (imageReference: BeaconImage; prefix: False; allowNullImage: False; dictionaryReference: None) |  |
-| ArrowSequence |  | String | SequenceReference (imageReference: BeaconImage; prefix: False; allowNullImage: False; dictionaryReference: None) |  |
-| CircleSequence |  | String | SequenceReference (imageReference: BeaconImage; prefix: False; allowNullImage: False; dictionaryReference: None) |  |
+| BeaconPoster |  | String | SequenceReference |  |
+| BeaconPosterPalette | chrome | String | PaletteReference |  |
+| ClockSequence |  | String | SequenceReference |  |
+| BeaconSequence |  | String | SequenceReference |  |
+| ArrowSequence |  | String | SequenceReference |  |
+| CircleSequence |  | String | SequenceReference |  |
 | BeaconDelay | 0 | Integer |  | Delay after launch, measured in ticks. |
 | DisplayRadarPing | False | Boolean |  |  |
 | RadarPingDuration | 125 | Integer |  | Measured in ticks. |
@@ -897,7 +897,7 @@ Listed below are all traits with their properties and their default values plus 
 
 | Property | Default Value | Type | Attributes | Description |
 | -------- | ------------- | ---- | ---------- | ----------- |
-| IntoActor |  | String | Require, ActorReference (requiredTrait: None; dictionaryReference: None) |  |
+| IntoActor |  | String | Require, ActorReference |  |
 | Offset | 0,0 | 2D Cell Vector |  |  |
 | SkipMakeAnims | False | Boolean |  | Don't render the make animation. |
 | Type |  | String | Require | Resource type which triggers the transformation. |
@@ -910,7 +910,7 @@ Listed below are all traits with their properties and their default values plus 
 
 | Property | Default Value | Type | Attributes | Description |
 | -------- | ------------- | ---- | ---------- | ----------- |
-| Name | shroud | String | PaletteDefinition (isPlayerPalette: False), Require | Internal palette name |
+| Name | shroud | String | PaletteDefinition, Require | Internal palette name |
 | Fog | False | Boolean |  | Palette type |
 
 ### TSEditorResourceLayer
@@ -920,7 +920,7 @@ Listed below are all traits with their properties and their default values plus 
 | Property | Default Value | Type | Attributes | Description |
 | -------- | ------------- | ---- | ---------- | ----------- |
 | VeinType | Veins | String |  |  |
-| VeinholeActors |  | Set of String | ActorReference (requiredTrait: None; dictionaryReference: None) | Actor types that should be treated as veins for adjacency. |
+| VeinholeActors |  | Set of String | ActorReference | Actor types that should be treated as veins for adjacency. |
 | ResourceTypes |  | Dictionary with Key: String, Value: ResourceTypeInfo |  |  |
 | RecalculateResourceDensity | False | Boolean |  | Override the density saved in maps with values calculated based on the number of neighbouring resource cells. |
 
@@ -931,7 +931,7 @@ Listed below are all traits with their properties and their default values plus 
 | Property | Default Value | Type | Attributes | Description |
 | -------- | ------------- | ---- | ---------- | ----------- |
 | VeinType | Veins | String |  |  |
-| VeinholeActors |  | Set of String | ActorReference (requiredTrait: None; dictionaryReference: None) | Actor types that should be treated as veins for adjacency. |
+| VeinholeActors |  | Set of String | ActorReference | Actor types that should be treated as veins for adjacency. |
 | ResourceTypes |  | Dictionary with Key: String, Value: ResourceTypeInfo |  |  |
 | RecalculateResourceDensity | False | Boolean |  | Override the density saved in maps with values calculated based on the number of neighbouring resource cells. |
 
@@ -940,7 +940,7 @@ Listed below are all traits with their properties and their default values plus 
 
 | Property | Default Value | Type | Attributes | Description |
 | -------- | ------------- | ---- | ---------- | ----------- |
-| Name | shroud | String | PaletteDefinition (isPlayerPalette: False), Require | Internal palette name |
+| Name | shroud | String | PaletteDefinition, Require | Internal palette name |
 
 ### TSTiberiumRenderer
 **Renders the Tiberian Sun Tiberium resources. Attach this to the world actor**
@@ -961,16 +961,16 @@ Listed below are all traits with their properties and their default values plus 
 | -------- | ------------- | ---- | ---------- | ----------- |
 | ResourceType |  | String | Require | Resource type used for veins. |
 | Image | resources | String |  | Sequence image that holds the different variants. |
-| Sequence | veins | String | SequenceReference (imageReference: Image; prefix: False; allowNullImage: False; dictionaryReference: None) | Vein sequence name. |
-| Palette | terrain | String | PaletteReference (isPlayerPalette: False) | Palette used for rendering the resource sprites. |
+| Sequence | veins | String | SequenceReference | Vein sequence name. |
+| Palette | terrain | String | PaletteReference | Palette used for rendering the resource sprites. |
 | Name |  | String | Require | Resource name used by tooltips. |
-| VeinholeActors |  | Set of String | ActorReference (requiredTrait: None; dictionaryReference: None) | Actor types that should be treated as veins for adjacency. |
+| VeinholeActors |  | Set of String | ActorReference | Actor types that should be treated as veins for adjacency. |
 
 ### VoxelNormalsPalette
 
 | Property | Default Value | Type | Attributes | Description |
 | -------- | ------------- | ---- | ---------- | ----------- |
-| Name | normals | String | PaletteDefinition (isPlayerPalette: False) |  |
+| Name | normals | String | PaletteDefinition |  |
 | Type | TiberianSun | NormalType |  | Can be TiberianSun or RedAlert2 |
 
 ### WithResourceAnimation
@@ -982,8 +982,8 @@ Listed below are all traits with their properties and their default values plus 
 | Ratio | 1, 10 | Collection of Integer |  | The percentage of resource cells to play the animation on. Use two values to randomize between them. |
 | Interval | 200, 500 | Collection of Integer |  | Tick interval between two animation spawning. Use two values to randomize between them. |
 | Image |  | String | Require | Animation image. |
-| Sequences | idle | Collection of String | SequenceReference (imageReference: Image; prefix: False; allowNullImage: False; dictionaryReference: None) | Randomly select one of these sequences to render. |
-| Palette |  | String | PaletteReference (isPlayerPalette: False) | Animation palette. |
+| Sequences | idle | Collection of String | SequenceReference | Randomly select one of these sequences to render. |
+| Palette |  | String | PaletteReference | Animation palette. |
 
 ## OpenRA.Mods.Cnc.Traits.Render
 
@@ -1004,12 +1004,12 @@ Listed below are all traits with their properties and their default values plus 
 | -------- | ------------- | ---- | ---------- | ----------- |
 | MinIdleDelay | 30 | Integer |  |  |
 | MaxIdleDelay | 110 | Integer |  |  |
-| MoveSequence | run | String | SequenceReference (imageReference: None; prefix: False; allowNullImage: False; dictionaryReference: None) |  |
-| DefaultAttackSequence |  | String | SequenceReference (imageReference: None; prefix: False; allowNullImage: False; dictionaryReference: None) |  |
-| AttackSequences |  | Dictionary with Key: String, Value: Collection of String | SequenceReference (imageReference: None; prefix: False; allowNullImage: False; dictionaryReference: Values) | Attack sequence to use for each armament. A dictionary of [armament name]: [sequence name(s)]. Multiple sequence names can be defined to specify per-burst animations. |
-| IdleSequences |  | Collection of String | SequenceReference (imageReference: None; prefix: False; allowNullImage: False; dictionaryReference: None) |  |
-| StandSequences | stand | Collection of String | SequenceReference (imageReference: None; prefix: False; allowNullImage: False; dictionaryReference: None) |  |
-| Palette |  | String | PaletteReference (playerPaletteReferenceSwitch: IsPlayerPalette) | Custom palette name |
+| MoveSequence | run | String | SequenceReference |  |
+| DefaultAttackSequence |  | String | SequenceReference |  |
+| AttackSequences |  | Dictionary with Key: String, Value: Collection of String | SequenceReference | Attack sequence to use for each armament. A dictionary of [armament name]: [sequence name(s)]. Multiple sequence names can be defined to specify per-burst animations. |
+| IdleSequences |  | Collection of String | SequenceReference |  |
+| StandSequences | stand | Collection of String | SequenceReference |  |
+| Palette |  | String | PaletteReference | Custom palette name |
 | IsPlayerPalette | False | Boolean |  | Palette is a player palette BaseName |
 | RequiresCondition |  | BooleanExpression | ConsumedConditionReference | Boolean expression defining the condition to enable this trait. |
 
@@ -1020,9 +1020,9 @@ Listed below are all traits with their properties and their default values plus 
 
 | Property | Default Value | Type | Attributes | Description |
 | -------- | ------------- | ---- | ---------- | ----------- |
-| Sequence | unload-overlay | String | SequenceReference (imageReference: None; prefix: False; allowNullImage: False; dictionaryReference: None) | Sequence name to use |
+| Sequence | unload-overlay | String | SequenceReference | Sequence name to use |
 | Offset | 0,0,0 | 3D World Vector |  | Position relative to body |
-| Palette |  | String | PaletteReference (playerPaletteReferenceSwitch: IsPlayerPalette) | Custom palette name |
+| Palette |  | String | PaletteReference | Custom palette name |
 | IsPlayerPalette | False | Boolean |  | Custom palette is a player palette BaseName |
 | PauseOnCondition |  | BooleanExpression | ConsumedConditionReference | Boolean expression defining the condition to pause this trait. |
 | RequiresCondition |  | BooleanExpression | ConsumedConditionReference | Boolean expression defining the condition to enable this trait. |
@@ -1035,11 +1035,11 @@ Listed below are all traits with their properties and their default values plus 
 | Property | Default Value | Type | Attributes | Description |
 | -------- | ------------- | ---- | ---------- | ----------- |
 | QuantizedFacings | -1 | Integer |  | Number of facings for gameplay calculations. -1 indicates auto-detection from the sequence. |
-| StartSequence |  | String | SequenceReference (imageReference: None; prefix: False; allowNullImage: False; dictionaryReference: None) | Animation to play when the actor is created. |
-| Sequence | idle | String | SequenceReference (imageReference: None; prefix: False; allowNullImage: False; dictionaryReference: None) | Animation to play when the actor is idle. |
+| StartSequence |  | String | SequenceReference | Animation to play when the actor is created. |
+| Sequence | idle | String | SequenceReference | Animation to play when the actor is idle. |
 | Name | body | String |  | Identifier used to assign modifying traits to this sprite body. |
 | ForceToGround | False | Boolean |  | Forces sprite body to be rendered on ground regardless of actor altitude (for example for custom shadow sprites). |
-| Palette |  | String | PaletteReference (playerPaletteReferenceSwitch: IsPlayerPalette) | Custom palette name. |
+| Palette |  | String | PaletteReference | Custom palette name. |
 | IsPlayerPalette | False | Boolean |  | Palette is a player palette BaseName. |
 | PauseOnCondition |  | BooleanExpression | ConsumedConditionReference | Boolean expression defining the condition to pause this trait. |
 | RequiresCondition |  | BooleanExpression | ConsumedConditionReference | Boolean expression defining the condition to enable this trait. |
@@ -1051,15 +1051,15 @@ Listed below are all traits with their properties and their default values plus 
 | Property | Default Value | Type | Attributes | Description |
 | -------- | ------------- | ---- | ---------- | ----------- |
 | Turret | primary | String |  | Turreted 'Turret' key to display |
-| LeftSequence | left | String | SequenceReference (imageReference: None; prefix: False; allowNullImage: False; dictionaryReference: None) |  |
-| RightSequence | right | String | SequenceReference (imageReference: None; prefix: False; allowNullImage: False; dictionaryReference: None) |  |
-| WakeLeftSequence | wake-left | String | SequenceReference (imageReference: None; prefix: False; allowNullImage: False; dictionaryReference: None) |  |
-| WakeRightSequence | wake-right | String | SequenceReference (imageReference: None; prefix: False; allowNullImage: False; dictionaryReference: None) |  |
-| StartSequence |  | String | SequenceReference (imageReference: None; prefix: False; allowNullImage: False; dictionaryReference: None) | Animation to play when the actor is created. |
-| Sequence | idle | String | SequenceReference (imageReference: None; prefix: False; allowNullImage: False; dictionaryReference: None) | Animation to play when the actor is idle. |
+| LeftSequence | left | String | SequenceReference |  |
+| RightSequence | right | String | SequenceReference |  |
+| WakeLeftSequence | wake-left | String | SequenceReference |  |
+| WakeRightSequence | wake-right | String | SequenceReference |  |
+| StartSequence |  | String | SequenceReference | Animation to play when the actor is created. |
+| Sequence | idle | String | SequenceReference | Animation to play when the actor is idle. |
 | Name | body | String |  | Identifier used to assign modifying traits to this sprite body. |
 | ForceToGround | False | Boolean |  | Forces sprite body to be rendered on ground regardless of actor altitude (for example for custom shadow sprites). |
-| Palette |  | String | PaletteReference (playerPaletteReferenceSwitch: IsPlayerPalette) | Custom palette name. |
+| Palette |  | String | PaletteReference | Custom palette name. |
 | IsPlayerPalette | False | Boolean |  | Palette is a player palette BaseName. |
 | PauseOnCondition |  | BooleanExpression | ConsumedConditionReference | Boolean expression defining the condition to pause this trait. |
 | RequiresCondition |  | BooleanExpression | ConsumedConditionReference | Boolean expression defining the condition to enable this trait. |
@@ -1071,11 +1071,11 @@ Listed below are all traits with their properties and their default values plus 
 | Property | Default Value | Type | Attributes | Description |
 | -------- | ------------- | ---- | ---------- | ----------- |
 | ImageByFullness |  | Collection of String |  | Images switched between depending on fullness of harvester. Overrides RenderSprites.Image. |
-| StartSequence |  | String | SequenceReference (imageReference: None; prefix: False; allowNullImage: False; dictionaryReference: None) | Animation to play when the actor is created. |
-| Sequence | idle | String | SequenceReference (imageReference: None; prefix: False; allowNullImage: False; dictionaryReference: None) | Animation to play when the actor is idle. |
+| StartSequence |  | String | SequenceReference | Animation to play when the actor is created. |
+| Sequence | idle | String | SequenceReference | Animation to play when the actor is idle. |
 | Name | body | String |  | Identifier used to assign modifying traits to this sprite body. |
 | ForceToGround | False | Boolean |  | Forces sprite body to be rendered on ground regardless of actor altitude (for example for custom shadow sprites). |
-| Palette |  | String | PaletteReference (playerPaletteReferenceSwitch: IsPlayerPalette) | Custom palette name. |
+| Palette |  | String | PaletteReference | Custom palette name. |
 | IsPlayerPalette | False | Boolean |  | Palette is a player palette BaseName. |
 | PauseOnCondition |  | BooleanExpression | ConsumedConditionReference | Boolean expression defining the condition to pause this trait. |
 | RequiresCondition |  | BooleanExpression | ConsumedConditionReference | Boolean expression defining the condition to enable this trait. |
@@ -1086,9 +1086,9 @@ Listed below are all traits with their properties and their default values plus 
 | Property | Default Value | Type | Attributes | Description |
 | -------- | ------------- | ---- | ---------- | ----------- |
 | OpenTerrainTypes | Clear | Set of String |  |  |
-| OpenSequence | open | String | SequenceReference (imageReference: None; prefix: False; allowNullImage: False; dictionaryReference: None) |  |
-| CloseSequence | close | String | SequenceReference (imageReference: None; prefix: False; allowNullImage: False; dictionaryReference: None) |  |
-| UnloadSequence | unload | String | SequenceReference (imageReference: None; prefix: False; allowNullImage: False; dictionaryReference: None) |  |
+| OpenSequence | open | String | SequenceReference |  |
+| CloseSequence | close | String | SequenceReference |  |
+| UnloadSequence | unload | String | SequenceReference |  |
 | Body | body | String |  | Which sprite body to play the animation on. |
 
 ### WithSplitAttackPaletteInfantryBody
@@ -1097,16 +1097,16 @@ Listed below are all traits with their properties and their default values plus 
 
 | Property | Default Value | Type | Attributes | Description |
 | -------- | ------------- | ---- | ---------- | ----------- |
-| SplitAttackPalette |  | String | PaletteReference (isPlayerPalette: False) | Palette to use for the split attack rendering. |
+| SplitAttackPalette |  | String | PaletteReference | Palette to use for the split attack rendering. |
 | SplitAttackSuffix | muzzle | String |  | Sequence suffix to use. |
 | MinIdleDelay | 30 | Integer |  |  |
 | MaxIdleDelay | 110 | Integer |  |  |
-| MoveSequence | run | String | SequenceReference (imageReference: None; prefix: False; allowNullImage: False; dictionaryReference: None) |  |
-| DefaultAttackSequence |  | String | SequenceReference (imageReference: None; prefix: False; allowNullImage: False; dictionaryReference: None) |  |
-| AttackSequences |  | Dictionary with Key: String, Value: Collection of String | SequenceReference (imageReference: None; prefix: False; allowNullImage: False; dictionaryReference: Values) | Attack sequence to use for each armament. A dictionary of [armament name]: [sequence name(s)]. Multiple sequence names can be defined to specify per-burst animations. |
-| IdleSequences |  | Collection of String | SequenceReference (imageReference: None; prefix: False; allowNullImage: False; dictionaryReference: None) |  |
-| StandSequences | stand | Collection of String | SequenceReference (imageReference: None; prefix: False; allowNullImage: False; dictionaryReference: None) |  |
-| Palette |  | String | PaletteReference (playerPaletteReferenceSwitch: IsPlayerPalette) | Custom palette name |
+| MoveSequence | run | String | SequenceReference |  |
+| DefaultAttackSequence |  | String | SequenceReference |  |
+| AttackSequences |  | Dictionary with Key: String, Value: Collection of String | SequenceReference | Attack sequence to use for each armament. A dictionary of [armament name]: [sequence name(s)]. Multiple sequence names can be defined to specify per-burst animations. |
+| IdleSequences |  | Collection of String | SequenceReference |  |
+| StandSequences | stand | Collection of String | SequenceReference |  |
+| Palette |  | String | PaletteReference | Custom palette name |
 | IsPlayerPalette | False | Boolean |  | Palette is a player palette BaseName |
 | RequiresCondition |  | BooleanExpression | ConsumedConditionReference | Boolean expression defining the condition to enable this trait. |
 
@@ -1116,7 +1116,7 @@ Listed below are all traits with their properties and their default values plus 
 
 | Property | Default Value | Type | Attributes | Description |
 | -------- | ------------- | ---- | ---------- | ----------- |
-| ChargeSequence | active | String | SequenceReference (imageReference: None; prefix: False; allowNullImage: False; dictionaryReference: None) | Sequence to use for charge animation. |
+| ChargeSequence | active | String | SequenceReference | Sequence to use for charge animation. |
 | Body | body | String |  | Which sprite body to play the animation on. |
 
 ### WithTeslaChargeOverlay
@@ -1125,8 +1125,8 @@ Listed below are all traits with their properties and their default values plus 
 
 | Property | Default Value | Type | Attributes | Description |
 | -------- | ------------- | ---- | ---------- | ----------- |
-| Sequence | active | String | SequenceReference (imageReference: None; prefix: False; allowNullImage: False; dictionaryReference: None) | Sequence name to use |
-| Palette |  | String | PaletteReference (playerPaletteReferenceSwitch: IsPlayerPalette) | Custom palette name |
+| Sequence | active | String | SequenceReference | Sequence name to use |
+| Palette |  | String | PaletteReference | Custom palette name |
 | IsPlayerPalette | False | Boolean |  | Custom palette is a player palette BaseName |
 
 ### WithVoxelUnloadBody
@@ -1256,10 +1256,10 @@ Listed below are all traits with their properties and their default values plus 
 | PreviewFacing | 384 | 1D World Angle |  | Facing to use for actor previews (map editor, color picker, etc) |
 | EditorFacingDisplayOrder | 3 | Integer |  | Display order for the facing slider in the map editor |
 | RequireForceMoveCondition |  | BooleanExpression | ConsumedConditionReference | Boolean expression defining the condition under which the regular (non-force) move cursor is disabled. |
-| Cursor | move | String | CursorReference (dictionaryReference: None) | Cursor to display when a move order can be issued at target location. |
-| BlockedCursor | move-blocked | String | CursorReference (dictionaryReference: None) | Cursor to display when a move order cannot be issued at target location. |
-| EnterCursor | enter | String | CursorReference (dictionaryReference: None) | Cursor to display when able to land at target building. |
-| EnterBlockedCursor | enter-blocked | String | CursorReference (dictionaryReference: None) | Cursor to display when unable to land at target building. |
+| Cursor | move | String | CursorReference | Cursor to display when a move order can be issued at target location. |
+| BlockedCursor | move-blocked | String | CursorReference | Cursor to display when a move order cannot be issued at target location. |
+| EnterCursor | enter | String | CursorReference | Cursor to display when able to land at target building. |
+| EnterBlockedCursor | enter-blocked | String | CursorReference | Cursor to display when unable to land at target building. |
 | PauseOnCondition |  | BooleanExpression | ConsumedConditionReference | Boolean expression defining the condition to pause this trait. |
 | RequiresCondition |  | BooleanExpression | ConsumedConditionReference | Boolean expression defining the condition to enable this trait. |
 
@@ -1276,8 +1276,8 @@ Listed below are all traits with their properties and their default values plus 
 | PersistentTargeting | True | Boolean |  | Keep firing on targets even after attack order is cancelled |
 | RangeMargin | 1c0 | 1D World Distance |  | Range to stay away from min and max ranges to give some leeway if the target starts moving. |
 | Armaments | primary, secondary | Collection of String |  | Armament names |
-| Cursor |  | String | CursorReference (dictionaryReference: None) | Cursor to display when hovering over a valid target. |
-| OutsideRangeCursor |  | String | CursorReference (dictionaryReference: None) | Cursor to display when hovering over a valid target that is outside of range. |
+| Cursor |  | String | CursorReference | Cursor to display when hovering over a valid target. |
+| OutsideRangeCursor |  | String | CursorReference | Cursor to display when hovering over a valid target that is outside of range. |
 | TargetLineColor | DC143C | Color (RRGGBB[AA] notation) |  | Color to use for the target line. |
 | AttackRequiresEnteringCell | False | Boolean |  | Does the attack type require the attacker to enter the target's cell? |
 | TargetFrozenActors | False | Boolean |  | Allow firing into the fog to target frozen actors without requiring force-fire. |
@@ -1294,8 +1294,8 @@ Listed below are all traits with their properties and their default values plus 
 | Property | Default Value | Type | Attributes | Description |
 | -------- | ------------- | ---- | ---------- | ----------- |
 | Armaments | primary, secondary | Collection of String |  | Armament names |
-| Cursor |  | String | CursorReference (dictionaryReference: None) | Cursor to display when hovering over a valid target. |
-| OutsideRangeCursor |  | String | CursorReference (dictionaryReference: None) | Cursor to display when hovering over a valid target that is outside of range. |
+| Cursor |  | String | CursorReference | Cursor to display when hovering over a valid target. |
+| OutsideRangeCursor |  | String | CursorReference | Cursor to display when hovering over a valid target that is outside of range. |
 | TargetLineColor | DC143C | Color (RRGGBB[AA] notation) |  | Color to use for the target line. |
 | AttackRequiresEnteringCell | False | Boolean |  | Does the attack type require the attacker to enter the target's cell? |
 | TargetFrozenActors | False | Boolean |  | Allow firing into the fog to target frozen actors without requiring force-fire. |
@@ -1354,13 +1354,13 @@ Listed below are all traits with their properties and their default values plus 
 | LocalYaw |  | Collection of 1D World Angle |  | Muzzle yaw relative to turret or body. |
 | Recoil | 0c0 | 1D World Distance |  | Move the turret backwards when firing. |
 | RecoilRecovery | 0c9 | 1D World Distance |  | Recoil recovery per-frame |
-| MuzzleSequence |  | String | SequenceReference (imageReference: None; prefix: False; allowNullImage: False; dictionaryReference: None) | Muzzle flash sequence to render |
-| MuzzlePalette | effect | String | PaletteReference (isPlayerPalette: False) | Palette to render Muzzle flash sequence in |
+| MuzzleSequence |  | String | SequenceReference | Muzzle flash sequence to render |
+| MuzzlePalette | effect | String | PaletteReference | Palette to render Muzzle flash sequence in |
 | ReloadingCondition |  | String | GrantedConditionReference | Condition to grant while reloading. |
 | TargetRelationships | Enemy | PlayerRelationship |  |  |
 | ForceTargetRelationships | Enemy, Neutral, Ally | PlayerRelationship |  |  |
-| Cursor | attack | String | CursorReference (dictionaryReference: None) | Cursor to display when hovering over a valid target. |
-| OutsideRangeCursor | attackoutsiderange | String | CursorReference (dictionaryReference: None) | Cursor to display when hovering over a valid target that is outside of range. |
+| Cursor | attack | String | CursorReference | Cursor to display when hovering over a valid target. |
+| OutsideRangeCursor | attackoutsiderange | String | CursorReference | Cursor to display when hovering over a valid target that is outside of range. |
 | AmmoUsage | 1 | Integer |  | Ammo the weapon consumes per shot. |
 | PauseOnCondition |  | BooleanExpression | ConsumedConditionReference | Boolean expression defining the condition to pause this trait. |
 | RequiresCondition |  | BooleanExpression | ConsumedConditionReference | Boolean expression defining the condition to enable this trait. |
@@ -1385,8 +1385,8 @@ Listed below are all traits with their properties and their default values plus 
 | DischargeRate | 1 | Integer |  | Amount to decrease the charge level each tick without a valid target. |
 | ChargingCondition |  | String | GrantedConditionReference | The condition to grant to self while the charge level is greater than zero. |
 | Armaments | primary, secondary | Collection of String |  | Armament names |
-| Cursor |  | String | CursorReference (dictionaryReference: None) | Cursor to display when hovering over a valid target. |
-| OutsideRangeCursor |  | String | CursorReference (dictionaryReference: None) | Cursor to display when hovering over a valid target that is outside of range. |
+| Cursor |  | String | CursorReference | Cursor to display when hovering over a valid target. |
+| OutsideRangeCursor |  | String | CursorReference | Cursor to display when hovering over a valid target that is outside of range. |
 | TargetLineColor | DC143C | Color (RRGGBB[AA] notation) |  | Color to use for the target line. |
 | AttackRequiresEnteringCell | False | Boolean |  | Does the attack type require the attacker to enter the target's cell? |
 | TargetFrozenActors | False | Boolean |  | Allow firing into the fog to target frozen actors without requiring force-fire. |
@@ -1407,8 +1407,8 @@ Listed below are all traits with their properties and their default values plus 
 | PersistentTargeting | True | Boolean |  | Keep firing on targets even after attack order is cancelled |
 | RangeMargin | 1c0 | 1D World Distance |  | Range to stay away from min and max ranges to give some leeway if the target starts moving. |
 | Armaments | primary, secondary | Collection of String |  | Armament names |
-| Cursor |  | String | CursorReference (dictionaryReference: None) | Cursor to display when hovering over a valid target. |
-| OutsideRangeCursor |  | String | CursorReference (dictionaryReference: None) | Cursor to display when hovering over a valid target that is outside of range. |
+| Cursor |  | String | CursorReference | Cursor to display when hovering over a valid target. |
+| OutsideRangeCursor |  | String | CursorReference | Cursor to display when hovering over a valid target that is outside of range. |
 | TargetLineColor | DC143C | Color (RRGGBB[AA] notation) |  | Color to use for the target line. |
 | AttackRequiresEnteringCell | False | Boolean |  | Does the attack type require the attacker to enter the target's cell? |
 | TargetFrozenActors | False | Boolean |  | Allow firing into the fog to target frozen actors without requiring force-fire. |
@@ -1426,8 +1426,8 @@ Listed below are all traits with their properties and their default values plus 
 | Property | Default Value | Type | Attributes | Description |
 | -------- | ------------- | ---- | ---------- | ----------- |
 | Armaments | primary, secondary | Collection of String |  | Armament names |
-| Cursor |  | String | CursorReference (dictionaryReference: None) | Cursor to display when hovering over a valid target. |
-| OutsideRangeCursor |  | String | CursorReference (dictionaryReference: None) | Cursor to display when hovering over a valid target that is outside of range. |
+| Cursor |  | String | CursorReference | Cursor to display when hovering over a valid target. |
+| OutsideRangeCursor |  | String | CursorReference | Cursor to display when hovering over a valid target that is outside of range. |
 | TargetLineColor | DC143C | Color (RRGGBB[AA] notation) |  | Color to use for the target line. |
 | AttackRequiresEnteringCell | False | Boolean |  | Does the attack type require the attacker to enter the target's cell? |
 | TargetFrozenActors | False | Boolean |  | Allow firing into the fog to target frozen actors without requiring force-fire. |
@@ -1448,13 +1448,13 @@ Listed below are all traits with their properties and their default values plus 
 | PortOffsets |  | Collection of 3D World Vector | Require | Fire port offsets in local coordinates. |
 | PortYaws |  | Collection of 1D World Angle | Require | Fire port yaw angles. |
 | PortCones |  | Collection of 1D World Angle | Require | Fire port yaw cone angle. |
-| MuzzlePalette | effect | String | PaletteReference (isPlayerPalette: False) |  |
+| MuzzlePalette | effect | String | PaletteReference |  |
 | OpportunityFire | True | Boolean |  | Automatically acquire and fire on targets of opportunity when not actively attacking. |
 | PersistentTargeting | True | Boolean |  | Keep firing on targets even after attack order is cancelled |
 | RangeMargin | 1c0 | 1D World Distance |  | Range to stay away from min and max ranges to give some leeway if the target starts moving. |
 | Armaments | primary, secondary | Collection of String |  | Armament names |
-| Cursor |  | String | CursorReference (dictionaryReference: None) | Cursor to display when hovering over a valid target. |
-| OutsideRangeCursor |  | String | CursorReference (dictionaryReference: None) | Cursor to display when hovering over a valid target that is outside of range. |
+| Cursor |  | String | CursorReference | Cursor to display when hovering over a valid target. |
+| OutsideRangeCursor |  | String | CursorReference | Cursor to display when hovering over a valid target that is outside of range. |
 | TargetLineColor | DC143C | Color (RRGGBB[AA] notation) |  | Color to use for the target line. |
 | AttackRequiresEnteringCell | False | Boolean |  | Does the attack type require the attacker to enter the target's cell? |
 | TargetFrozenActors | False | Boolean |  | Allow firing into the fog to target frozen actors without requiring force-fire. |
@@ -1471,8 +1471,8 @@ Listed below are all traits with their properties and their default values plus 
 | Property | Default Value | Type | Attributes | Description |
 | -------- | ------------- | ---- | ---------- | ----------- |
 | Armaments | primary, secondary | Collection of String |  | Armament names |
-| Cursor |  | String | CursorReference (dictionaryReference: None) | Cursor to display when hovering over a valid target. |
-| OutsideRangeCursor |  | String | CursorReference (dictionaryReference: None) | Cursor to display when hovering over a valid target that is outside of range. |
+| Cursor |  | String | CursorReference | Cursor to display when hovering over a valid target. |
+| OutsideRangeCursor |  | String | CursorReference | Cursor to display when hovering over a valid target that is outside of range. |
 | TargetLineColor | DC143C | Color (RRGGBB[AA] notation) |  | Color to use for the target line. |
 | AttackRequiresEnteringCell | False | Boolean |  | Does the attack type require the attacker to enter the target's cell? |
 | TargetFrozenActors | False | Boolean |  | Allow firing into the fog to target frozen actors without requiring force-fire. |
@@ -1495,8 +1495,8 @@ Listed below are all traits with their properties and their default values plus 
 | PersistentTargeting | True | Boolean |  | Keep firing on targets even after attack order is cancelled |
 | RangeMargin | 1c0 | 1D World Distance |  | Range to stay away from min and max ranges to give some leeway if the target starts moving. |
 | Armaments | primary, secondary | Collection of String |  | Armament names |
-| Cursor |  | String | CursorReference (dictionaryReference: None) | Cursor to display when hovering over a valid target. |
-| OutsideRangeCursor |  | String | CursorReference (dictionaryReference: None) | Cursor to display when hovering over a valid target that is outside of range. |
+| Cursor |  | String | CursorReference | Cursor to display when hovering over a valid target. |
+| OutsideRangeCursor |  | String | CursorReference | Cursor to display when hovering over a valid target that is outside of range. |
 | TargetLineColor | DC143C | Color (RRGGBB[AA] notation) |  | Color to use for the target line. |
 | AttackRequiresEnteringCell | False | Boolean |  | Does the attack type require the attacker to enter the target's cell? |
 | TargetFrozenActors | False | Boolean |  | Allow firing into the fog to target frozen actors without requiring force-fire. |
@@ -1517,10 +1517,10 @@ Listed below are all traits with their properties and their default values plus 
 | AttackMoveCondition |  | String | GrantedConditionReference | The condition to grant to self while an attack-move is active. |
 | AssaultMoveCondition |  | String | GrantedConditionReference | The condition to grant to self while an assault-move is active. |
 | MoveIntoShroud | True | Boolean |  | Can the actor be ordered to move in to shroud? |
-| AttackMoveCursor | attackmove | String | CursorReference (dictionaryReference: None) |  |
-| AttackMoveBlockedCursor | attackmove-blocked | String | CursorReference (dictionaryReference: None) |  |
-| AssaultMoveCursor | assaultmove | String | CursorReference (dictionaryReference: None) |  |
-| AssaultMoveBlockedCursor | assaultmove-blocked | String | CursorReference (dictionaryReference: None) |  |
+| AttackMoveCursor | attackmove | String | CursorReference |  |
+| AttackMoveBlockedCursor | attackmove-blocked | String | CursorReference |  |
+| AssaultMoveCursor | assaultmove | String | CursorReference |  |
+| AssaultMoveBlockedCursor | assaultmove-blocked | String | CursorReference |  |
 
 ### AttackWander
 **Will AttackMove to a random location within MoveRadius when idle. This conflicts with player orders and should only be added to animal creeps.**
@@ -1556,19 +1556,19 @@ Listed below are all traits with their properties and their default values plus 
 
 | Property | Default Value | Type | Attributes | Description |
 | -------- | ------------- | ---- | ---------- | ----------- |
-| InitialActor |  | String | ActorReference (requiredTrait: CarryableInfo; dictionaryReference: None) | Actor type that is initially spawned into this actor. |
+| InitialActor |  | String | ActorReference | Actor type that is initially spawned into this actor. |
 | BeforeLoadDelay | 0 | Integer |  | Delay (in ticks) on the ground while attaching an actor to the carryall. |
 | BeforeUnloadDelay | 0 | Integer |  | Delay (in ticks) on the ground while detaching an actor from the carryall. |
 | LocalOffset | 0,0,0 | 3D World Vector |  | Carryable attachment point relative to body. |
 | DropRange | 5c0 | 1D World Distance |  | Radius around the target drop location that are considered if the target tile is blocked. |
-| UnloadCursor | deploy | String | CursorReference (dictionaryReference: None) | Cursor to display when able to unload the passengers. |
-| UnloadBlockedCursor | deploy-blocked | String | CursorReference (dictionaryReference: None) | Cursor to display when unable to unload the passengers. |
+| UnloadCursor | deploy | String | CursorReference | Cursor to display when able to unload the passengers. |
+| UnloadBlockedCursor | deploy-blocked | String | CursorReference | Cursor to display when unable to unload the passengers. |
 | AllowDropOff | False | Boolean |  | Allow moving and unloading with one order using force-move |
-| DropOffCursor | ability | String | CursorReference (dictionaryReference: None) | Cursor to display when able to drop off the passengers at location. |
-| DropOffBlockedCursor | move-blocked | String | CursorReference (dictionaryReference: None) | Cursor to display when unable to drop off the passengers at location. |
-| PickUpCursor | ability | String | CursorReference (dictionaryReference: None) | Cursor to display when picking up the passengers. |
+| DropOffCursor | ability | String | CursorReference | Cursor to display when able to drop off the passengers at location. |
+| DropOffBlockedCursor | move-blocked | String | CursorReference | Cursor to display when unable to drop off the passengers at location. |
+| PickUpCursor | ability | String | CursorReference | Cursor to display when picking up the passengers. |
 | CarryCondition |  | String | GrantedConditionReference | Condition to grant to the Carryall while it is carrying something. |
-| CarryableConditions |  | Dictionary with Key: String, Value: String | ActorReference (requiredTrait: None; dictionaryReference: Keys) | Conditions to grant when a specified actor is being carried. A dictionary of [actor name]: [condition]. |
+| CarryableConditions |  | Dictionary with Key: String, Value: String | ActorReference | Conditions to grant when a specified actor is being carried. A dictionary of [actor name]: [condition]. |
 | Voice | Action | String | VoiceReference |  |
 | TargetLineColor | FFFF00 | Color (RRGGBB[AA] notation) |  | Color to use for the target line. |
 
@@ -1780,8 +1780,8 @@ Listed below are all traits with their properties and their default values plus 
 | BuildAtProductionType |  | String |  | Override the production structure type (from the Production Produces list) that this unit should be built at. |
 | BuildLimit | 0 | Integer |  | Disable production when there are more than this many of this actor on the battlefield. Set to 0 to disable. |
 | ForceFaction |  | String |  | Force a specific faction variant, overriding the faction of the producing actor. |
-| Icon | icon | String | SequenceReference (imageReference: None; prefix: False; allowNullImage: False; dictionaryReference: None) | Sequence of the actor that contains the icon. |
-| IconPalette | chrome | String | PaletteReference (playerPaletteReferenceSwitch: IconPaletteIsPlayerPalette) | Palette used for the production icon. |
+| Icon | icon | String | SequenceReference | Sequence of the actor that contains the icon. |
+| IconPalette | chrome | String | PaletteReference | Palette used for the production icon. |
 | IconPaletteIsPlayerPalette | False | Boolean |  | Custom palette is a player palette BaseName |
 | BuildDuration | -1 | Integer |  | Base build time in frames (-1 indicates to use the unit's Value). |
 | BuildDurationModifier | 60 | Integer |  | Percentage modifier to apply to the build duration. |
@@ -1798,7 +1798,7 @@ Listed below are all traits with their properties and their default values plus 
 | PreviewAlpha | 1 | Real Number |  | Custom opacity to apply to the actor preview. |
 | FootprintUnderPreview | Valid, LineBuild | PlaceBuildingCellType |  | Footprint types to draw underneath the actor preview. |
 | FootprintOverPreview | Invalid | PlaceBuildingCellType |  | Footprint types to draw above the actor preview. |
-| Palette | terrain | String | PaletteReference (isPlayerPalette: False) | Palette to use for rendering the placement sprite. |
+| Palette | terrain | String | PaletteReference | Palette to use for rendering the placement sprite. |
 | FootprintAlpha | 1 | Real Number |  | Custom opacity to apply to the placement sprite. |
 | LineBuildFootprintAlpha | 1 | Real Number |  | Custom opacity to apply to the line-build placement sprite. |
 
@@ -1859,7 +1859,7 @@ Listed below are all traits with their properties and their default values plus 
 | -------- | ------------- | ---- | ---------- | ----------- |
 | Type | GroundLevelBridge | String |  |  |
 | DamageState | Undamaged | DamageState |  |  |
-| ReplaceWithActor |  | String | ActorReference (requiredTrait: None; dictionaryReference: None) | Actor type to replace with on repair. |
+| ReplaceWithActor |  | String | ActorReference | Actor type to replace with on repair. |
 | NeighbourOffsets |  | Collection of 2D Cell Vector |  |  |
 
 ### Building
@@ -1901,7 +1901,7 @@ Listed below are all traits with their properties and their default values plus 
 
 | Property | Default Value | Type | Attributes | Description |
 | -------- | ------------- | ---- | ---------- | ----------- |
-| Palette | terrain | String | PaletteReference (isPlayerPalette: False) | Palette to use for rendering the placement sprite. |
+| Palette | terrain | String | PaletteReference | Palette to use for rendering the placement sprite. |
 | FootprintAlpha | 1 | Real Number |  | Custom opacity to apply to the placement sprite. |
 | LineBuildFootprintAlpha | 1 | Real Number |  | Custom opacity to apply to the line-build placement sprite. |
 
@@ -1911,7 +1911,7 @@ Listed below are all traits with their properties and their default values plus 
 
 | Property | Default Value | Type | Attributes | Description |
 | -------- | ------------- | ---- | ---------- | ----------- |
-| Actor |  | String | ActorReference (requiredTrait: None; dictionaryReference: None), Require | Name of the actor. |
+| Actor |  | String | ActorReference, Require | Name of the actor. |
 | SpawnOffset | 0,0 | 2D Cell Vector |  | Offset relative to the top-left cell of the building. |
 | Facing | 0 | 1D World Angle |  | Which direction the unit should face. |
 | AllowRespawn | False | Boolean |  | Whether another actor should spawn upon re-enabling the trait. |
@@ -1924,11 +1924,11 @@ Listed below are all traits with their properties and their default values plus 
 
 | Property | Default Value | Type | Attributes | Description |
 | -------- | ------------- | ---- | ---------- | ----------- |
-| DeliveringActor |  | String | ActorReference (requiredTrait: None; dictionaryReference: None), Require | Name of the delivering actor. This actor must have the `Carryall` trait |
+| DeliveringActor |  | String | ActorReference, Require | Name of the delivering actor. This actor must have the `Carryall` trait |
 | SpawnLocation | 0,0 | 2D Cell Position |  | Cell coordinates for spawning the delivering actor. If left blank, the closest edge cell will be chosen. |
 | DeliveryOffset | 0,0 | 2D Cell Vector |  | Offset relative to the top-left cell of the building. |
 | DeliveryRange | 0c0 | 1D World Distance |  | Range to search for an alternative delivery location if the DeliveryOffset cell is blocked. |
-| Actor |  | String | ActorReference (requiredTrait: None; dictionaryReference: None), Require | Name of the actor. |
+| Actor |  | String | ActorReference, Require | Name of the actor. |
 | SpawnOffset | 0,0 | 2D Cell Vector |  | Offset relative to the top-left cell of the building. |
 | Facing | 0 | 1D World Angle |  | Which direction the unit should face. |
 | AllowRespawn | False | Boolean |  | Whether another actor should spawn upon re-enabling the trait. |
@@ -1982,7 +1982,7 @@ Listed below are all traits with their properties and their default values plus 
 | -------- | ------------- | ---- | ---------- | ----------- |
 | Range | 5 | Integer |  | The maximum allowed length of the line. |
 | NodeTypes | wall | Set of String |  | LineBuildNode 'Types' to attach to. |
-| SegmentType |  | String | ActorReference (requiredTrait: LineBuildInfo; dictionaryReference: None) | Actor type for line-built segments (defaults to same actor). |
+| SegmentType |  | String | ActorReference | Actor type for line-built segments (defaults to same actor). |
 | SegmentsRequireNode | False | Boolean |  | Delete generated segments when destroyed or sold. |
 
 ### LineBuildNode
@@ -1999,7 +1999,7 @@ Listed below are all traits with their properties and their default values plus 
 
 | Property | Default Value | Type | Attributes | Description |
 | -------- | ------------- | ---- | ---------- | ----------- |
-| Actors |  | Collection of String | Require, ActorReference (requiredTrait: BuildingInfo; dictionaryReference: None) | Variant actors that can be cycled between when placing a structure. |
+| Actors |  | Collection of String | Require, ActorReference | Variant actors that can be cycled between when placing a structure. |
 | Facings |  | Collection of 1D World Angle |  | Facing of the non-variant actor, followed by facings for each variant actor. The length equals the length of Actors + 1. |
 
 ### PrimaryBuilding
@@ -2009,10 +2009,10 @@ Listed below are all traits with their properties and their default values plus 
 | Property | Default Value | Type | Attributes | Description |
 | -------- | ------------- | ---- | ---------- | ----------- |
 | PrimaryCondition |  | String | GrantedConditionReference | The condition to grant to self while this is the primary building. |
-| SelectionNotification |  | String | NotificationReference (type: Speech; typeFromField: None) | Speech notification to play when selecting a primary building. |
+| SelectionNotification |  | String | NotificationReference | Speech notification to play when selecting a primary building. |
 | SelectionTextNotification |  | String |  | Text notification to display when selecting a primary building. |
 | ProductionQueues |  | Collection of String |  | List of production queues for which the primary flag should be set. If empty, the list given in the `Produces` property of the `Production` trait will be used. |
-| Cursor | deploy | String | CursorReference (dictionaryReference: None) | Cursor to display when setting the primary building. |
+| Cursor | deploy | String | CursorReference | Cursor to display when setting the primary building. |
 | RequiresCondition |  | BooleanExpression | ConsumedConditionReference | Boolean expression defining the condition to enable this trait. |
 
 ### ProductionAirdrop
@@ -2021,9 +2021,9 @@ Listed below are all traits with their properties and their default values plus 
 
 | Property | Default Value | Type | Attributes | Description |
 | -------- | ------------- | ---- | ---------- | ----------- |
-| ReadyAudio | Reinforce | String | NotificationReference (type: Speech; typeFromField: None) | Speech notification to play when a unit is delivered. |
+| ReadyAudio | Reinforce | String | NotificationReference | Speech notification to play when a unit is delivered. |
 | ReadyTextNotification |  | String |  | Text notification to display when a unit is delivered. |
-| ActorType |  | String | Require, ActorReference (requiredTrait: AircraftInfo; dictionaryReference: None) | Cargo aircraft used for delivery. Must have the `Aircraft` trait. |
+| ActorType |  | String | Require, ActorReference | Cargo aircraft used for delivery. Must have the `Aircraft` trait. |
 | BaselineSpawn | False | Boolean |  | The cargo aircraft will spawn at the player baseline (map edge closest to the player spawn) |
 | Facing | 256 | 1D World Angle |  | Direction the aircraft should face to land. |
 | Produces |  | Collection of String | Require | e.g. Infantry, Vehicles, Aircraft, Buildings |
@@ -2037,13 +2037,13 @@ Listed below are all traits with their properties and their default values plus 
 | -------- | ------------- | ---- | ---------- | ----------- |
 | Image | rallypoint | String |  |  |
 | LineWidth | 1 | Integer |  | Width (in pixels) of the rallypoint line. |
-| FlagSequence | flag | String | SequenceReference (imageReference: Image; prefix: False; allowNullImage: True; dictionaryReference: None) |  |
-| CirclesSequence | circles | String | SequenceReference (imageReference: Image; prefix: False; allowNullImage: True; dictionaryReference: None) |  |
-| Cursor | ability | String | CursorReference (dictionaryReference: None) | Cursor to display when rally point can be set. |
-| Palette | player | String | PaletteReference (playerPaletteReferenceSwitch: IsPlayerPalette) | Custom indicator palette name |
+| FlagSequence | flag | String | SequenceReference |  |
+| CirclesSequence | circles | String | SequenceReference |  |
+| Cursor | ability | String | CursorReference | Cursor to display when rally point can be set. |
+| Palette | player | String | PaletteReference | Custom indicator palette name |
 | IsPlayerPalette | True | Boolean |  | Custom palette is a player palette BaseName |
 | Path |  | Collection of 2D Cell Vector |  | A list of 0 or more offsets defining the initial rally point path. |
-| Notification |  | String | NotificationReference (type: Speech; typeFromField: None) | Speech notification to play when setting a new rallypoint. |
+| Notification |  | String | NotificationReference | Speech notification to play when setting a new rallypoint. |
 | TextNotification |  | String |  | Text notification to display when setting a new rallypoint. |
 | ForceSetType |  | String |  | Used to group equivalent actors to allow force-setting a rallypoint (e.g. for Primary production). |
 
