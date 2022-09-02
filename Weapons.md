@@ -1,4 +1,4 @@
-This documentation is aimed at modders and has been automatically generated for version `{DEV_VERSION}` of OpenRA. Please do not edit it directly, but instead add new `[Desc("String")]` tags to the source code.
+This documentation is aimed at modders and has been automatically generated for version `dev-20220612` of OpenRA. Please do not edit it directly, but instead add new `[Desc("String")]` tags to the source code.
 
 Listed below are a template for weapon definitions and the types it can use (warheads and projectiles) with default values and developer commentary.
 
@@ -29,13 +29,14 @@ Listed below are a template for weapon definitions and the types it can use (war
 ## OpenRA.Mods.Cnc.Projectiles
 
 ### TeslaZap
+**Instant-hit projectile used to create electricity-like effects.**
 
 | Property | Default Value | Type | Attributes | Description |
 | -------- | ------------- | ---- | ---------- | ----------- |
 | Image | litning | String |  |  |
-| BrightSequence | bright | String | SequenceReference (imageReference: Image; prefix: False; allowNullImage: False; dictionaryReference: None) |  |
-| DimSequence | dim | String | SequenceReference (imageReference: Image; prefix: False; allowNullImage: False; dictionaryReference: None) |  |
-| Palette | effect | String | PaletteReference (isPlayerPalette: False) |  |
+| BrightSequence | bright | String | SequenceReference |  |
+| DimSequence | dim | String | SequenceReference |  |
+| Palette | effect | String | PaletteReference |  |
 | BrightZaps | 1 | Integer |  |  |
 | DimZaps | 2 | Integer |  |  |
 | Duration | 2 | Integer |  |  |
@@ -45,6 +46,7 @@ Listed below are a template for weapon definitions and the types it can use (war
 ## OpenRA.Mods.Common.Projectiles
 
 ### AreaBeam
+**Beam projectile that travels in a straight line.**
 
 | Property | Default Value | Type | Attributes | Description |
 | -------- | ------------- | ---- | ---------- | ----------- |
@@ -66,6 +68,7 @@ Listed below are a template for weapon definitions and the types it can use (war
 | UsePlayerColor | False | Boolean |  | Beam color is the player's color. |
 
 ### Bullet
+**Projectile that travels in a straight line or arc.**
 
 | Property | Default Value | Type | Attributes | Description |
 | -------- | ------------- | ---- | ---------- | ----------- |
@@ -73,16 +76,16 @@ Listed below are a template for weapon definitions and the types it can use (war
 | Inaccuracy | 0c0 | 1D World Distance |  | The maximum/constant/incremental inaccuracy used in conjunction with the InaccuracyType property. |
 | InaccuracyType | Maximum | InaccuracyType |  | Controls the way inaccuracy is calculated. Possible values are 'Maximum' - scale from 0 to max with range, 'PerCellIncrement' - scale from 0 with range and 'Absolute' - use set value regardless of range. |
 | Image |  | String |  | Image to display. |
-| Sequences | idle | Collection of String | SequenceReference (imageReference: Image; prefix: False; allowNullImage: True; dictionaryReference: None) | Loop a randomly chosen sequence of Image from this list while this projectile is moving. |
-| Palette | effect | String | PaletteReference (playerPaletteReferenceSwitch: IsPlayerPalette) | The palette used to draw this projectile. |
+| Sequences | idle | Collection of String | SequenceReference | Loop a randomly chosen sequence of Image from this list while this projectile is moving. |
+| Palette | effect | String | PaletteReference | The palette used to draw this projectile. |
 | IsPlayerPalette | False | Boolean |  | Palette is a player palette BaseName |
 | Shadow | False | Boolean |  | Does this projectile have a shadow? |
 | ShadowColor | 0000008C | Color (RRGGBB[AA] notation) |  | Color to draw shadow if Shadow is true. |
 | TrailImage |  | String |  | Trail animation. |
-| TrailSequences | idle | Collection of String | SequenceReference (imageReference: TrailImage; prefix: False; allowNullImage: True; dictionaryReference: None) | Loop a randomly chosen sequence of TrailImage from this list while this projectile is moving. |
+| TrailSequences | idle | Collection of String | SequenceReference | Loop a randomly chosen sequence of TrailImage from this list while this projectile is moving. |
 | TrailInterval | 2 | Integer |  | Interval in ticks between each spawned Trail animation. |
 | TrailDelay | 1 | Integer |  | Delay in ticks until trail animation is spawned. |
-| TrailPalette | effect | String | PaletteReference (playerPaletteReferenceSwitch: TrailUsePlayerPalette) | Palette used to render the trail sequence. |
+| TrailPalette | effect | String | PaletteReference | Palette used to render the trail sequence. |
 | TrailUsePlayerPalette | False | Boolean |  | Use the Player Palette to render the trail sequence. |
 | Blockable | True | Boolean |  | Is this blocked by actors with BlocksProjectiles trait. |
 | Width | 0c1 | 1D World Distance |  | Width of projectile (used for finding blocking actors). |
@@ -101,13 +104,14 @@ Listed below are a template for weapon definitions and the types it can use (war
 | ContrailWidth | 0c64 | 1D World Distance |  |  |
 
 ### GravityBomb
+**Projectile with customisable acceleration vector.**
 
 | Property | Default Value | Type | Attributes | Description |
 | -------- | ------------- | ---- | ---------- | ----------- |
 | Image |  | String |  |  |
-| Sequences | idle | Collection of String | SequenceReference (imageReference: Image; prefix: False; allowNullImage: True; dictionaryReference: None) | Loop a randomly chosen sequence of Image from this list while falling. |
-| OpenSequence |  | String | SequenceReference (imageReference: Image; prefix: False; allowNullImage: True; dictionaryReference: None) | Sequence to play when launched. Skipped if null or empty. |
-| Palette | effect | String | PaletteReference (isPlayerPalette: False) | The palette used to draw this projectile. |
+| Sequences | idle | Collection of String | SequenceReference | Loop a randomly chosen sequence of Image from this list while falling. |
+| OpenSequence |  | String | SequenceReference | Sequence to play when launched. Skipped if null or empty. |
+| Palette | effect | String | PaletteReference | The palette used to draw this projectile. |
 | IsPlayerPalette | False | Boolean |  | Palette is a player palette BaseName |
 | Shadow | False | Boolean |  | Does this projectile have a shadow? |
 | ShadowColor | 0000008C | Color (RRGGBB[AA] notation) |  | Color to draw shadow if Shadow is true. |
@@ -115,7 +119,7 @@ Listed below are a template for weapon definitions and the types it can use (war
 | Acceleration | 0,0,-15 | 3D World Vector |  | Value added to Velocity every tick. |
 
 ### InstantHit
-**Simple, invisible, usually direct-on-target projectile.**
+**Instant, invisible, usually direct-on-target projectile.**
 
 | Property | Default Value | Type | Attributes | Description |
 | -------- | ------------- | ---- | ---------- | ----------- |
@@ -149,19 +153,20 @@ Listed below are a template for weapon definitions and the types it can use (war
 | SecondaryBeamUsePlayerColor | False | Boolean |  |  |
 | SecondaryBeamColor | FF0000 | Color (RRGGBB[AA] notation) |  | Color of the secondary beam. |
 | HitAnim |  | String |  | Impact animation. |
-| HitAnimSequence | idle | String | SequenceReference (imageReference: HitAnim; prefix: False; allowNullImage: True; dictionaryReference: None) | Sequence of impact animation to use. |
-| HitAnimPalette | effect | String | PaletteReference (isPlayerPalette: False) |  |
+| HitAnimSequence | idle | String | SequenceReference | Sequence of impact animation to use. |
+| HitAnimPalette | effect | String | PaletteReference |  |
 | LaunchEffectImage |  | String |  | Image containing launch effect sequence. |
-| LaunchEffectSequence |  | String | SequenceReference (imageReference: LaunchEffectImage; prefix: False; allowNullImage: True; dictionaryReference: None) | Launch effect sequence to play. |
-| LaunchEffectPalette | effect | String | PaletteReference (isPlayerPalette: False) | Palette to use for launch effect. |
+| LaunchEffectSequence |  | String | SequenceReference | Launch effect sequence to play. |
+| LaunchEffectPalette | effect | String | PaletteReference | Palette to use for launch effect. |
 
 ### Missile
+**Projectile with smart tracking.**
 
 | Property | Default Value | Type | Attributes | Description |
 | -------- | ------------- | ---- | ---------- | ----------- |
 | Image |  | String |  | Name of the image containing the projectile sequence. |
-| Sequences | idle | Collection of String | SequenceReference (imageReference: Image; prefix: False; allowNullImage: True; dictionaryReference: None) | Loop a randomly chosen sequence of Image from this list while this projectile is moving. |
-| Palette | effect | String | PaletteReference (playerPaletteReferenceSwitch: IsPlayerPalette) | Palette used to render the projectile sequence. |
+| Sequences | idle | Collection of String | SequenceReference | Loop a randomly chosen sequence of Image from this list while this projectile is moving. |
+| Palette | effect | String | PaletteReference | Palette used to render the projectile sequence. |
 | IsPlayerPalette | False | Boolean |  | Palette is a player palette BaseName |
 | Shadow | False | Boolean |  | Does this projectile have a shadow? |
 | ShadowColor | 0000008C | Color (RRGGBB[AA] notation) |  | Color to draw shadow if Shadow is true. |
@@ -188,8 +193,8 @@ Listed below are a template for weapon definitions and the types it can use (war
 | CruiseAltitude | 0c512 | 1D World Distance |  | Cruise altitude. Zero means no cruise altitude used. |
 | HomingActivationDelay | 0 | Integer |  | Activate homing mechanism after this many ticks. |
 | TrailImage |  | String |  | Image that contains the trail animation. |
-| TrailSequences | idle | Collection of String | SequenceReference (imageReference: TrailImage; prefix: False; allowNullImage: True; dictionaryReference: None) | Loop a randomly chosen sequence of TrailImage from this list while this projectile is moving. |
-| TrailPalette | effect | String | PaletteReference (playerPaletteReferenceSwitch: TrailUsePlayerPalette) | Palette used to render the trail sequence. |
+| TrailSequences | idle | Collection of String | SequenceReference | Loop a randomly chosen sequence of TrailImage from this list while this projectile is moving. |
+| TrailPalette | effect | String | PaletteReference | Palette used to render the trail sequence. |
 | TrailUsePlayerPalette | False | Boolean |  | Use the Player Palette to render the trail sequence. |
 | TrailInterval | 2 | Integer |  | Interval in ticks between spawning trail animation. |
 | TrailWhenDeactivated | False | Boolean |  | Should trail animation be spawned when the propulsion is not activated. |
@@ -231,8 +236,8 @@ Listed below are a template for weapon definitions and the types it can use (war
 | HelixColor | FFFFFF80 | Color (RRGGBB[AA] notation) |  | Helix color in (A),R,G,B. |
 | HelixPlayerColor | False | Boolean |  | Draw helix in PlayerColor? Overrides RGB part of the HelixColor. (Still uses HelixColor's alpha information) |
 | HitAnim |  | String |  | Impact animation. |
-| HitAnimSequence | idle | String | SequenceReference (imageReference: HitAnim; prefix: False; allowNullImage: True; dictionaryReference: None) | Sequence of impact animation to use. |
-| HitAnimPalette | effect | String | PaletteReference (isPlayerPalette: False) |  |
+| HitAnimSequence | idle | String | SequenceReference | Sequence of impact animation to use. |
+| HitAnimPalette | effect | String | PaletteReference |  |
 
 ## OpenRA.Mods.Common.Warheads
 
@@ -252,12 +257,13 @@ Listed below are a template for weapon definitions and the types it can use (war
 | DebugOverlayColor | FF0000 | Color (RRGGBB[AA] notation) |  | The color used for this warhead's visualization in the world's `WarheadDebugOverlay` trait. |
 
 ### CreateEffectWarhead
+**Spawn a sprite with sound.**
 
 | Property | Default Value | Type | Attributes | Description |
 | -------- | ------------- | ---- | ---------- | ----------- |
-| Explosions |  | Collection of String | SequenceReference (imageReference: Image; prefix: False; allowNullImage: True; dictionaryReference: None) | List of explosion sequences that can be used. |
+| Explosions |  | Collection of String | SequenceReference | List of explosion sequences that can be used. |
 | Image | explosion | String |  | Image containing explosion effect sequence. |
-| ExplosionPalette | effect | String | PaletteReference (playerPaletteReferenceSwitch: UsePlayerPalette) | Palette to use for explosion effect. |
+| ExplosionPalette | effect | String | PaletteReference | Palette to use for explosion effect. |
 | UsePlayerPalette | False | Boolean |  | Remap explosion effect to player color, if art supports it. |
 | ForceDisplayAtGroundLevel | False | Boolean |  | Display explosion effect at ground level, regardless of explosion altitude. |
 | ImpactSounds |  | Collection of String |  | List of sounds that can be played on impact. |
@@ -273,6 +279,7 @@ Listed below are a template for weapon definitions and the types it can use (war
 | DebugOverlayColor | FF0000 | Color (RRGGBB[AA] notation) |  | The color used for this warhead's visualization in the world's `WarheadDebugOverlay` trait. |
 
 ### CreateResourceWarhead
+**Creates resources in a circle.**
 
 | Property | Default Value | Type | Attributes | Description |
 | -------- | ------------- | ---- | ---------- | ----------- |
@@ -287,6 +294,7 @@ Listed below are a template for weapon definitions and the types it can use (war
 | DebugOverlayColor | FF0000 | Color (RRGGBB[AA] notation) |  | The color used for this warhead's visualization in the world's `WarheadDebugOverlay` trait. |
 
 ### DestroyResourceWarhead
+**Destroys resources in a circle.**
 
 | Property | Default Value | Type | Attributes | Description |
 | -------- | ------------- | ---- | ---------- | ----------- |
@@ -302,6 +310,7 @@ Listed below are a template for weapon definitions and the types it can use (war
 | DebugOverlayColor | FF0000 | Color (RRGGBB[AA] notation) |  | The color used for this warhead's visualization in the world's `WarheadDebugOverlay` trait. |
 
 ### FireClusterWarhead
+**Fires weapons from the point of impact.**
 
 | Property | Default Value | Type | Attributes | Description |
 | -------- | ------------- | ---- | ---------- | ----------- |
@@ -333,6 +342,7 @@ Listed below are a template for weapon definitions and the types it can use (war
 | DebugOverlayColor | FF0000 | Color (RRGGBB[AA] notation) |  | The color used for this warhead's visualization in the world's `WarheadDebugOverlay` trait. |
 
 ### GrantExternalConditionWarhead
+**Grant an external condition to hit actors.**
 
 | Property | Default Value | Type | Attributes | Description |
 | -------- | ------------- | ---- | ---------- | ----------- |
@@ -348,6 +358,7 @@ Listed below are a template for weapon definitions and the types it can use (war
 | DebugOverlayColor | FF0000 | Color (RRGGBB[AA] notation) |  | The color used for this warhead's visualization in the world's `WarheadDebugOverlay` trait. |
 
 ### HealthPercentageDamageWarhead
+**Apply damage based on the target's health.**
 ###### Inherits from: [`TargetDamageWarhead`](#targetdamagewarhead), `DamageWarhead`.
 
 | Property | Default Value | Type | Attributes | Description |
@@ -365,6 +376,7 @@ Listed below are a template for weapon definitions and the types it can use (war
 | DebugOverlayColor | FF0000 | Color (RRGGBB[AA] notation) |  | The color used for this warhead's visualization in the world's `WarheadDebugOverlay` trait. |
 
 ### LeaveSmudgeWarhead
+**Creates a smudge in `SmudgeLayer`.**
 
 | Property | Default Value | Type | Attributes | Description |
 | -------- | ------------- | ---- | ---------- | ----------- |
@@ -396,6 +408,7 @@ Listed below are a template for weapon definitions and the types it can use (war
 | DebugOverlayColor | FF0000 | Color (RRGGBB[AA] notation) |  | The color used for this warhead's visualization in the world's `WarheadDebugOverlay` trait. |
 
 ### SpreadDamageWarhead
+**Apply damage in a specified range.**
 ###### Inherits from: `DamageWarhead`.
 
 | Property | Default Value | Type | Attributes | Description |
@@ -416,6 +429,7 @@ Listed below are a template for weapon definitions and the types it can use (war
 | DebugOverlayColor | FF0000 | Color (RRGGBB[AA] notation) |  | The color used for this warhead's visualization in the world's `WarheadDebugOverlay` trait. |
 
 ### TargetDamageWarhead
+**Apply damage to the targeted actor.**
 ###### Inherits from: `DamageWarhead`.
 
 | Property | Default Value | Type | Attributes | Description |
@@ -424,6 +438,22 @@ Listed below are a template for weapon definitions and the types it can use (war
 | Damage | 0 | Integer |  | How much (raw) damage to deal. |
 | DamageTypes |  | Collection of DamageType |  | Types of damage that this warhead causes. Leave empty for no damage types. |
 | Versus |  | Dictionary with Key: String, Value: Integer |  | Damage percentage versus each armor type. |
+| ValidTargets | Ground, Water | Collection of TargetableType |  | What types of targets are affected. |
+| InvalidTargets |  | Collection of TargetableType |  | What types of targets are unaffected. Overrules ValidTargets. |
+| ValidRelationships | Enemy, Neutral, Ally | PlayerRelationship |  | What player relationships are affected. |
+| AffectsParent | False | Boolean |  | Can this warhead affect the actor that fired it. |
+| AirThreshold | 0c128 | 1D World Distance |  | If impact is above this altitude, warheads that would affect terrain ignore terrain target types (and either do nothing or perform their own checks). |
+| Delay | 0 | Integer |  | Delay in ticks before applying the warhead effect. 0 = instant (old model). |
+| DebugOverlayColor | FF0000 | Color (RRGGBB[AA] notation) |  | The color used for this warhead's visualization in the world's `WarheadDebugOverlay` trait. |
+
+## OpenRA.Mods.D2k.Warheads
+
+### DamagesConcreteWarhead
+**Interacts with the BuildableTerrainLayer trait.**
+
+| Property | Default Value | Type | Attributes | Description |
+| -------- | ------------- | ---- | ---------- | ----------- |
+| Damage | 0 | Integer | Require | How much damage to deal. |
 | ValidTargets | Ground, Water | Collection of TargetableType |  | What types of targets are affected. |
 | InvalidTargets |  | Collection of TargetableType |  | What types of targets are unaffected. Overrules ValidTargets. |
 | ValidRelationships | Enemy, Neutral, Ally | PlayerRelationship |  | What player relationships are affected. |
