@@ -34,14 +34,14 @@ Listed below are a template for weapon definitions and the types it can use (war
 | Property | Default Value | Type | Description |
 | -------- | ------------- | ---- | ----------- |
 | Image | litning | String |  |
-| BrightSequence | bright | String |  |
-| DimSequence | dim | String |  |
-| Palette | effect | String |  |
-| BrightZaps | 1 | Integer |  |
-| DimZaps | 2 | Integer |  |
-| Duration | 2 | Integer |  |
-| DamageDuration | 1 | Integer |  |
-| TrackTarget | True | Boolean |  |
+| BrightSequence | bright | String | Sprite sequence to play at the center. |
+| DimSequence | dim | String | Sprite sequence to play at the borders. |
+| Palette | effect | String | The palette used to draw this electric zap. |
+| BrightZaps | 1 | Integer | How many sprite sequences to play at the center. |
+| DimZaps | 2 | Integer | How many sprite sequences to play at the borders. |
+| Duration | 2 | Integer | How long (in ticks) to play the sprite sequences. |
+| DamageDuration | 1 | Integer | How long (in ticks) until applying damage. Can't be longer than `Duration` |
+| TrackTarget | True | Boolean | Follow the targeted actor when it moves. |
 
 ## OpenRA.Mods.Common.Projectiles
 
